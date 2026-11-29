@@ -1,40 +1,18 @@
 {
-  "generatedAt": "2026-11-29T04:45:09.383Z",
+  "generatedAt": "2026-11-29T03:10:08.869Z",
   "lookbackHours": 24,
   "totalItems": 21,
   "items": [
     {
       "title": "jingyaogong/minimind",
       "link": "https://github.com/jingyaogong/minimind",
-      "pubDate": "2026-11-29T04:45:08.244Z",
-      "date": "2026-11-29T04:45:08.244Z",
+      "pubDate": "2026-11-29T03:10:01.304Z",
+      "date": "2026-11-29T03:10:01.304Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\nhttps://jingyaogong.github.io/minimind\n\n \n \n\n \n \n \n \n     \n \n \n \n \n\n \n \n \n \n\"大道至简\"\n \n \n \n \n中文 | English\n \n \n \n \n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\n \n \nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n \n \n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。\n \n \nMiniMind 同时拓展了视觉模态模型 M",
       "guid": "https://github.com/jingyaogong/minimind"
-    },
-    {
-      "title": "Show HN: Interactive model benchmarks from routing real development work",
-      "link": "https://oreshkin-model-atlas.cybertest.workers.dev/",
-      "pubDate": "Sun, 29 Nov 2026 04:07:39 +0000",
-      "date": "Sun, 29 Nov 2026 04:07:39 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I bought Devin last month mainly to use the free model.\nI built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so it gets a large share of the routed work. This is a benchmark of some of the actual tasks I’ve been running through it and other models.\nI’m impressed with SWE-2.1 so far.\nComments URL: https://news.ycombinator.com/item?id=50684905\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50684905"
-    },
-    {
-      "title": "Show HN: Wwwet – web based webauthn and SSH and et client",
-      "link": "https://github.com/blmarket/wwwet",
-      "pubDate": "Sun, 29 Nov 2026 03:45:08 +0000",
-      "date": "Sun, 29 Nov 2026 03:45:08 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/blmarket/wwwet\nComments URL: https://news.ycombinator.com/item?id=50684808\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50684808"
     },
     {
       "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
@@ -44,7 +22,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/webbrain-one/webbrain\nComments URL: https://news.ycombinator.com/item?id=50684551\nPoints: 15\n# Comments: 11",
+      "contentSnippet": "Article URL: https://github.com/webbrain-one/webbrain\nComments URL: https://news.ycombinator.com/item?id=50684551\nPoints: 1\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50684551"
     },
     {
@@ -55,7 +33,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Lean for Engineering. This is me throwing what I am doing out in the world. Tell me what you think.\nComments URL: https://news.ycombinator.com/item?id=50684302\nPoints: 3\n# Comments: 2",
+      "contentSnippet": "Lean for Engineering. This is me throwing what I am doing out in the world. Tell me what you think.\nComments URL: https://news.ycombinator.com/item?id=50684302\nPoints: 1\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50684302"
     },
     {
@@ -66,7 +44,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/robertothais/softfpu\nComments URL: https://news.ycombinator.com/item?id=50684187\nPoints: 2\n# Comments: 0",
+      "contentSnippet": "Article URL: https://github.com/robertothais/softfpu\nComments URL: https://news.ycombinator.com/item?id=50684187\nPoints: 1\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50684187"
     },
     {
@@ -88,7 +66,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://hzn.jero.zone\nComments URL: https://news.ycombinator.com/item?id=50683627\nPoints: 5\n# Comments: 3",
+      "contentSnippet": "Article URL: https://hzn.jero.zone\nComments URL: https://news.ycombinator.com/item?id=50683627\nPoints: 5\n# Comments: 2",
       "guid": "https://news.ycombinator.com/item?id=50683627"
     },
     {
@@ -165,7 +143,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Zabaca/peat\nComments URL: https://news.ycombinator.com/item?id=50682897\nPoints: 52\n# Comments: 10",
+      "contentSnippet": "Article URL: https://github.com/Zabaca/peat\nComments URL: https://news.ycombinator.com/item?id=50682897\nPoints: 45\n# Comments: 8",
       "guid": "https://news.ycombinator.com/item?id=50682897"
     },
     {
@@ -187,7 +165,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://enduser.fun/\nComments URL: https://news.ycombinator.com/item?id=50682670\nPoints: 4\n# Comments: 1",
+      "contentSnippet": "Article URL: https://enduser.fun/\nComments URL: https://news.ycombinator.com/item?id=50682670\nPoints: 3\n# Comments: 1",
       "guid": "https://news.ycombinator.com/item?id=50682670"
     },
     {
@@ -233,6 +211,28 @@
       "icon": "🔨",
       "contentSnippet": "Article URL: https://glitchbound-jobs.pages.dev/hiring-trends/\nComments URL: https://news.ycombinator.com/item?id=50682206\nPoints: 4\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50682206"
+    },
+    {
+      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+      "link": "https://deepwissen.com/articles/why-i-built-preflight/",
+      "pubDate": "Sat, 28 Nov 2026 21:17:54 +0000",
+      "date": "Sat, 28 Nov 2026 21:17:54 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "https://deepwissen.com/articles/why-i-built-preflight/\nComments URL: https://news.ycombinator.com/item?id=50682134\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50682134"
+    },
+    {
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "link": "https://archive95.net/",
+      "pubDate": "Sat, 28 Nov 2026 21:17:51 +0000",
+      "date": "Sat, 28 Nov 2026 21:17:51 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.\nWhile the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by",
+      "guid": "https://news.ycombinator.com/item?id=50682132"
     }
   ]
 }
