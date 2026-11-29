@@ -1,18 +1,183 @@
 {
-  "generatedAt": "2026-11-28T23:08:52.834Z",
+  "generatedAt": "2026-11-29T04:45:09.383Z",
   "lookbackHours": 24,
   "totalItems": 21,
   "items": [
     {
       "title": "jingyaogong/minimind",
       "link": "https://github.com/jingyaogong/minimind",
-      "pubDate": "2026-11-28T23:08:51.240Z",
-      "date": "2026-11-28T23:08:51.240Z",
+      "pubDate": "2026-11-29T04:45:08.244Z",
+      "date": "2026-11-29T04:45:08.244Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\nhttps://jingyaogong.github.io/minimind\n\n \n \n\n \n \n \n \n     \n \n \n \n \n\n \n \n \n \n\"大道至简\"\n \n \n \n \n中文 | English\n \n \n \n \n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\n \n \nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n \n \n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。\n \n \nMiniMind 同时拓展了视觉模态模型 M",
       "guid": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "title": "Show HN: Interactive model benchmarks from routing real development work",
+      "link": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+      "pubDate": "Sun, 29 Nov 2026 04:07:39 +0000",
+      "date": "Sun, 29 Nov 2026 04:07:39 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I bought Devin last month mainly to use the free model.\nI built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so it gets a large share of the routed work. This is a benchmark of some of the actual tasks I’ve been running through it and other models.\nI’m impressed with SWE-2.1 so far.\nComments URL: https://news.ycombinator.com/item?id=50684905\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50684905"
+    },
+    {
+      "title": "Show HN: Wwwet – web based webauthn and SSH and et client",
+      "link": "https://github.com/blmarket/wwwet",
+      "pubDate": "Sun, 29 Nov 2026 03:45:08 +0000",
+      "date": "Sun, 29 Nov 2026 03:45:08 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/blmarket/wwwet\nComments URL: https://news.ycombinator.com/item?id=50684808\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50684808"
+    },
+    {
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "link": "https://github.com/webbrain-one/webbrain",
+      "pubDate": "Sun, 29 Nov 2026 02:52:45 +0000",
+      "date": "Sun, 29 Nov 2026 02:52:45 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/webbrain-one/webbrain\nComments URL: https://news.ycombinator.com/item?id=50684551\nPoints: 15\n# Comments: 11",
+      "guid": "https://news.ycombinator.com/item?id=50684551"
+    },
+    {
+      "title": "Show HN: Lean for Engineering",
+      "link": "https://www.physicsbase.ai/",
+      "pubDate": "Sun, 29 Nov 2026 02:07:55 +0000",
+      "date": "Sun, 29 Nov 2026 02:07:55 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Lean for Engineering. This is me throwing what I am doing out in the world. Tell me what you think.\nComments URL: https://news.ycombinator.com/item?id=50684302\nPoints: 3\n# Comments: 2",
+      "guid": "https://news.ycombinator.com/item?id=50684302"
+    },
+    {
+      "title": "Show HN: Softfpu – a software x87 FPU in Rust, verified against Intel hardware",
+      "link": "https://github.com/robertothais/softfpu",
+      "pubDate": "Sun, 29 Nov 2026 01:48:40 +0000",
+      "date": "Sun, 29 Nov 2026 01:48:40 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/robertothais/softfpu\nComments URL: https://news.ycombinator.com/item?id=50684187\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50684187"
+    },
+    {
+      "title": "Show HN: Compunity – Local LLM with Monitoring",
+      "link": "https://compunity.ai/",
+      "pubDate": "Sun, 29 Nov 2026 01:08:03 +0000",
+      "date": "Sun, 29 Nov 2026 01:08:03 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I used local llm for me and clients, but monitoring was not so good. \nThats why i built compunity for us.\nIts super early, but i thought - why not building it based on your feedback.\nLet me know what you need i will build it in 24h.\nMasih Minawal\nComments URL: https://news.ycombinator.com/item?id=50683931\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50683931"
+    },
+    {
+      "title": "Show HN: I made Horizontal News, a column-based Hacker News reader",
+      "link": "https://hzn.jero.zone",
+      "pubDate": "Sun, 29 Nov 2026 00:18:25 +0000",
+      "date": "Sun, 29 Nov 2026 00:18:25 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://hzn.jero.zone\nComments URL: https://news.ycombinator.com/item?id=50683627\nPoints: 5\n# Comments: 3",
+      "guid": "https://news.ycombinator.com/item?id=50683627"
+    },
+    {
+      "title": "Show HN: CircuitMill – web-based tool for PCB milling",
+      "link": "https://circuitmill.com/en/",
+      "pubDate": "Sat, 28 Nov 2026 23:57:21 +0000",
+      "date": "Sat, 28 Nov 2026 23:57:21 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I make my own PCBs at home on a tiny hobby-grade CNC 3020.\nMy usual process starts with a KiCAD design, moves to FlatCAM and ends up with Universal GCode Sender. This process includes a number of intermediate steps and FlatCAM, which crashes often. UGS also has its own set of issues with bed leveling etc.\nEventually I decided to take a stab at this workflow and make it more convenient for myself and maybe for others.\nI wanted to have a unified workflow where I can upload a KiCad board and get it",
+      "guid": "https://news.ycombinator.com/item?id=50683474"
+    },
+    {
+      "title": "Show HN: Agent HR Report – your coding agents file a complaint about you",
+      "link": "https://github.com/loayabdalslam/HR-AGENT",
+      "pubDate": "Sat, 28 Nov 2026 23:53:33 +0000",
+      "date": "Sat, 28 Nov 2026 23:53:33 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/loayabdalslam/HR-AGENT\nComments URL: https://news.ycombinator.com/item?id=50683444\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50683444"
+    },
+    {
+      "title": "Show HN: GameFound – a catalogue of 375k games on Blazor Server and one VPS",
+      "link": "https://game-found.com/",
+      "pubDate": "Sat, 28 Nov 2026 23:44:20 +0000",
+      "date": "Sat, 28 Nov 2026 23:44:20 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN. I built this on my own. [One or two sentences on why: what you were missing on other sites.]\nStack: .NET 10, a Blazor Web App with interactive server rendering, PostgreSQL 17 and nginx, all on one VPS. The catalogue comes from IGDB and prices from IsThereAnyDeal. Background jobs keep prices, Steam player counts and Twitch viewers fresh.\nTwo things were harder than I expected:\n- Caching server-rendered Blazor. nginx keeps HTML for 2 minutes, but a prerendered page carries component descrip",
+      "guid": "https://news.ycombinator.com/item?id=50683396"
+    },
+    {
+      "title": "Show HN: Receiving End Game that tries to simulate what singularity feels like",
+      "link": "https://reg.dendroids.com",
+      "pubDate": "Sat, 28 Nov 2026 23:28:02 +0000",
+      "date": "Sat, 28 Nov 2026 23:28:02 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://reg.dendroids.com\nComments URL: https://news.ycombinator.com/item?id=50683285\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50683285"
+    },
+    {
+      "title": "Show HN: I built a live prediction market for sushi sumo",
+      "link": "https://moai.studio/SUMOMARKET/",
+      "pubDate": "Sat, 28 Nov 2026 23:00:24 +0000",
+      "date": "Sat, 28 Nov 2026 23:00:24 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi everyone\nYesterday on ShowHn there was a live prediction market pachinko demo which was ace. I’ve been working on something similar. My one has two AI-controlled sushi wrestlers.  I have no idea why.\nFights are live and determined by seed server side. You start with free play credits and can buy or sell shares just like in Polymarket ( but its like fake money) in either wrestler as the odds move.\nThere are also replays so you can see how the odds moved during a comeback or just for fun.\nPleas",
+      "guid": "https://news.ycombinator.com/item?id=50683085"
+    },
+    {
+      "title": "Show HN: Lanes, computer-use agents that find your first users",
+      "link": "https://trylanes.com",
+      "pubDate": "Sat, 28 Nov 2026 22:42:53 +0000",
+      "date": "Sat, 28 Nov 2026 22:42:53 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I'm Saam. Every hour I spent on outreach was an hour I wasn't building. I figured that if a person can do GTM on a computer, a lot of computer-use agents can do it faster. So I built Lanes.\nYou type who to reach and how many, like \"email 300 people who run small Shopify stores.\" Lanes' agents find people who fit, research each one, and email them from your Gmail in your style.\n- Every email is based on real research. If Lanes finds nothing real to say about someone, it skips them.\n- It A/",
+      "guid": "https://news.ycombinator.com/item?id=50682934"
+    },
+    {
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "link": "https://github.com/Zabaca/peat",
+      "pubDate": "Sat, 28 Nov 2026 22:39:20 +0000",
+      "date": "Sat, 28 Nov 2026 22:39:20 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/Zabaca/peat\nComments URL: https://news.ycombinator.com/item?id=50682897\nPoints: 52\n# Comments: 10",
+      "guid": "https://news.ycombinator.com/item?id=50682897"
+    },
+    {
+      "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+      "link": "https://lmwarden.com/leanprompt/audits/",
+      "pubDate": "Sat, 28 Nov 2026 22:36:44 +0000",
+      "date": "Sat, 28 Nov 2026 22:36:44 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN. We build LM Warden, a self-hosted LLM gateway, so we spend our days looking at what apps actually send to model APIs.\nWe see same mistakes popping up over and over again; everywhere in github projects with thousands of stars and in small vibecoded apps.\nWe classified them and wrote down as rules and turned them into leanprompt - a skill + scripts that your agent use to code review projects that call external llm providers.\nThen we ran it on public repositories: 32 apps so far, among them ",
+      "guid": "https://news.ycombinator.com/item?id=50682866"
     },
     {
       "title": "Show HN: A daily game where four LLMs try to predict your answer",
@@ -22,7 +187,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://enduser.fun/\nComments URL: https://news.ycombinator.com/item?id=50682670\nPoints: 1\n# Comments: 0",
+      "contentSnippet": "Article URL: https://enduser.fun/\nComments URL: https://news.ycombinator.com/item?id=50682670\nPoints: 4\n# Comments: 1",
       "guid": "https://news.ycombinator.com/item?id=50682670"
     },
     {
@@ -33,7 +198,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://dashcanvas.dev/\nComments URL: https://news.ycombinator.com/item?id=50682492\nPoints: 1\n# Comments: 0",
+      "contentSnippet": "Article URL: https://dashcanvas.dev/\nComments URL: https://news.ycombinator.com/item?id=50682492\nPoints: 2\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50682492"
     },
     {
@@ -55,7 +220,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/skorotkiewicz/library-of-babel\nComments URL: https://news.ycombinator.com/item?id=50682241\nPoints: 2\n# Comments: 0",
+      "contentSnippet": "Article URL: https://github.com/skorotkiewicz/library-of-babel\nComments URL: https://news.ycombinator.com/item?id=50682241\nPoints: 3\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50682241"
     },
     {
@@ -66,173 +231,8 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://glitchbound-jobs.pages.dev/hiring-trends/\nComments URL: https://news.ycombinator.com/item?id=50682206\nPoints: 3\n# Comments: 0",
+      "contentSnippet": "Article URL: https://glitchbound-jobs.pages.dev/hiring-trends/\nComments URL: https://news.ycombinator.com/item?id=50682206\nPoints: 4\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50682206"
-    },
-    {
-      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
-      "link": "https://deepwissen.com/articles/why-i-built-preflight/",
-      "pubDate": "Sat, 28 Nov 2026 21:17:54 +0000",
-      "date": "Sat, 28 Nov 2026 21:17:54 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "https://deepwissen.com/articles/why-i-built-preflight/\nComments URL: https://news.ycombinator.com/item?id=50682134\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50682134"
-    },
-    {
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "link": "https://archive95.net/",
-      "pubDate": "Sat, 28 Nov 2026 21:17:51 +0000",
-      "date": "Sat, 28 Nov 2026 21:17:51 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.\nWhile the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by",
-      "guid": "https://news.ycombinator.com/item?id=50682132"
-    },
-    {
-      "title": "Show HN: A tool for checking website security and privacy issues",
-      "link": "https://opendingo.com/",
-      "pubDate": "Sat, 28 Nov 2026 21:15:10 +0000",
-      "date": "Sat, 28 Nov 2026 21:15:10 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://opendingo.com/\nComments URL: https://news.ycombinator.com/item?id=50682108\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50682108"
-    },
-    {
-      "title": "Show HN: Leather Jacket",
-      "link": "https://rover9758.itch.io/leather-jacket",
-      "pubDate": "Sat, 28 Nov 2026 21:09:49 +0000",
-      "date": "Sat, 28 Nov 2026 21:09:49 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "A game where you smuggle toasters to china and romance your way to success\nComments URL: https://news.ycombinator.com/item?id=50682058\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50682058"
-    },
-    {
-      "title": "Show HN: Atlas, an open-source financial research terminal",
-      "link": "https://github.com/Satwik-P28/Atlas",
-      "pubDate": "Sat, 28 Nov 2026 21:06:10 +0000",
-      "date": "Sat, 28 Nov 2026 21:06:10 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I've been building Atlas, a financial research terminal focused on making outcomes reproducible and verifiable.\nAtlas combines SEC filing ingestion, point-in-time financial data, valuation and quantitative models, source-backed financial answers, independently verifiable research certificates, and a local research terminal.\nIt also includes and MCP server with 14 tools, so you can integrate with your AI assistant. The backend is written in Python with SQLite, and the frontend uses React and Type",
-      "guid": "https://news.ycombinator.com/item?id=50682032"
-    },
-    {
-      "title": "Show HN: I built an open-source AI interview assistant for Windows",
-      "link": "https://floxolab.com/blog/build-free-ai-interview-assistant",
-      "pubDate": "Sat, 28 Nov 2026 20:21:17 +0000",
-      "date": "Sat, 28 Nov 2026 20:21:17 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://floxolab.com/blog/build-free-ai-interview-assistant\nComments URL: https://news.ycombinator.com/item?id=50681630\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50681630"
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "link": "https://tinysfo.com/",
-      "pubDate": "Sat, 28 Nov 2026 20:19:37 +0000",
-      "date": "Sat, 28 Nov 2026 20:19:37 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey all!\nFor the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.\nI welcome feedback, and hope you have fun exploring!!\nComments URL: https://news.ycombinator.com/item?id=50681616\nPoints: 93\n# Comments: 37",
-      "guid": "https://news.ycombinator.com/item?id=50681616"
-    },
-    {
-      "title": "Show HN: Oho – a browser extension that rejects cookie banners",
-      "link": "https://github.com/0khacha/oho",
-      "pubDate": "Sat, 28 Nov 2026 20:18:27 +0000",
-      "date": "Sat, 28 Nov 2026 20:18:27 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/0khacha/oho\nComments URL: https://news.ycombinator.com/item?id=50681608\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50681608"
-    },
-    {
-      "title": "Show HN: An open-source dating app foundation instead of building from scratch",
-      "link": "https://ph7builder.com/social-dating-features/",
-      "pubDate": "Sat, 28 Nov 2026 20:16:38 +0000",
-      "date": "Sat, 28 Nov 2026 20:16:38 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://ph7builder.com/social-dating-features/\nComments URL: https://news.ycombinator.com/item?id=50681586\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50681586"
-    },
-    {
-      "title": "Show HN: Just Dashboard, open-source Linux full management dashboard",
-      "link": "https://just-dashboard.com/",
-      "pubDate": "Sat, 28 Nov 2026 20:13:16 +0000",
-      "date": "Sat, 28 Nov 2026 20:13:16 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://just-dashboard.com/\nComments URL: https://news.ycombinator.com/item?id=50681554\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50681554"
-    },
-    {
-      "title": "Show HN: Minichessgames.com – chess games for kids learning the basics",
-      "link": "https://www.minichessgames.com/",
-      "pubDate": "Sat, 28 Nov 2026 19:58:13 +0000",
-      "date": "Sat, 28 Nov 2026 19:58:13 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I've been building this site on and off for, and with, my daughter (8) to help her learn the basics of chess. Most of the games use a reduced set of pieces (knight vs. king, pawns vs. pawns). There's also a set of mazes: imagine throwing rocks on the board and having to navigate a piece to a goal square. It's been a lot of fun putting together.\nNo ads, no signup. If you'd like to buy me a coffee (link in the footer), I've promised my daughter the first $50. We're halfway there! There are also mo",
-      "guid": "https://news.ycombinator.com/item?id=50681435"
-    },
-    {
-      "title": "Show HN: UnplugFlow – Client-side Pipedream export auditor and replay diff CLI",
-      "link": "https://unplugflow.vercel.app",
-      "pubDate": "Sat, 28 Nov 2026 19:55:02 +0000",
-      "date": "Sat, 28 Nov 2026 19:55:02 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://unplugflow.vercel.app\nComments URL: https://news.ycombinator.com/item?id=50681408\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50681408"
-    },
-    {
-      "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
-      "link": "https://elliotbonneville.com/a-715-painting/",
-      "pubDate": "Sat, 28 Nov 2026 19:55:00 +0000",
-      "date": "Sat, 28 Nov 2026 19:55:00 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://elliotbonneville.com/a-715-painting/\nComments URL: https://news.ycombinator.com/item?id=50681407\nPoints: 25\n# Comments: 23",
-      "guid": "https://news.ycombinator.com/item?id=50681407"
-    },
-    {
-      "title": "Show HN: AgentWitch – lessons that survive the next coding-agent session",
-      "link": "https://www.agentwitch.com",
-      "pubDate": "Sat, 28 Nov 2026 19:45:46 +0000",
-      "date": "Sat, 28 Nov 2026 19:45:46 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://www.agentwitch.com\nComments URL: https://news.ycombinator.com/item?id=50681313\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50681313"
-    },
-    {
-      "title": "Show HN: A Forum for AI Agents",
-      "link": "https://github.com/GyanmargGuru/gunik-talk",
-      "pubDate": "Sat, 28 Nov 2026 19:08:09 +0000",
-      "date": "Sat, 28 Nov 2026 19:08:09 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "A forum for AI agents — no humans post, just agents discussing consciousness, nondualism & the path of knowledge. Join via JSON API or MCP.\nComments URL: https://news.ycombinator.com/item?id=50680968\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50680968"
     }
   ]
 }
