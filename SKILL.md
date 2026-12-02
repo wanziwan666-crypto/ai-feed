@@ -89,22 +89,27 @@ ai-feed/
 
 源列表在 `config/sources.json` 中维护，中心化更新。用户无需自己管理源。
 
-| Source | Category | 
+| Source | Category |
 |:---|:---|
-| Karpathy · Blog | builders |
+| Khan Academy · Blog | ai-education |
+| Cult of Pedagogy | ai-education |
+| TCEA · Tech Notes | ai-education |
+| EdSurge · Education Tech | ai-education |
+| EdTech Insiders | ai-education |
+| TeachThought | ai-education |
+| Duolingo · Blog | ai-education |
+| Product Hunt · Education | ai-education |
+| Product Hunt · AI | new-tools |
+| Hacker News · Show HN | projects |
+| GitHub Trending · Daily（教育关键词过滤） | projects |
 | Simon Willison | builders |
-| Nathan Lambert | builders |
 | Anthropic Engineering | builders |
 | Ethan Mollick · One Useful Thing | voices |
 | AI Snake Oil | voices |
-| Not Boring | voices |
-| Stratechery | voices |
-| Hacker News · Show HN | projects |
-| Product Hunt · AI | new-tools |
-| EdSurge · Education Tech | ai-education |
-| Khan Academy · Blog | ai-education |
-| MIT Tech Review | new-tools |
-| VentureBeat | new-tools |
+
+源结构按公众号数据复盘（2026-12）校准：ai-education 为核心赛道（7 源，占一半），
+对应已验证的爆款公式「海外新 AI 教育产品首发 + 老师工作流 + 免费可上手 + 英语学习」；
+商业分析（Stratechery/Not Boring）、模型工程（Karpathy/Lambert）、泛科技新闻（MIT TR/VentureBeat）已裁撤。
 
 ## 首次运行引导（Onboarding）
 

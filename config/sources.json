@@ -1,28 +1,101 @@
 {
   "sources": [
     {
-      "name": "Karpathy · Blog",
-      "url": "https://karpathy.bearblog.dev/feed/",
-      "category": "builders",
-      "icon": "🧠"
+      "name": "Khan Academy · Blog",
+      "url": "https://blog.khanacademy.org/feed/",
+      "category": "ai-education",
+      "icon": "🎓",
+      "maxItems": 5,
+      "skipKeywordFilter": true
     },
     {
-      "name": "Karpathy · Old Blog",
-      "url": "https://karpathy.github.io/feed.xml",
-      "category": "builders",
-      "icon": "🧠"
+      "name": "Cult of Pedagogy",
+      "url": "https://www.cultofpedagogy.com/feed/",
+      "category": "ai-education",
+      "icon": "🏫",
+      "maxItems": 5,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "TCEA · Tech Notes",
+      "url": "https://blog.tcea.org/feed/",
+      "category": "ai-education",
+      "icon": "🖥️",
+      "maxItems": 5,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "EdSurge · Education Tech",
+      "url": "https://www.edsurge.com/articles_rss",
+      "category": "ai-education",
+      "icon": "📚",
+      "maxItems": 8,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "EdTech Insiders",
+      "url": "https://edtechinsiders.substack.com/feed",
+      "category": "ai-education",
+      "icon": "🎙️",
+      "maxItems": 5,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "TeachThought",
+      "url": "https://www.teachthought.com/feed/",
+      "category": "ai-education",
+      "icon": "🧭",
+      "maxItems": 5,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "Duolingo · Blog",
+      "url": "https://blog.duolingo.com/rss/",
+      "category": "ai-education",
+      "icon": "🦉",
+      "maxItems": 5,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "Product Hunt · Education",
+      "url": "https://www.producthunt.com/feed?category=education",
+      "category": "ai-education",
+      "icon": "🎒",
+      "maxItems": 8,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "Product Hunt · AI",
+      "url": "https://www.producthunt.com/feed?category=ai",
+      "category": "new-tools",
+      "icon": "🆕"
+    },
+    {
+      "name": "Hacker News · Show HN",
+      "url": "https://hnrss.org/show",
+      "category": "projects",
+      "icon": "🔨",
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "GitHub Trending · Daily",
+      "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+      "category": "projects",
+      "icon": "⭐",
+      "maxItems": 5,
+      "filterKeywords": [
+        "tutor", "education", "student", "teacher",
+        "homework", "classroom", "k12", "k-12",
+        "flashcard", "spaced repetition", "quiz",
+        "language learning", "learn english", "vocabulary",
+        "pronunciation", "study app", "背单词", "英语"
+      ]
     },
     {
       "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "category": "builders",
       "icon": "🛠️"
-    },
-    {
-      "name": "Nathan Lambert",
-      "url": "https://www.interconnects.ai/feed",
-      "category": "builders",
-      "icon": "📐"
     },
     {
       "name": "Anthropic Engineering",
@@ -45,93 +118,6 @@
       "icon": "🐍",
       "maxItems": 5,
       "skipKeywordFilter": true
-    },
-    {
-      "name": "Not Boring",
-      "url": "https://www.notboring.co/feed",
-      "category": "voices",
-      "icon": "🚀",
-      "maxItems": 5,
-      "skipKeywordFilter": true
-    },
-    {
-      "name": "Stratechery",
-      "url": "https://stratechery.com/feed/",
-      "category": "voices",
-      "icon": "📊",
-      "maxItems": 5,
-      "skipKeywordFilter": true
-    },
-    {
-      "name": "Hacker News · Show HN",
-      "url": "https://hnrss.org/show",
-      "category": "projects",
-      "icon": "🔨",
-      "skipKeywordFilter": true
-    },
-    {
-      "name": "GitHub Trending · Daily",
-      "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
-      "category": "projects",
-      "icon": "⭐",
-      "maxItems": 5,
-      "filterKeywords": [
-        "streamlit", "gradio",
-        "no-code", "no code", "nocode",
-        "browser extension", "chrome extension",
-        "drag and drop", "drag-and-drop",
-        "user-friendly", "beginner-friendly",
-        "live demo", "playground",
-        "non-technical", "without coding", "no programming"
-      ]
-    },
-    {
-      "name": "Product Hunt · AI",
-      "url": "https://www.producthunt.com/feed?category=ai",
-      "category": "new-tools",
-      "icon": "🆕"
-    },
-    {
-      "name": "EdSurge · Education Tech",
-      "url": "https://www.edsurge.com/articles_rss",
-      "category": "ai-education",
-      "icon": "📚"
-    },
-    {
-      "name": "Khan Academy · Blog",
-      "url": "https://blog.khanacademy.org/feed/",
-      "category": "ai-education",
-      "icon": "🎓"
-    },
-    {
-      "name": "Getting Smart",
-      "url": "https://www.gettingsmart.com/feed/",
-      "category": "ai-education",
-      "icon": "🌱"
-    },
-    {
-      "name": "Cool Cat Teacher",
-      "url": "https://www.coolcatteacher.com/feed/",
-      "category": "ai-education",
-      "icon": "🐱"
-    },
-    {
-      "name": "Code.org",
-      "url": "https://medium.com/feed/@codeorg",
-      "category": "ai-education",
-      "icon": "💻"
-    },
-    {
-      "name": "MIT Tech Review",
-      "url": "https://www.technologyreview.com/feed",
-      "category": "new-tools",
-      "icon": "🔬"
-    },
-    {
-      "name": "VentureBeat",
-      "url": "https://venturebeat.com/feed/",
-      "category": "new-tools",
-      "icon": "📰"
     }
   ],
   "keywords": [
@@ -140,7 +126,11 @@
     "ChatGPT", "Claude", "GPT", "Gemini", "copilot", "cursor",
     "side project", "DIY", "open source", "open-source",
     "skill", "MCP", "API", "RAG", "AI tool",
+    "tutor", "student", "teacher", "classroom", "homework",
+    "edtech", "K-12", "course", "study tool", "flashcard",
+    "language learning", "free course", "free AI",
     "使用", "教程", "指南", "工具", "工作流", "自动化",
+    "口语", "背单词", "跟读", "免费",
     "I built", "I made", "I used", "my experience",
     "thinking", "replace", "critical thinking", "elevate",
     "AI literacy", "AI education", "learning", "struggle",
