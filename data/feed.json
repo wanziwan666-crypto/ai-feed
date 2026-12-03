@@ -1,18 +1,51 @@
 {
-  "generatedAt": "2026-12-03T10:01:13.817Z",
+  "generatedAt": "2026-12-03T10:12:36.617Z",
   "lookbackHours": 48,
   "totalItems": 29,
   "items": [
     {
       "title": "jingyaogong/minimind",
       "link": "https://github.com/jingyaogong/minimind",
-      "pubDate": "2026-12-03T10:01:10.755Z",
-      "date": "2026-12-03T10:01:10.755Z",
+      "pubDate": "2026-12-03T10:12:34.185Z",
+      "date": "2026-12-03T10:12:34.185Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\nhttps://jingyaogong.github.io/minimind\n\n \n \n\n \n \n \n \n     \n \n \n \n \n\n \n \n \n \n\"大道至简\"\n \n \n \n \n中文 | English\n \n \n \n \n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\n \n \nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n \n \n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。\n \n \nMiniMind 同时拓展了视觉模态模型 M",
       "guid": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "title": "Show HN: Mail real USPS postcards, Certified Mail and EDDM via web, MCP, x402",
+      "link": "https://mcpmails.com/physical",
+      "pubDate": "Thu, 03 Dec 2026 09:56:46 +0000",
+      "date": "Thu, 03 Dec 2026 09:56:46 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://mcpmails.com/physical\nComments URL: https://news.ycombinator.com/item?id=50743347\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50743347"
+    },
+    {
+      "title": "Show HN: Find out your dominant planet easy",
+      "link": "https://dominantplanet.app/",
+      "pubDate": "Thu, 03 Dec 2026 09:40:59 +0000",
+      "date": "Thu, 03 Dec 2026 09:40:59 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Enter your birthday, time and birth place to see your top three planets and the exact score breakdown, every number explained, and nothing ever sent to a server.\nComments URL: https://news.ycombinator.com/item?id=50743200\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50743200"
+    },
+    {
+      "title": "Show HN: I built a playground for open problems in science and math",
+      "link": "https://ufg.onrender.com/",
+      "pubDate": "Thu, 03 Dec 2026 09:25:59 +0000",
+      "date": "Thu, 03 Dec 2026 09:25:59 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://ufg.onrender.com/\nComments URL: https://news.ycombinator.com/item?id=50743054\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50743054"
     },
     {
       "title": "Show HN: Xbintsc – A self-hosting TypeScript AOT compiler targeting LLVM IR",
@@ -44,7 +77,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/chaosprint/asak\nComments URL: https://news.ycombinator.com/item?id=50742779\nPoints: 1\n# Comments: 0",
+      "contentSnippet": "Article URL: https://github.com/chaosprint/asak\nComments URL: https://news.ycombinator.com/item?id=50742779\nPoints: 2\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50742779"
     },
     {
@@ -66,7 +99,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main\nComments URL: https://news.ycombinator.com/item?id=50742379\nPoints: 1\n# Comments: 0",
+      "contentSnippet": "Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main\nComments URL: https://news.ycombinator.com/item?id=50742379\nPoints: 20\n# Comments: 1",
       "guid": "https://news.ycombinator.com/item?id=50742379"
     },
     {
@@ -211,39 +244,6 @@
       "icon": "🔨",
       "contentSnippet": "Article URL: https://quilzo.io/\nComments URL: https://news.ycombinator.com/item?id=50741219\nPoints: 2\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50741219"
-    },
-    {
-      "title": "Show HN: Hand drawn train over real photo and light animation",
-      "link": "https://pixels.vedasdixit.com/about",
-      "pubDate": "Thu, 03 Dec 2026 05:39:18 +0000",
-      "date": "Thu, 03 Dec 2026 05:39:18 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I recently made this website and tbh I'm not sure what to call this type of animation, It's a hand made train I made on my Ipad and animated it over my real empty station image. I'm not sure if this is a certain style of animation though I was really happy on how it looked!\nIf anyone is interested in this, Happy to answer anything about how it works.\nComments URL: https://news.ycombinator.com/item?id=50741191\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50741191"
-    },
-    {
-      "title": "Show HN: NexusTools – Local-first AI workspace for Markdown, PDFs, and text",
-      "link": "https://nexustools.tech/",
-      "pubDate": "Thu, 03 Dec 2026 05:32:32 +0000",
-      "date": "Thu, 03 Dec 2026 05:32:32 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://nexustools.tech/\nComments URL: https://news.ycombinator.com/item?id=50741149\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50741149"
-    },
-    {
-      "title": "Show HN: DataRanger – test a data fix against source totals before applying it",
-      "link": "https://github.com/akshaysharma1088/dataranger",
-      "pubDate": "Thu, 03 Dec 2026 05:16:24 +0000",
-      "date": "Thu, 03 Dec 2026 05:16:24 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/akshaysharma1088/dataranger\nComments URL: https://news.ycombinator.com/item?id=50741037\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50741037"
     },
     {
       "title": "EdTech in 2027 Isn’t Just About AI",
