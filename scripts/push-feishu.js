@@ -71,15 +71,13 @@ function main() {
     return;
   }
 
-  // 今日新内容条数（近 24h 有摘要的）；补发历史日期时不数条数——feeds.json 只留最近条目，
+  // 今日新内容条数（reportDate=今日，同归档页口径）；补发历史日期时不数条数——feeds.json 只留最近条目，
   // 数出来和归档页对不上，宁可不写
   let count = null;
   if (IS_TODAY) {
     const data = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
-    const dayAgo = Date.now() - 24 * 3600 * 1000;
-    count = (data.items || []).filter(
-      (i) => i.summary && new Date(i.pubDate).getTime() > dayAgo
-    ).length;
+    // 2026-12-03 起与归档页同口径：reportDate 由 generate-html 生成页面时回写，按「首次进报告」分组
+    count = (data.items || []).filter((i) => i.summary && i.reportDate === TARGET).length;
   }
 
   const [y, m, d] = TARGET.split('-');

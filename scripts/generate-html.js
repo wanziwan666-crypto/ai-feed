@@ -159,12 +159,15 @@ async function generate(data) {
       return t >= dayStart && t < dayEnd;
     });
   } else {
-    // 只展示最近 24 小时内容
-    allItems = (data.items || []).filter((item) => {
-      if (!item.pubDate) return true;
-      const age = (Date.now() - new Date(item.pubDate).getTime()) / (1000 * 60 * 60);
-      return age <= 24;
-    });
+    // 今日报告 = 摘要就绪且首次进报告（无 reportDate）的条目 + 今天已进过的（同日重跑累计视图）。
+    // 旧逻辑「pubDate 最近 24h」把 RSS 滞后 1-2 天的博客源（教育赛道全是这类）系统性排除在报告外：
+    // HN 条目发帖几分钟就进 RSS 永远在窗内，博客抓到时多已超窗，摘要做好也进不了任何页面
+    // （2026-12-03 发现：2 条 EdSurge 摘要完成后因 pubDate 超 24h 无处展示）。
+    // reportDate 在页面生成后回写，保证每条内容只进一次报告、以「摘要就绪日」归组。
+    const today = getDateStr();
+    allItems = (data.items || []).filter(
+      (i) => i.summary && (!i.reportDate || i.reportDate === today)
+    );
   }
   const dateStr = getDateStr();
   const count = allItems.length;
@@ -192,7 +195,7 @@ async function generate(data) {
   console.log('  Generating narrative...');
   const narrative = await generateNarrative(sortedByScore);
 
-  return `<!DOCTYPE html>
+  const html = `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -291,6 +294,7 @@ ${buildSection(eduItems, 'AI 教育', '🎓')}
 
 </body>
 </html>`;
+  return { html, allItems };
 }
 
 if (!fs.existsSync(FEEDS_PATH)) {
@@ -300,7 +304,7 @@ if (!fs.existsSync(FEEDS_PATH)) {
 
 (async () => {
   const data = JSON.parse(fs.readFileSync(FEEDS_PATH, 'utf8'));
-  const html = await generate(data);
+  const { html, allItems } = await generate(data);
 
   const dateStr = getDateStr();
   fs.mkdirSync(DOCS_DIR, { recursive: true });
@@ -314,6 +318,21 @@ if (!fs.existsSync(FEEDS_PATH)) {
         path.join(DATA_DIR, `feed-report-${dateStr}.html`),
       ];
   targets.forEach((t) => fs.writeFileSync(t, html, 'utf8'));
+
+  // 回写 reportDate：本次进报告的未标记条目记为本期日期（今日模式=今天，补历史=目标日），
+  // 已有 reportDate 的不覆盖。feeds.json 未入 git，回写不会与远端冲突。
+  let stamped = 0;
+  for (const item of allItems) {
+    if (!item.reportDate) {
+      item.reportDate = dateStr;
+      stamped++;
+    }
+  }
+  if (stamped > 0) {
+    data.lastUpdated = new Date().toISOString();
+    fs.writeFileSync(FEEDS_PATH, JSON.stringify(data, null, 2), 'utf-8');
+    console.log(`Stamped reportDate=${dateStr} on ${stamped} items`);
+  }
 
   console.log(`Done: ${targets.join(', ')}`);
   console.log(`Total items: ${data.items ? data.items.length : 0}`);
