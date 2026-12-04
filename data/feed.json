@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T14:11:36.849Z",
+  "generatedAt": "2026-12-04T03:00:47.047Z",
   "lookbackHours": 24,
-  "totalItems": 23,
+  "totalItems": 4,
   "items": [
     {
       "title": "jingyaogong/minimind",
       "link": "https://github.com/jingyaogong/minimind",
-      "pubDate": "2026-12-03T14:11:36.210Z",
-      "date": "2026-12-03T14:11:36.210Z",
+      "pubDate": "2026-12-04T03:00:36.048Z",
+      "date": "2026-12-04T03:00:36.048Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -15,224 +15,26 @@
       "guid": "https://github.com/jingyaogong/minimind"
     },
     {
-      "title": "Show HN: HotTakeChart – 2x2 quadrant chart and client-side WebCodecs MP4 maker",
-      "link": "https://hottakechart.com/gallery/en-indie-hackers/",
-      "pubDate": "Thu, 03 Dec 2026 13:41:03 +0000",
-      "date": "Thu, 03 Dec 2026 13:41:03 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://hottakechart.com/gallery/en-indie-hackers/\nComments URL: https://news.ycombinator.com/item?id=50745498\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745498"
+      "title": "Free Winter Coloring Pages for Kids",
+      "link": "https://blog.khanacademy.org/khan-kids-free-winter-coloring-pages-for-kids/",
+      "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "source": "Khan Academy · Blog",
+      "category": "ai-education",
+      "icon": "🎓",
+      "contentSnippet": "Updated December 2026 Winter break is a few weeks away. If you need something to keep little hands ... Read more\nThe post Free Winter Coloring Pages for Kids appeared first on Khan Academy Blog.",
+      "guid": "https://blog.khanacademy.org/?p=14545"
     },
     {
-      "title": "Show HN: Mochi runs on-device grammar correction in an iOS keyboard extension",
-      "link": "https://apps.apple.com/us/app/grammar-check-keyboard-mochi/id6838114791",
-      "pubDate": "Thu, 03 Dec 2026 13:38:21 +0000",
-      "date": "Thu, 03 Dec 2026 13:38:21 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://apps.apple.com/us/app/grammar-check-keyboard-mochi/id6838114791\nComments URL: https://news.ycombinator.com/item?id=50745461\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50745461"
-    },
-    {
-      "title": "Show HN: Stuck Hunt – Rex session cleanup game",
-      "link": "https://github.com/dshaw/stuckhunt",
-      "pubDate": "Thu, 03 Dec 2026 13:36:26 +0000",
-      "date": "Thu, 03 Dec 2026 13:36:26 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I hit the current session ceiling in Rex (64 sessions) and instead of spending 10 minutes trying to browse through old sessions, I spent an hour writing a game that renders in Rex that lets you preview and remove old sessions Duck Hunt style.\nComments URL: https://news.ycombinator.com/item?id=50745432\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745432"
-    },
-    {
-      "title": "Show HN: ProTracker 2 Clone Android Port",
-      "link": "https://vegnus.itch.io/protracker-2-clone-port",
-      "pubDate": "Thu, 03 Dec 2026 13:31:32 +0000",
-      "date": "Thu, 03 Dec 2026 13:31:32 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://vegnus.itch.io/protracker-2-clone-port\nComments URL: https://news.ycombinator.com/item?id=50745371\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745371"
-    },
-    {
-      "title": "Show HN: Advent of Networks '26",
-      "link": "https://advent-of-networks.pages.dev/",
-      "pubDate": "Thu, 03 Dec 2026 13:30:02 +0000",
-      "date": "Thu, 03 Dec 2026 13:30:02 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi everyone, this is advent of networks. I had an idea of making one for my sibling and thought why not share it with others!\nThere is no leaderboard or account creation, just some good puzzles. I want to cover different or niche ml topics through an introductory way.\nA bit late to the party but hope people find this enjoyable, feedback most appreciated!\nComments URL: https://news.ycombinator.com/item?id=50745342\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745342"
-    },
-    {
-      "title": "Show HN: Pqc-Audit – Audit OpenSSH ML-KEM, TLS 1.3 PQ, and WireGuard PSKs",
-      "link": "https://github.com/privatebyte-com/pqc-audit",
-      "pubDate": "Thu, 03 Dec 2026 13:29:40 +0000",
-      "date": "Thu, 03 Dec 2026 13:29:40 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/privatebyte-com/pqc-audit\nComments URL: https://news.ycombinator.com/item?id=50745332\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745332"
-    },
-    {
-      "title": "Show HN: MonkQL – A typed query language LLMs write to scan 13k stocks in 130ms",
-      "link": "https://monk.trade/blog/introducing-monkql",
-      "pubDate": "Thu, 03 Dec 2026 13:26:21 +0000",
-      "date": "Thu, 03 Dec 2026 13:26:21 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://monk.trade/blog/introducing-monkql\nComments URL: https://news.ycombinator.com/item?id=50745288\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745288"
-    },
-    {
-      "title": "Show HN: Faro – an open-source desktop SSH and SFTP client",
-      "link": "https://github.com/jhd3197/Faro",
-      "pubDate": "Thu, 03 Dec 2026 13:21:02 +0000",
-      "date": "Thu, 03 Dec 2026 13:21:02 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/jhd3197/Faro\nComments URL: https://news.ycombinator.com/item?id=50745213\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745213"
-    },
-    {
-      "title": "Show HN: Nova – coding agents that switch subscriptions when one hits its limit",
-      "link": "https://novaagents.com",
-      "pubDate": "Thu, 03 Dec 2026 13:17:17 +0000",
-      "date": "Thu, 03 Dec 2026 13:17:17 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://novaagents.com\nComments URL: https://news.ycombinator.com/item?id=50745169\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745169"
-    },
-    {
-      "title": "Show HN: Tiny 330KB ONNX face detector (humans+pets) and zero-GPL raster-to-SVG",
-      "link": "https://vectrari.com/oem/playground",
-      "pubDate": "Thu, 03 Dec 2026 13:12:19 +0000",
-      "date": "Thu, 03 Dec 2026 13:12:19 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://vectrari.com/oem/playground\nComments URL: https://news.ycombinator.com/item?id=50745105\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745105"
-    },
-    {
-      "title": "Show HN: Ribbonwash – animated mesh gradients from Bézier curves, 19 KB runtime",
-      "link": "https://ribbonwash.somestuff.app/app/",
-      "pubDate": "Thu, 03 Dec 2026 13:09:53 +0000",
-      "date": "Thu, 03 Dec 2026 13:09:53 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://ribbonwash.somestuff.app/app/\nComments URL: https://news.ycombinator.com/item?id=50745075\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745075"
-    },
-    {
-      "title": "Show HN: Dispatchmail – Native iOS client and dashboard for Resend",
-      "link": "https://apps.apple.com/us/app/dispatchmail-email-dashboard/id6839307909",
-      "pubDate": "Thu, 03 Dec 2026 13:08:42 +0000",
-      "date": "Thu, 03 Dec 2026 13:08:42 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://apps.apple.com/us/app/dispatchmail-email-dashboard/id6839307909\nComments URL: https://news.ycombinator.com/item?id=50745061\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50745061"
-    },
-    {
-      "title": "Show HN: We let our AI chief of staff give our product tour",
-      "link": "https://www.youtube.com/watch?v=wNTBftKVHtY",
-      "pubDate": "Thu, 03 Dec 2026 13:02:35 +0000",
-      "date": "Thu, 03 Dec 2026 13:02:35 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://www.youtube.com/watch?v=wNTBftKVHtY\nComments URL: https://news.ycombinator.com/item?id=50744989\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50744989"
-    },
-    {
-      "title": "Show HN: Three Rust CLIs for Oracle Cloud's Always Free ARM Server",
-      "link": "https://deeplab.tools/blog/oracle-always-free-toolkit/",
-      "pubDate": "Thu, 03 Dec 2026 12:53:55 +0000",
-      "date": "Thu, 03 Dec 2026 12:53:55 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://deeplab.tools/blog/oracle-always-free-toolkit/\nComments URL: https://news.ycombinator.com/item?id=50744907\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50744907"
-    },
-    {
-      "title": "Show HN: SentraShield Security – a free, open-source cybersecurity template",
-      "link": "https://alpha.webuilder.me/site/sentrashield-security",
-      "pubDate": "Thu, 03 Dec 2026 12:47:23 +0000",
-      "date": "Thu, 03 Dec 2026 12:47:23 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://alpha.webuilder.me/site/sentrashield-security\nComments URL: https://news.ycombinator.com/item?id=50744830\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50744830"
-    },
-    {
-      "title": "Show HN: Even – another opinionated agent workspace",
-      "link": "https://even.dev/",
-      "pubDate": "Thu, 03 Dec 2026 12:47:08 +0000",
-      "date": "Thu, 03 Dec 2026 12:47:08 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN, I'm Leo. I've been working on Even mostly for my own use, and I've decided to release it to the public.\nEven is under FSL-1.1-ALv2.\nEven is a desktop app where you can manage coding agents and build workflows and agents. I've added other features that I mostly need, and figured people whose workflows match mine might find them useful. Best to try it out and see.\nEverything needed to run it on desktop is in the repo, except some optional services like the relay for phone approvals. Code: h",
-      "guid": "https://news.ycombinator.com/item?id=50744825"
-    },
-    {
-      "title": "Show HN: A simple post-quantum site checker",
-      "link": "https://ohdear.app/tools/post-quantum-checker",
-      "pubDate": "Thu, 03 Dec 2026 12:46:27 +0000",
-      "date": "Thu, 03 Dec 2026 12:46:27 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://ohdear.app/tools/post-quantum-checker\nComments URL: https://news.ycombinator.com/item?id=50744814\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50744814"
-    },
-    {
-      "title": "Show HN: Coneshare, an open-source self-hosted DocSend and data room",
-      "link": "https://github.com/coneshare/coneshare",
-      "pubDate": "Thu, 03 Dec 2026 12:44:11 +0000",
-      "date": "Thu, 03 Dec 2026 12:44:11 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/coneshare/coneshare\nComments URL: https://news.ycombinator.com/item?id=50744793\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50744793"
-    },
-    {
-      "title": "Show HN: Self-hosted Buf-compatible Protobuf registry",
-      "link": "https://github.com/lynicis/hasir",
-      "pubDate": "Thu, 03 Dec 2026 12:29:06 +0000",
-      "date": "Thu, 03 Dec 2026 12:29:06 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/lynicis/hasir\nComments URL: https://news.ycombinator.com/item?id=50744633\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50744633"
-    },
-    {
-      "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
-      "link": "https://github.com/maxkxd/extremely-autonomous-agents",
-      "pubDate": "Thu, 03 Dec 2026 12:29:03 +0000",
-      "date": "Thu, 03 Dec 2026 12:29:03 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/maxkxd/extremely-autonomous-agents\nComments URL: https://news.ycombinator.com/item?id=50744631\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50744631"
+      "title": "How to toast the new year in 20 languages",
+      "link": "https://blog.duolingo.com/happy-new-year-translations/",
+      "pubDate": "Thu, 03 Dec 2026 13:00:00 GMT",
+      "date": "Thu, 03 Dec 2026 13:00:00 GMT",
+      "source": "Duolingo · Blog",
+      "category": "ai-education",
+      "icon": "🦉",
+      "contentSnippet": "Impress friends and family by welcoming the new year in a whopping 20 languages!",
+      "guid": "61b7678cec7899003bfe8cc4"
     },
     {
       "title": "Lexi's World",
@@ -244,17 +46,6 @@
       "icon": "🎒",
       "contentSnippet": "Discussion\n            |\n            Link",
       "guid": "https://www.producthunt.com/products/lexi-s-world"
-    },
-    {
-      "title": "Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It",
-      "link": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it",
-      "pubDate": "Thu, 03 Dec 2026 00:00:00 GMT",
-      "date": "Thu, 03 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "K-12 AI approaches should be multifaceted and, most importantly, include preparing students for a world transformed by AI.",
-      "guid": "post-guid-5D3503"
     }
   ]
 }
