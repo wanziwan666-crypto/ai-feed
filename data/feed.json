@@ -1,18 +1,249 @@
 {
-  "generatedAt": "2026-12-04T03:00:47.047Z",
+  "generatedAt": "2026-12-04T09:24:48.503Z",
   "lookbackHours": 24,
-  "totalItems": 4,
+  "totalItems": 24,
   "items": [
     {
       "title": "jingyaogong/minimind",
       "link": "https://github.com/jingyaogong/minimind",
-      "pubDate": "2026-12-04T03:00:36.048Z",
-      "date": "2026-12-04T03:00:36.048Z",
+      "pubDate": "2026-12-04T09:24:48.087Z",
+      "date": "2026-12-04T09:24:48.087Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\nhttps://jingyaogong.github.io/minimind\n\n \n \n\n \n \n \n \n     \n \n \n \n \n\n \n \n \n \n\"大道至简\"\n \n \n \n \n中文 | English\n \n \n \n \n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\n \n \nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n \n \n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。\n \n \nMiniMind 同时拓展了视觉模态模型 M",
       "guid": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "title": "Show HN: Oh-My-CPA – dashboard for all AI subscriptions (usage, cost, quotas)",
+      "link": "https://github.com/WizisCool/oh-my-cpa",
+      "pubDate": "Fri, 04 Dec 2026 09:20:05 +0000",
+      "date": "Fri, 04 Dec 2026 09:20:05 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/WizisCool/oh-my-cpa\nComments URL: https://news.ycombinator.com/item?id=50758413\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50758413"
+    },
+    {
+      "title": "Show HN: Find or Create Quick Elf Ideas for Tonight",
+      "link": "https://www.quickelfideas.com/",
+      "pubDate": "Fri, 04 Dec 2026 09:10:20 +0000",
+      "date": "Fri, 04 Dec 2026 09:10:20 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://www.quickelfideas.com/\nComments URL: https://news.ycombinator.com/item?id=50758336\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50758336"
+    },
+    {
+      "title": "Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly",
+      "link": "https://inferencejungle.com/",
+      "pubDate": "Fri, 04 Dec 2026 08:58:38 +0000",
+      "date": "Fri, 04 Dec 2026 08:58:38 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN! I’m Sait, one of the founders of Inference Jungle.\nI’ve been working with single board computers for 14 years and with NPUs for the past two. New boards and accelerators come out all the time, and buying and testing them to figure out which combination works best for an on-device AI model has become expensive and time consuming. I built Inference Jungle so anyone can test their model on real hardware before buying it.\nWe started with Raspberry Pi 5 boards paired with Hailo, DEEPX, or Memr",
+      "guid": "https://news.ycombinator.com/item?id=50758238"
+    },
+    {
+      "title": "Show HN: CarGame.Club",
+      "link": "https://cargame.club/",
+      "pubDate": "Fri, 04 Dec 2026 08:38:40 +0000",
+      "date": "Fri, 04 Dec 2026 08:38:40 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Heavily inspired by Trackmania and Polytrack. Fully deterministic gameplay and replays, a live leaderboard, and a fun little engine sim for pretty decent sounding engine noise.\nComments URL: https://news.ycombinator.com/item?id=50758092\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50758092"
+    },
+    {
+      "title": "Show HN: Six Sides – A world atlas of basalt columns",
+      "link": "https://cl3m.github.io/six-sides/",
+      "pubDate": "Fri, 04 Dec 2026 08:32:16 +0000",
+      "date": "Fri, 04 Dec 2026 08:32:16 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I was always interested by basalt columns, visited some over the years and kept a Google maps of them that I've never published due to lack of completeness and polish.\nWith the improvement of AI, I wanted to see if it could make sense to revisit the idea. So I’ve built a map that reference them. I’m not aware of any site like that, it is not groundbreaking but I did discover some cool sites that I've added to my bucket list. Data comes from my knowledge, searches, OSM and Wikipedia.\nEverything i",
+      "guid": "https://news.ycombinator.com/item?id=50758049"
+    },
+    {
+      "title": "Show HN: Ultra-Low Latency C++23 HFT Engine and Lock-Free Ring Buffers",
+      "link": "https://github.com/grfdsasdvef/awesome-hft-cpp23-internals",
+      "pubDate": "Fri, 04 Dec 2026 08:16:29 +0000",
+      "date": "Fri, 04 Dec 2026 08:16:29 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/grfdsasdvef/awesome-hft-cpp23-internals\nComments URL: https://news.ycombinator.com/item?id=50757915\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50757915"
+    },
+    {
+      "title": "Show HN: NiceScribe – Word-synced audio/video transcription (99 languages)",
+      "link": "https://nicescribe.com",
+      "pubDate": "Fri, 04 Dec 2026 08:12:11 +0000",
+      "date": "Fri, 04 Dec 2026 08:12:11 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://nicescribe.com\nComments URL: https://news.ycombinator.com/item?id=50757881\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50757881"
+    },
+    {
+      "title": "Show HN: Android input method that turns textfields into Vim",
+      "link": "https://github.com/tnelsond/tnevi",
+      "pubDate": "Fri, 04 Dec 2026 08:08:21 +0000",
+      "date": "Fri, 04 Dec 2026 08:08:21 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I was frustrated by not having good text editors on android, so I figured why not make the keyboard a text editor instead.\nComments URL: https://news.ycombinator.com/item?id=50757851\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50757851"
+    },
+    {
+      "title": "Show HN: 7 years from \"Yelp for sales\" to a business recommendation engine",
+      "link": "https://bizzit.ai/",
+      "pubDate": "Fri, 04 Dec 2026 07:46:11 +0000",
+      "date": "Fri, 04 Dec 2026 07:46:11 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Bit of a full-circle moment posting this here. I originally created this HN account in 2016 to look into YC for an early version of Bizzit. Whole story there but the idea spawned around then.\nIn Summer 2018, I applied for the W19 batch with what I used to call a \"Yelp for sales\" (pretty sure I still have the submission video somewhere).\nI got a follow-up from Dalton late that summer, though the timing didn't line up since I'd just joined a Series A company to do sales. That ended up being a shor",
+      "guid": "https://news.ycombinator.com/item?id=50757658"
+    },
+    {
+      "title": "Show HN: Turn your iCloud photos into videos and posters",
+      "link": "https://smarchone.github.io/memories/",
+      "pubDate": "Fri, 04 Dec 2026 07:32:13 +0000",
+      "date": "Fri, 04 Dec 2026 07:32:13 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Turn your iCloud photos into videos and posters, without downloading the library.\nstack : claude + osxphotos + remotion\nComments URL: https://news.ycombinator.com/item?id=50757567\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50757567"
+    },
+    {
+      "title": "Show HN: AI Model Calendar – Official deprecation dates across 5 providers",
+      "link": "https://aimodelcalendar.com/",
+      "pubDate": "Fri, 04 Dec 2026 07:09:54 +0000",
+      "date": "Fri, 04 Dec 2026 07:09:54 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://aimodelcalendar.com/\nComments URL: https://news.ycombinator.com/item?id=50757430\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50757430"
+    },
+    {
+      "title": "Show HN: KanuniLabs PivotGrid,Processing 1M Rows in Browser",
+      "link": "https://github.com/kanunilabsdev/support",
+      "pubDate": "Fri, 04 Dec 2026 06:38:38 +0000",
+      "date": "Fri, 04 Dec 2026 06:38:38 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi, we have been working on long time KanuniLabs Pivotgrid/Pivot Table for Javascript and React.\nSince the calculations are performed in the background by a seperate web worker, you can run it smoothly in your browser even with 1 million rows without putting a heavy load on it or causing it to freeze.\n1. Use it just like in Excel: Drag and drop fields, set dates as you like by day,week,month or year.Easily\nfilter columns using the keyboard or mouse.\n2. Calculations: Calculate cells in the data a",
+      "guid": "https://news.ycombinator.com/item?id=50757235"
+    },
+    {
+      "title": "Show HN: Thinpack.js – Pack tsc into a 9 MiB binary with QuickJS (vs 110M Bun)",
+      "link": "https://thinpack.dev/how-it-works",
+      "pubDate": "Fri, 04 Dec 2026 06:22:27 +0000",
+      "date": "Fri, 04 Dec 2026 06:22:27 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://thinpack.dev/how-it-works\nComments URL: https://news.ycombinator.com/item?id=50757121\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50757121"
+    },
+    {
+      "title": "Show HN: ISH – a Rust agent runtime with SDKs for six languages",
+      "link": "https://github.com/ish-harness/ish-harness",
+      "pubDate": "Fri, 04 Dec 2026 06:12:13 +0000",
+      "date": "Fri, 04 Dec 2026 06:12:13 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/ish-harness/ish-harness\nComments URL: https://news.ycombinator.com/item?id=50757057\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50757057"
+    },
+    {
+      "title": "Show HN: Extract 1000+ leads from an area in single go can pause Play anytime",
+      "link": "https://github.com/userisaziz/google-maps-leads-scraper",
+      "pubDate": "Fri, 04 Dec 2026 05:54:23 +0000",
+      "date": "Fri, 04 Dec 2026 05:54:23 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I made a tool to extract leads from maps tile by tile fully structured leads no API subscription fully 100% local can pause resume stop anytime\nCan extract structured leads \nIn one go\nComments URL: https://news.ycombinator.com/item?id=50756940\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50756940"
+    },
+    {
+      "title": "Show HN: Nails, a Rails-inspired web framework in Rust",
+      "link": "https://github.com/wesleygrimes/nails",
+      "pubDate": "Fri, 04 Dec 2026 03:44:52 +0000",
+      "date": "Fri, 04 Dec 2026 03:44:52 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/wesleygrimes/nails\nComments URL: https://news.ycombinator.com/item?id=50756178\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50756178"
+    },
+    {
+      "title": "Show HN: HopLeads – contactable leads from public filings and tenders",
+      "link": "https://hopleads.com/",
+      "pubDate": "Fri, 04 Dec 2026 02:56:37 +0000",
+      "date": "Fri, 04 Dec 2026 02:56:37 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://hopleads.com/\nComments URL: https://news.ycombinator.com/item?id=50755793\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50755793"
+    },
+    {
+      "title": "Show HN: Melon – an open-source browser with agent orchestration and remote dev",
+      "link": "https://melon.surf/",
+      "pubDate": "Fri, 04 Dec 2026 02:50:12 +0000",
+      "date": "Fri, 04 Dec 2026 02:50:12 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "A chromium-based browser combining arc-style spaces, an integrated ID and native Claude/Codex orchestration.\nEn-to-end encrypted workspace sync and remote access to agents, terminals and files on your own machines.\nComments URL: https://news.ycombinator.com/item?id=50755729\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50755729"
+    },
+    {
+      "title": "Show HN: Middle Word Hub – Daily word-guessing game based on binary search",
+      "link": "https://middlewordhub.com/",
+      "pubDate": "Fri, 04 Dec 2026 02:34:19 +0000",
+      "date": "Fri, 04 Dec 2026 02:34:19 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://middlewordhub.com/\nComments URL: https://news.ycombinator.com/item?id=50755611\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50755611"
+    },
+    {
+      "title": "Show HN: Linedesk – Open-source AI phone receptionist you can self-host",
+      "link": "https://github.com/linedesk/linedesk",
+      "pubDate": "Fri, 04 Dec 2026 02:29:01 +0000",
+      "date": "Fri, 04 Dec 2026 02:29:01 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/linedesk/linedesk\nComments URL: https://news.ycombinator.com/item?id=50755573\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50755573"
+    },
+    {
+      "title": "Capies",
+      "link": "https://www.producthunt.com/products/capies",
+      "pubDate": "2026-12-03T18:09:39.000Z",
+      "date": "2026-12-03T18:09:39.000Z",
+      "source": "Product Hunt · AI",
+      "category": "new-tools",
+      "icon": "🆕",
+      "contentSnippet": "Discussion\n            |\n            Link",
+      "guid": "https://www.producthunt.com/products/capies"
     },
     {
       "title": "Free Winter Coloring Pages for Kids",
@@ -35,17 +266,6 @@
       "icon": "🦉",
       "contentSnippet": "Impress friends and family by welcoming the new year in a whopping 20 languages!",
       "guid": "61b7678cec7899003bfe8cc4"
-    },
-    {
-      "title": "Lexi's World",
-      "link": "https://www.producthunt.com/products/lexi-s-world",
-      "pubDate": "2026-12-03T06:08:39.000Z",
-      "date": "2026-12-03T06:08:39.000Z",
-      "source": "Product Hunt · Education",
-      "category": "ai-education",
-      "icon": "🎒",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/lexi-s-world"
     }
   ]
 }
