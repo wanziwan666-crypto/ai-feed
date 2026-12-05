@@ -1,18 +1,106 @@
 {
-  "generatedAt": "2026-12-05T03:00:20.547Z",
+  "generatedAt": "2026-12-05T05:21:51.898Z",
   "lookbackHours": 24,
   "totalItems": 21,
   "items": [
     {
       "title": "jingyaogong/minimind",
       "link": "https://github.com/jingyaogong/minimind",
-      "pubDate": "2026-12-05T03:00:17.238Z",
-      "date": "2026-12-05T03:00:17.239Z",
+      "pubDate": "2026-12-05T05:21:51.405Z",
+      "date": "2026-12-05T05:21:51.405Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\nhttps://jingyaogong.github.io/minimind\n\n \n \n\n \n \n \n \n     \n \n \n \n \n\n \n \n \n \n\"大道至简\"\n \n \n \n \n中文 | English\n \n \n \n \n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\n \n \nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n \n \n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。\n \n \nMiniMind 同时拓展了视觉模态模型 M",
       "guid": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "title": "Show HN: Lord of the Maps",
+      "link": "https://alanvillalobos.github.io/lord-of-the-maps/",
+      "pubDate": "Sat, 05 Dec 2026 04:40:38 +0000",
+      "date": "Sat, 05 Dec 2026 04:40:38 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I’ve always wanted to delve into stylizing maps, but never really made the time to learn. So, for the last couple evenings (possibly prompted by watching season 3 of Rings of Power), I Claude-coded my way through a tool I’ve always wanted: A way to imagine your local surroundings as part of Tolkien’s universe.\nI did a quick search to see if someone had already made one of these, and did not find one, but I’m sure there are probably more than one. Most of the tradeoffs have been made in favor of ",
+      "guid": "https://news.ycombinator.com/item?id=50770324"
+    },
+    {
+      "title": "Show HN: Rust Commander",
+      "link": "https://github.com/hbbio/rc",
+      "pubDate": "Sat, 05 Dec 2026 03:50:03 +0000",
+      "date": "Sat, 05 Dec 2026 03:50:03 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/hbbio/rc\nComments URL: https://news.ycombinator.com/item?id=50770044\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50770044"
+    },
+    {
+      "title": "Show HN: Genas – Dated, Base-anchored records of public A2A agent cards",
+      "link": "https://genas.io/",
+      "pubDate": "Sat, 05 Dec 2026 03:43:34 +0000",
+      "date": "Sat, 05 Dec 2026 03:43:34 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://genas.io/\nComments URL: https://news.ycombinator.com/item?id=50770005\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50770005"
+    },
+    {
+      "title": "Show HN: Singapore ACRA (2.13M entities) and GST API, MCP server, CSV checker",
+      "link": "https://oxaide.com/developers",
+      "pubDate": "Sat, 05 Dec 2026 03:16:48 +0000",
+      "date": "Sat, 05 Dec 2026 03:16:48 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://oxaide.com/developers\nComments URL: https://news.ycombinator.com/item?id=50769847\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50769847"
+    },
+    {
+      "title": "Show HN: KiwiBasil – MangoMint Data Export",
+      "link": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
+      "pubDate": "Sat, 05 Dec 2026 03:13:21 +0000",
+      "date": "Sat, 05 Dec 2026 03:13:21 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "MangoMint is a booking/scheduling SaaS for salons and spas. It's got a great customer-facing UX but the internal reporting is... lacking. Data exports are limited, cumbersome, highly opinionated, gappy, and sometimes flat-out wrong. Ironically, the easiest way to receive a full data export from Mangomint has been to cancel the subscription. (Until now!)\nKiwiBasil is a Chrome extension that lets you download your MangoMint history into one Excel file. Appointments, sales, payments, tips, clients,",
+      "guid": "https://news.ycombinator.com/item?id=50769832"
+    },
+    {
+      "title": "Show HN: Hypothesis-Driven Autoresearch for DL Research",
+      "link": "https://github.com/JonnaMat/magic-machine",
+      "pubDate": "Sat, 05 Dec 2026 02:55:17 +0000",
+      "date": "Sat, 05 Dec 2026 02:55:17 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/JonnaMat/magic-machine\nComments URL: https://news.ycombinator.com/item?id=50769712\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50769712"
+    },
+    {
+      "title": "Show HN: Ferrow – a local-first Markdown vault with reversible AI agents",
+      "link": "https://ferrow.ai/",
+      "pubDate": "Sat, 05 Dec 2026 02:36:50 +0000",
+      "date": "Sat, 05 Dec 2026 02:36:50 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://ferrow.ai/\nComments URL: https://news.ycombinator.com/item?id=50769593\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50769593"
+    },
+    {
+      "title": "Show HN: Claude Wrapped 2026",
+      "link": "https://claude.ai/artifact/HhycTJBv68VtudDyMd3acJ",
+      "pubDate": "Sat, 05 Dec 2026 01:39:34 +0000",
+      "date": "Sat, 05 Dec 2026 01:39:34 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://claude.ai/artifact/HhycTJBv68VtudDyMd3acJ\nComments URL: https://news.ycombinator.com/item?id=50769254\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50769254"
     },
     {
       "title": "Show HN: I built the world's strongest classical chess engine",
@@ -145,94 +233,6 @@
       "icon": "🔨",
       "contentSnippet": "Article URL: https://github.com/arsentev-ai/arsguard\nComments URL: https://news.ycombinator.com/item?id=50767881\nPoints: 1\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50767881"
-    },
-    {
-      "title": "Show HN: Have a MIDI Controller? Learn in the Browser",
-      "link": "https://dennisforbes.ca/include/static/2026/12/clavierlab/index.html",
-      "pubDate": "Fri, 04 Dec 2026 22:34:11 +0000",
-      "date": "Fri, 04 Dec 2026 22:34:11 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Safari doesn't support the web MIDI API, so use a Chromium-based or Firefox browser.\nComments URL: https://news.ycombinator.com/item?id=50767843\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50767843"
-    },
-    {
-      "title": "Show HN: NeuroGit-GFN – Edit LLM knowledge and behavior, tracked like Git",
-      "link": "https://pallakatos.github.io/neurogit-gfn/demo/",
-      "pubDate": "Fri, 04 Dec 2026 22:21:58 +0000",
-      "date": "Fri, 04 Dec 2026 22:21:58 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://pallakatos.github.io/neurogit-gfn/demo/\nComments URL: https://news.ycombinator.com/item?id=50767736\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50767736"
-    },
-    {
-      "title": "Show HN: Mexos, a map of Mexico with official public data",
-      "link": "https://mexos.app/",
-      "pubDate": "Fri, 04 Dec 2026 22:16:28 +0000",
-      "date": "Fri, 04 Dec 2026 22:16:28 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN,\nI made a map of Mexico that shows public government data. You can color the country by factors like poverty, crime, or schooling, and drill down from states to municipalities and, in cities, to AGEBs, which are small census areas.\nIn Mexico, the public data is good, but it's not easy to consume and visualize.\nThe data comes from 29 government sources, like INEGI, CONEVAL, and Banxico.\nThere is also a read-only MCP server, so your agent can query the data.\nComments URL: https://news.ycombi",
-      "guid": "https://news.ycombinator.com/item?id=50767688"
-    },
-    {
-      "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
-      "link": "https://github.com/thesnarkitecht/pragmatik",
-      "pubDate": "Fri, 04 Dec 2026 22:06:00 +0000",
-      "date": "Fri, 04 Dec 2026 22:06:00 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Using custom kernels and relentlessly optimizing software can drive bigger gains, as demonstrated here. Unlocking full hardware potential with AI is something that is now possible.\nComments URL: https://news.ycombinator.com/item?id=50767558\nPoints: 3\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50767558"
-    },
-    {
-      "title": "Show HN: Tunefuse – snappy Apple music player for macOS",
-      "link": "https://tunefuse.app/",
-      "pubDate": "Fri, 04 Dec 2026 21:57:40 +0000",
-      "date": "Fri, 04 Dec 2026 21:57:40 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi,\na while ago I posted that I was looking for beta testers for my Apple Music player for macOS. It has been out for more than a month now and just wanted to share it here in case anyone is also frustrated with AM on the Mac.\nAs a Lead iOS Dev at my main job, where we are working with Metal or SwiftUI mostly, it's been pretty fun to do many roundtrips with the Instruments in Xcode and find the intricacies of lower lever frameworks like CoreText - it's crazy fast even compared to AppKit's NSLabe",
-      "guid": "https://news.ycombinator.com/item?id=50767483"
-    },
-    {
-      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-      "link": "https://superdurable.io/",
-      "pubDate": "Fri, 04 Dec 2026 21:39:40 +0000",
-      "date": "Fri, 04 Dec 2026 21:39:40 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.\nhttps://github.com/superdurable/dex\nIt's zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).\nIt's easy to operate - single binary wit",
-      "guid": "https://news.ycombinator.com/item?id=50767278"
-    },
-    {
-      "title": "Show HN: Stk, an agent-native web framework with a built-in verification loop",
-      "link": "https://stkit.dev/",
-      "pubDate": "Fri, 04 Dec 2026 21:34:41 +0000",
-      "date": "Fri, 04 Dec 2026 21:34:41 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://stkit.dev/\nComments URL: https://news.ycombinator.com/item?id=50767221\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50767221"
-    },
-    {
-      "title": "Show HN: An Interpretability CTF",
-      "link": "https://sarhaangulati.com/squirrel/",
-      "pubDate": "Fri, 04 Dec 2026 21:33:11 +0000",
-      "date": "Fri, 04 Dec 2026 21:33:11 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://sarhaangulati.com/squirrel/\nComments URL: https://news.ycombinator.com/item?id=50767203\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50767203"
     }
   ]
 }
