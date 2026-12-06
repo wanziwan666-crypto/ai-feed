@@ -1,18 +1,128 @@
 {
-  "generatedAt": "2026-12-05T23:38:16.578Z",
+  "generatedAt": "2026-12-06T04:58:13.106Z",
   "lookbackHours": 24,
   "totalItems": 21,
   "items": [
     {
       "title": "jingyaogong/minimind",
       "link": "https://github.com/jingyaogong/minimind",
-      "pubDate": "2026-12-05T23:38:16.134Z",
-      "date": "2026-12-05T23:38:16.134Z",
+      "pubDate": "2026-12-06T04:58:12.618Z",
+      "date": "2026-12-06T04:58:12.618Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\nhttps://jingyaogong.github.io/minimind\n\n \n \n\n \n \n \n \n     \n \n \n \n \n\n \n \n \n \n\"大道至简\"\n \n \n \n \n中文 | English\n \n \n \n \n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\n \n \nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n \n \n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。\n \n \nMiniMind 同时拓展了视觉模态模型 M",
       "guid": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "title": "Show HN: Photonic Reservoir Compressor – Hybrid Sin Optical and RANS Compression",
+      "link": "https://github.com/synthesis496/photonic-reservoir-compressor/",
+      "pubDate": "Sun, 06 Dec 2026 02:34:41 +0000",
+      "date": "Sun, 06 Dec 2026 02:34:41 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/synthesis496/photonic-reservoir-compressor/\nComments URL: https://news.ycombinator.com/item?id=50780315\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50780315"
+    },
+    {
+      "title": "Show HN: Bebox – back end in a box, inside a single process",
+      "link": "https://bebox.run",
+      "pubDate": "Sun, 06 Dec 2026 02:25:51 +0000",
+      "date": "Sun, 06 Dec 2026 02:25:51 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "api router, database, route handlers, and more, all in one process.\ncache settings, auth checks, rate limiting, etc are configured in a TOML.\nwrite your handlers in virtually any language, and even mix and match languages\nComments URL: https://news.ycombinator.com/item?id=50780266\nPoints: 8\n# Comments: 2",
+      "guid": "https://news.ycombinator.com/item?id=50780266"
+    },
+    {
+      "title": "Show HN: Hexplained.dev – What's in This File?",
+      "link": "https://hexplained.dev/",
+      "pubDate": "Sun, 06 Dec 2026 02:00:14 +0000",
+      "date": "Sun, 06 Dec 2026 02:00:14 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I’ve always loved digging in to code, reversing it, and figuring out how it is structured. It is fun to learn how things work at lower levels and some of the obscure details of what makes up a Java .class file, a Mac binary, or a Windows DLL. I’ve been working on building HexPlained.dev, which is kinda like xxd + a lot of context and explanation.\nIf you’ve ever wondered what any of these files look like underneath or what the various parts of them mean/do this is a fun site! Admittedly, there ar",
+      "guid": "https://news.ycombinator.com/item?id=50780135"
+    },
+    {
+      "title": "Show HN: Build a Research Empire Game",
+      "link": "https://pubper.frontpageintelligence.ai/",
+      "pubDate": "Sun, 06 Dec 2026 01:47:49 +0000",
+      "date": "Sun, 06 Dec 2026 01:47:49 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I was speaking with a professor and I asked them if they were interested in using AI to find and apply for grants with the aim of building a research empire. They didnt take to the idea so I built a game to simulate being a researcher who wants to achieve tenure and global research dominance.\nComments URL: https://news.ycombinator.com/item?id=50780064\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50780064"
+    },
+    {
+      "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+      "link": "https://news.ycombinator.com/item?id=50779728",
+      "pubDate": "Sun, 06 Dec 2026 00:54:13 +0000",
+      "date": "Sun, 06 Dec 2026 00:54:13 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "My taxonomy: cooperative environments comprise 3 first class citizens - Documents, Data and Code.\nThe glue code to service immutable Docs (text, media) was replaced with introduction of HTTP/HTML by Sir Tim.\nMutable Data for multi-user environments are still challenging because synced transactions are not trivial. Many low-no-code platforms cater some ways to create/access Databases. Kind of second class citizens?!\nThe most complex case is the Code with many tech stacks and methodologies and too",
+      "guid": "https://news.ycombinator.com/item?id=50779728"
+    },
+    {
+      "title": "Show HN: LabShelf – Papers, executable notes, and manuscripts in VS Code",
+      "link": "https://labshelf.org/",
+      "pubDate": "Sun, 06 Dec 2026 00:51:15 +0000",
+      "date": "Sun, 06 Dec 2026 00:51:15 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I’m an undergrad in Brazil. I started building LabShelf an extension for VS Code when I began a research project at my university earlier this year. I was writing LaTeX in Overleaf, keeping papers in a reference manager, and doing calculations in Mathematica. And in Mathematica even putting a few lines of LaTeX between code cells was tedious. I wanted to keep my notes, code, and manuscript together so I could share the whole project with my advisor in one go, without having to share file by file",
+      "guid": "https://news.ycombinator.com/item?id=50779711"
+    },
+    {
+      "title": "Show HN: Photo Diagram – Zero-signup browser tool for studio lighting setups",
+      "link": "https://allutility.net/en/tools/photo-diagram",
+      "pubDate": "Sun, 06 Dec 2026 00:46:34 +0000",
+      "date": "Sun, 06 Dec 2026 00:46:34 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://allutility.net/en/tools/photo-diagram\nComments URL: https://news.ycombinator.com/item?id=50779677\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50779677"
+    },
+    {
+      "title": "Show HN: Giraffe – A read-only Git graph for all your projects (Mac)",
+      "link": "https://giraffe.nick.earth/",
+      "pubDate": "Sun, 06 Dec 2026 00:18:08 +0000",
+      "date": "Sun, 06 Dec 2026 00:18:08 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://giraffe.nick.earth/\nComments URL: https://news.ycombinator.com/item?id=50779516\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50779516"
+    },
+    {
+      "title": "Show HN: Importing into Apple Journal by writing to its Core Data store",
+      "link": "https://github.com/gabrieljoel/apple-journal-import",
+      "pubDate": "Sat, 05 Dec 2026 23:31:18 +0000",
+      "date": "Sat, 05 Dec 2026 23:31:18 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/gabrieljoel/apple-journal-import\nComments URL: https://news.ycombinator.com/item?id=50779149\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50779149"
+    },
+    {
+      "title": "Show HN: Pqkit – scan a codebase for crypto a quantum computer will break",
+      "link": "https://github.com/loperdev/pqkit",
+      "pubDate": "Sat, 05 Dec 2026 23:29:53 +0000",
+      "date": "Sat, 05 Dec 2026 23:29:53 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/loperdev/pqkit\nComments URL: https://news.ycombinator.com/item?id=50779137\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50779137"
     },
     {
       "title": "Show HN: Crown Daily – three new skill games a day, the same for everyone",
@@ -33,7 +143,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://fishwrangler.com/\nComments URL: https://news.ycombinator.com/item?id=50778771\nPoints: 1\n# Comments: 1",
+      "contentSnippet": "Article URL: https://fishwrangler.com/\nComments URL: https://news.ycombinator.com/item?id=50778771\nPoints: 2\n# Comments: 1",
       "guid": "https://news.ycombinator.com/item?id=50778771"
     },
     {
@@ -55,7 +165,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/nichochar/ari\nComments URL: https://news.ycombinator.com/item?id=50778562\nPoints: 3\n# Comments: 0",
+      "contentSnippet": "Article URL: https://github.com/nichochar/ari\nComments URL: https://news.ycombinator.com/item?id=50778562\nPoints: 6\n# Comments: 1",
       "guid": "https://news.ycombinator.com/item?id=50778562"
     },
     {
@@ -77,7 +187,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://d20bench.com\nComments URL: https://news.ycombinator.com/item?id=50778122\nPoints: 7\n# Comments: 1",
+      "contentSnippet": "Article URL: https://d20bench.com\nComments URL: https://news.ycombinator.com/item?id=50778122\nPoints: 26\n# Comments: 1",
       "guid": "https://news.ycombinator.com/item?id=50778122"
     },
     {
@@ -123,116 +233,6 @@
       "icon": "🔨",
       "contentSnippet": "This player packs some serious hardware, but plagued by poor software - a common theme in this niche unfortunately.\ndiscfw is new rootfs built in buildroot on top of stock kernel. Among improvements to performance and functionality is also about 20% more power-efficient. The published binary does not contain any proprietary blobs - instead it loads a few necessary blobs from the player's own recovery partition. The player is much more usable now, and the ultimate goal is to port latest kernel an",
       "guid": "https://news.ycombinator.com/item?id=50777569"
-    },
-    {
-      "title": "Show HN: EXU, lightweight mail admin in Crystal for Exim, Dovecot, and Caddy",
-      "link": "https://gitlab.com/renich/exu",
-      "pubDate": "Sat, 05 Dec 2026 20:33:06 +0000",
-      "date": "Sat, 05 Dec 2026 20:33:06 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://gitlab.com/renich/exu\nComments URL: https://news.ycombinator.com/item?id=50777534\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50777534"
-    },
-    {
-      "title": "Show HN: Status Pane – steer your AI agent's plan in real-time via terminal pane",
-      "link": "https://github.com/naorlov/status-pane",
-      "pubDate": "Sat, 05 Dec 2026 19:55:52 +0000",
-      "date": "Sat, 05 Dec 2026 19:55:52 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I was tired of constantly forgetting what my coding agent does now and will do later, so I extracted that into separate simple planning and status pane. Works from the box with Rex, iTerm and others are coming\nComments URL: https://news.ycombinator.com/item?id=50777205\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50777205"
-    },
-    {
-      "title": "Show HN: The Million Dollar Homepage, but on the Mona Lisa",
-      "link": "https://www.milliondollarmonalisa.com",
-      "pubDate": "Sat, 05 Dec 2026 19:54:07 +0000",
-      "date": "Sat, 05 Dec 2026 19:54:07 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://www.milliondollarmonalisa.com\nComments URL: https://news.ycombinator.com/item?id=50777184\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50777184"
-    },
-    {
-      "title": "Show HN: SN-16C, an HP-16C emulator for macOS checked against HP's firmware",
-      "link": "https://sn16c.com/",
-      "pubDate": "Sat, 05 Dec 2026 19:53:37 +0000",
-      "date": "Sat, 05 Dec 2026 19:53:37 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey HN, I built SN-16C, an HP-16C emulator for macOS.\nHewlett-Packard made the HP-16C \"Computer Scientist\" from 1982 to 1989. It came out the same year I started programming professionally, and I used one for years. I loved it. These days working ones go for $200 and up on eBay. I built SN-16C so anyone with a Mac can have one for free.\nI plan to port SN-16C to Windows and Linux in the future.\nComments URL: https://news.ycombinator.com/item?id=50777179\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50777179"
-    },
-    {
-      "title": "Show HN: Keep the AI polish. Show your human thinking for social media posts",
-      "link": "https://original-thinking.github.io/",
-      "pubDate": "Sat, 05 Dec 2026 19:15:52 +0000",
-      "date": "Sat, 05 Dec 2026 19:15:52 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://original-thinking.github.io/\nComments URL: https://news.ycombinator.com/item?id=50776821\nPoints: 3\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50776821"
-    },
-    {
-      "title": "Show HN: A lightweight, no-fuss Hacker News client for your terminal",
-      "link": "https://github.com/jsattler/hn",
-      "pubDate": "Sat, 05 Dec 2026 19:01:11 +0000",
-      "date": "Sat, 05 Dec 2026 19:01:11 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/jsattler/hn\nComments URL: https://news.ycombinator.com/item?id=50776665\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50776665"
-    },
-    {
-      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-      "link": "https://ibexlang.org/polars.html",
-      "pubDate": "Sat, 05 Dec 2026 18:37:56 +0000",
-      "date": "Sat, 05 Dec 2026 18:37:56 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:\n    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n\n- h2o groupby: 2.2x faster on 1 core, 1.6x on 8\n- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)\n- h2o joins: 27% faster on 1 core, 13% slower on 8\nOf 3,519 queries from Polars' test suite, 2,3",
-      "guid": "https://news.ycombinator.com/item?id=50776426"
-    },
-    {
-      "title": "Show HN: 3,700 AI UGC reactions for TikTok and Instagram to promote your app",
-      "link": "https://www.ugcreactionvideos.com/",
-      "pubDate": "Sat, 05 Dec 2026 18:34:40 +0000",
-      "date": "Sat, 05 Dec 2026 18:34:40 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://www.ugcreactionvideos.com/\nComments URL: https://news.ycombinator.com/item?id=50776387\nPoints: 6\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50776387"
-    },
-    {
-      "title": "Show HN: Tether Relay – connection tunneling from your hotspot-connected laptop",
-      "link": "https://github.com/nikhilshinday/tether-relay",
-      "pubDate": "Sat, 05 Dec 2026 18:33:59 +0000",
-      "date": "Sat, 05 Dec 2026 18:33:59 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey HN! I created a simple iOS app and companion Mac App to tunnel network packets through your phone. It helps a ton when traveling and needing a reliable internet connection!\nI built it because PairVPN has become really unreliable, and I wanted to make something that would let me work on the long train rides up and down the CA coast.\nGive it a build and let me know what you think!\nComments URL: https://news.ycombinator.com/item?id=50776380\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50776380"
-    },
-    {
-      "title": "Show HN: I built Yapped, a WhatsApp Wrapped that runs in the browser",
-      "link": "https://yapped.devwithcoffee.com/",
-      "pubDate": "Sat, 05 Dec 2026 18:29:08 +0000",
-      "date": "Sat, 05 Dec 2026 18:29:08 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://yapped.devwithcoffee.com/\nComments URL: https://news.ycombinator.com/item?id=50776334\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50776334"
     }
   ]
 }
