@@ -1,118 +1,8 @@
 {
-  "generatedAt": "2026-12-08T05:57:41.561Z",
+  "generatedAt": "2026-12-08T03:37:04.234Z",
   "lookbackHours": 24,
-  "totalItems": 20,
+  "totalItems": 21,
   "items": [
-    {
-      "title": "Show HN: Hook and Cliff – which AI short-drama story lanes are growing this week",
-      "link": "https://www.hookandcliff.com",
-      "pubDate": "Tue, 08 Dec 2026 05:31:12 +0000",
-      "date": "Tue, 08 Dec 2026 05:31:12 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://www.hookandcliff.com\nComments URL: https://news.ycombinator.com/item?id=50804624\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50804624"
-    },
-    {
-      "title": "Show HN: Pogosh – a clinical decision support API that reads the chart first",
-      "link": "https://pogosh.com/try",
-      "pubDate": "Tue, 08 Dec 2026 05:18:46 +0000",
-      "date": "Tue, 08 Dec 2026 05:18:46 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://pogosh.com/try\nComments URL: https://news.ycombinator.com/item?id=50804551\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50804551"
-    },
-    {
-      "title": "Show HN: HonestRepair Software on the HRProprietary Engine",
-      "link": "https://github.com/zelon88/zelon88",
-      "pubDate": "Tue, 08 Dec 2026 05:08:35 +0000",
-      "date": "Tue, 08 Dec 2026 05:08:35 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/zelon88/zelon88\nComments URL: https://news.ycombinator.com/item?id=50804505\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50804505"
-    },
-    {
-      "title": "Show HN: Quantized.uk – LLM VRAM calculator calibrated on real runs",
-      "link": "https://quantized.uk/tools/vram-calc/",
-      "pubDate": "Tue, 08 Dec 2026 05:05:37 +0000",
-      "date": "Tue, 08 Dec 2026 05:05:37 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://quantized.uk/tools/vram-calc/\nComments URL: https://news.ycombinator.com/item?id=50804490\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50804490"
-    },
-    {
-      "title": "Show HN: See how semantic search ranks text, with Spring Boot and pgvector",
-      "link": "https://github.com/kingofalldevs/Spring-RAG-Example",
-      "pubDate": "Tue, 08 Dec 2026 04:58:01 +0000",
-      "date": "Tue, 08 Dec 2026 04:58:01 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/kingofalldevs/Spring-RAG-Example\nComments URL: https://news.ycombinator.com/item?id=50804441\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50804441"
-    },
-    {
-      "title": "Show HN: Meowdoku – a daily cat logic puzzle with one unique solution",
-      "link": "https://meowdokugame.app/",
-      "pubDate": "Tue, 08 Dec 2026 04:21:19 +0000",
-      "date": "Tue, 08 Dec 2026 04:21:19 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://meowdokugame.app/\nComments URL: https://news.ycombinator.com/item?id=50804195\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50804195"
-    },
-    {
-      "title": "Show HN: Modern Symlink, Create Symlinks from the Context Menu",
-      "link": "https://apps.microsoft.com/detail/9n9qgv58x9lb?hl=en-US&gl=US",
-      "pubDate": "Tue, 08 Dec 2026 04:03:23 +0000",
-      "date": "Tue, 08 Dec 2026 04:03:23 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I made a simple Windows 11 context menu tool for creating symlinks, junctions, and hard links.\nI'd been using an older app for this, but a few things bugged me about it: its options were buried under \"Show more options\" in the Windows 11 context menu, I couldn't create a link by right-clicking empty space in the folder I was in or on the desktop, and it came with a lot of extra features I didn't need. So I built a modern replacement that does just three things: symlinks, junctions, and hard link",
-      "guid": "https://news.ycombinator.com/item?id=50804089"
-    },
-    {
-      "title": "Show HN: Dewil – Serverless Illustration SNS Built on Veilid and JPEG XL",
-      "link": "https://github.com/moli-green/moli-sns",
-      "pubDate": "Tue, 08 Dec 2026 03:51:19 +0000",
-      "date": "Tue, 08 Dec 2026 03:51:19 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/moli-green/moli-sns\nComments URL: https://news.ycombinator.com/item?id=50804023\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50804023"
-    },
-    {
-      "title": "Show HN: Notes – a local-first Notion alternative in one small Go binary",
-      "link": "https://github.com/mcxen/notes",
-      "pubDate": "Tue, 08 Dec 2026 03:13:28 +0000",
-      "date": "Tue, 08 Dec 2026 03:13:28 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/mcxen/notes\nComments URL: https://news.ycombinator.com/item?id=50803803\nPoints: 3\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50803803"
-    },
-    {
-      "title": "Show HN: Ledgerdove – Schedule C bookkeeping that runs in the browser",
-      "link": "https://ledgerdove.pages.dev/",
-      "pubDate": "Tue, 08 Dec 2026 03:04:05 +0000",
-      "date": "Tue, 08 Dec 2026 03:04:05 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://ledgerdove.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50803748\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50803748"
-    },
     {
       "title": "Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses",
       "link": "https://github.com/agentcapsule/agent-capsule",
@@ -132,7 +22,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en_US\nComments URL: https://news.ycombinator.com/item?id=50803605\nPoints: 3\n# Comments: 0",
+      "contentSnippet": "Article URL: https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en_US\nComments URL: https://news.ycombinator.com/item?id=50803605\nPoints: 2\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50803605"
     },
     {
@@ -143,7 +33,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/plannotator/artifact-server\nComments URL: https://news.ycombinator.com/item?id=50803533\nPoints: 2\n# Comments: 0",
+      "contentSnippet": "Article URL: https://github.com/plannotator/artifact-server\nComments URL: https://news.ycombinator.com/item?id=50803533\nPoints: 1\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50803533"
     },
     {
@@ -165,7 +55,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://nbtcarplay.com/\nComments URL: https://news.ycombinator.com/item?id=50803378\nPoints: 2\n# Comments: 0",
+      "contentSnippet": "Article URL: https://nbtcarplay.com/\nComments URL: https://news.ycombinator.com/item?id=50803378\nPoints: 1\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50803378"
     },
     {
@@ -176,7 +66,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://postbirdapp.com/\nComments URL: https://news.ycombinator.com/item?id=50803342\nPoints: 32\n# Comments: 5",
+      "contentSnippet": "Article URL: https://postbirdapp.com/\nComments URL: https://news.ycombinator.com/item?id=50803342\nPoints: 7\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50803342"
     },
     {
@@ -198,7 +88,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Kernel-Hunter/vesper\nComments URL: https://news.ycombinator.com/item?id=50803039\nPoints: 3\n# Comments: 1",
+      "contentSnippet": "Article URL: https://github.com/Kernel-Hunter/vesper\nComments URL: https://news.ycombinator.com/item?id=50803039\nPoints: 3\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50803039"
     },
     {
@@ -209,7 +99,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/ANG-Ventures/hue-bridge-ui\nComments URL: https://news.ycombinator.com/item?id=50802978\nPoints: 4\n# Comments: 2",
+      "contentSnippet": "Article URL: https://github.com/ANG-Ventures/hue-bridge-ui\nComments URL: https://news.ycombinator.com/item?id=50802978\nPoints: 3\n# Comments: 1",
       "guid": "https://news.ycombinator.com/item?id=50802978"
     },
     {
@@ -222,6 +112,127 @@
       "icon": "🔨",
       "contentSnippet": "I've been enjoying recordings of generated voice and video losing the thread on prompts like \"say 100 a's\" [1], so I built a little daily game where you have to guess how to spell a randomized string voiced by TTS.\nThe model backing it is Ming 3 [2], which I prompted to be completely confident about its pronunciation (ie, avoid spelling letters). Of the sample runs, the voice saying \"Ftyegatwy\" sounded best, so I cloned it for consistency in the rest.\nThe words aren't fully random. They roughly ",
       "guid": "https://news.ycombinator.com/item?id=50802843"
+    },
+    {
+      "title": "Show HN: A menu bar app that pops up a meerkat for every dev server you run",
+      "link": "https://meerkat.nick.earth/",
+      "pubDate": "Tue, 08 Dec 2026 00:44:54 +0000",
+      "date": "Tue, 08 Dec 2026 00:44:54 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://meerkat.nick.earth/\nComments URL: https://news.ycombinator.com/item?id=50802806\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50802806"
+    },
+    {
+      "title": "Show HN: pq-seal – Experimental post-quantum threshold secret sealing",
+      "link": "https://github.com/hama-o/pq-seal",
+      "pubDate": "Tue, 08 Dec 2026 00:42:58 +0000",
+      "date": "Tue, 08 Dec 2026 00:42:58 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/hama-o/pq-seal\nComments URL: https://news.ycombinator.com/item?id=50802788\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50802788"
+    },
+    {
+      "title": "Show HN: Open-source RP2350 pedal for musicians and DSP students",
+      "link": "https://hachyderm.io/@ashafq/117731264761915277",
+      "pubDate": "Tue, 08 Dec 2026 00:32:04 +0000",
+      "date": "Tue, 08 Dec 2026 00:32:04 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://hachyderm.io/@ashafq/117731264761915277\nComments URL: https://news.ycombinator.com/item?id=50802699\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50802699"
+    },
+    {
+      "title": "Show HN: Pgtk – PostgreSQL's parser and type checker, in pure Rust",
+      "link": "https://github.com/freshtonic/pgtk",
+      "pubDate": "Mon, 07 Dec 2026 23:52:00 +0000",
+      "date": "Mon, 07 Dec 2026 23:52:00 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/freshtonic/pgtk\nComments URL: https://news.ycombinator.com/item?id=50802369\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50802369"
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "link": "https://getfrostbyte.dev/?via=hn",
+      "pubDate": "Mon, 07 Dec 2026 23:38:36 +0000",
+      "date": "Mon, 07 Dec 2026 23:38:36 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN! I'm Thomas.\nI've been trying to plan and build my own apps since I was 13 (22 now). I've tried Trello, Notion, Linear, and a few other tools, but none of them really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem.\nMost of my code now gets written by Claude or Codex. At first, I kept my plan and vision in local markdown files stored in the repo. This worked for a while but got confusing for me fast. Nobody els",
+      "guid": "https://news.ycombinator.com/item?id=50802246"
+    },
+    {
+      "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
+      "link": "https://news.ycombinator.com/item?id=50802231",
+      "pubDate": "Mon, 07 Dec 2026 23:37:01 +0000",
+      "date": "Mon, 07 Dec 2026 23:37:01 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I'm Jake. I built Tellgan https://www.tellgan.com on my own because I kept finding out what our OpenAI and Anthropic API usage cost only when the invoice showed up.\nMost of the tools I looked at work by routing every request through a proxy or adding an SDK. I wanted the opposite: read the usage and cost reports the providers already publish, and stay out of the request path. Tellgan connects with an admin key, syncs every hour, and shows daily spend by model and provider in one place. It",
+      "guid": "https://news.ycombinator.com/item?id=50802231"
+    },
+    {
+      "title": "Show HN: TidyUse – Browser-local DIY and carpentry calculators with live SVGs",
+      "link": "https://tidyuse.com/",
+      "pubDate": "Mon, 07 Dec 2026 23:13:53 +0000",
+      "date": "Mon, 07 Dec 2026 23:13:53 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://tidyuse.com/\nComments URL: https://news.ycombinator.com/item?id=50802028\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50802028"
+    },
+    {
+      "title": "Show HN: Beta Club, private 3-checkpoint beta testing with ICP-matched users",
+      "link": "https://trybeta.club/",
+      "pubDate": "Mon, 07 Dec 2026 22:41:26 +0000",
+      "date": "Mon, 07 Dec 2026 22:41:26 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://trybeta.club/\nComments URL: https://news.ycombinator.com/item?id=50801737\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50801737"
+    },
+    {
+      "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+      "link": "https://github.com/EveningStudy/verre",
+      "pubDate": "Mon, 07 Dec 2026 22:29:54 +0000",
+      "date": "Mon, 07 Dec 2026 22:29:54 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi everyone. I have several coding agents on my computer (Claude Code, Codex, Devin, Kiro, Antigravity, etc.), and switching between them got really annoying.\nI don't really like tools that proxy your account out and put it into their own custom agent framework. I always feel that each vendor's official harness is probably the best for their own models, and switching to an external wrapper just feels uncomfortable. Plus Antigravity bans accounts for proxying anyway (which is honestly the main re",
+      "guid": "https://news.ycombinator.com/item?id=50801595"
+    },
+    {
+      "title": "Show HN: Venture News – free Crunchbase alternative",
+      "link": "https://venturenews.fyi/?=hn",
+      "pubDate": "Mon, 07 Dec 2026 22:27:56 +0000",
+      "date": "Mon, 07 Dec 2026 22:27:56 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I've always enjoyed the ideas side of tech. A good way to stay in touch with fresh ideas is to keep track of who is being funded. Back in the day I used to use Crunchbase, but that became paywalled so I gave up.\nNow I have agents! They go out every morning and research the web for me and add the latest funding rounds to Venture News.\nWebsite: https://venturenews.fyi\nCode: https://github.com/espressoplease/venture-news\nUnderlying site is a fork of sharc: https://github.com/shawwn/sharc\nComments U",
+      "guid": "https://news.ycombinator.com/item?id=50801569"
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "pubDate": "2026-12-07T05:33:18.000Z",
+      "date": "2026-12-07T05:33:18.000Z",
+      "source": "Simon Willison",
+      "category": "builders",
+      "icon": "🛠️",
+      "contentSnippet": "",
+      "guid": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
     }
   ]
 }
