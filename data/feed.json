@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T03:04:30.334Z",
+  "generatedAt": "2026-12-09T03:15:22.557Z",
   "lookbackHours": 24,
-  "totalItems": 22,
+  "totalItems": 23,
   "items": [
     {
       "title": "Show HN: A no-signup advent calendar your friend group fills in",
@@ -213,7 +213,7 @@
       "guid": "https://news.ycombinator.com/item?id=50816127"
     },
     {
-      "title": "Show HN: Leveraging the S&amp;P 500",
+      "title": "Show HN: Leveraging the S&P 500",
       "link": "https://niklasbuschmann.github.io/leverage/",
       "pubDate": "Tue, 08 Dec 2026 23:12:15 +0000",
       "date": "Tue, 08 Dec 2026 23:12:15 +0000",
@@ -233,6 +233,17 @@
       "icon": "🔨",
       "contentSnippet": "Don't just assemble a council of LLMs. Decide how to govern it. Choose which LLMs propose solutions, which evaluate them and how the winner is decided.\nComments URL: https://news.ycombinator.com/item?id=50816072\nPoints: 1\n# Comments: 1",
       "guid": "https://news.ycombinator.com/item?id=50816072"
+    },
+    {
+      "title": "The Future of Higher Ed &amp; Work Is Already Changing",
+      "link": "https://edtechinsiders.substack.com/p/the-future-of-higher-ed-and-work",
+      "pubDate": "Tue, 08 Dec 2026 14:02:28 GMT",
+      "date": "Tue, 08 Dec 2026 14:02:28 GMT",
+      "source": "EdTech Insiders",
+      "category": "ai-education",
+      "icon": "🎙️",
+      "contentSnippet": "Last chance to join nearly 400 registrants for our December 11 Predictions webinar, featuring leaders from Stanford, Duke University, Reach Capital, and Southern New Hampshire University.",
+      "guid": "https://edtechinsiders.substack.com/p/the-future-of-higher-ed-and-work"
     },
     {
       "title": "Dear Duolingo: What does it mean for languages to be related?",
