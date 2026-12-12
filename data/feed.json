@@ -1,18 +1,95 @@
 {
-  "generatedAt": "2026-12-12T03:00:35.363Z",
+  "generatedAt": "2026-12-12T04:51:09.286Z",
   "lookbackHours": 24,
-  "totalItems": 23,
+  "totalItems": 22,
   "items": [
     {
       "title": "koala73/worldmonitor",
       "link": "https://github.com/koala73/worldmonitor",
-      "pubDate": "2026-12-12T03:00:31.100Z",
-      "date": "2026-12-12T03:00:31.100Z",
+      "pubDate": "2026-12-12T04:51:08.819Z",
+      "date": "2026-12-12T04:51:08.819Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\nhttps://www.worldmonitor.app\n\nWorld Monitor\n \n简体中文 | 日本語 | Русский\n \nReal-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.\n \nThe World Monitor name and wordmark identify the official site at www.worldmonitor.app, so please don",
       "guid": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "title": "Show HN: Aiocalendar – Free printable calendars with holidays (PDF, Word, Excel)",
+      "link": "https://aiocalendar.com/",
+      "pubDate": "Sat, 12 Dec 2026 04:00:21 +0000",
+      "date": "Sat, 12 Dec 2026 04:00:21 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I wanted a no-signup calendar printer that gets holidays right and exports to editable files. It has monthly, yearly and weekly layouts, 12 styles, holidays for several countries, Chinese/Hijri/Hebrew calendars, and a few date tools (days until, business days). Files are generated in the browser. Feedback welcome.\nComments URL: https://news.ycombinator.com/item?id=50862499\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50862499"
+    },
+    {
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "link": "https://rdui.app",
+      "pubDate": "Sat, 12 Dec 2026 03:38:42 +0000",
+      "date": "Sat, 12 Dec 2026 03:38:42 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world. It's not a heaps serious idea, but I think it could be really fun!\nI've contributed to GollyGang/Re",
+      "guid": "https://news.ycombinator.com/item?id=50862399"
+    },
+    {
+      "title": "Show HN: Payment Link Generator for Venmo, PayPal and Cash App",
+      "link": "https://jordycannon.github.io/flatdues/payment-link-generator.html",
+      "pubDate": "Sat, 12 Dec 2026 03:25:09 +0000",
+      "date": "Sat, 12 Dec 2026 03:25:09 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://jordycannon.github.io/flatdues/payment-link-generator.html\nComments URL: https://news.ycombinator.com/item?id=50862318\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50862318"
+    },
+    {
+      "title": "Show HN: Gpuviewer – a GPU task manager that remembers what happened",
+      "link": "https://singhpratech.github.io/gpuviewer/",
+      "pubDate": "Sat, 12 Dec 2026 03:10:52 +0000",
+      "date": "Sat, 12 Dec 2026 03:10:52 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://singhpratech.github.io/gpuviewer/\nComments URL: https://news.ycombinator.com/item?id=50862231\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50862231"
+    },
+    {
+      "title": "Show HN: Free check – which AI shopping answers leave out your brand",
+      "link": "https://recommendgap.com",
+      "pubDate": "Sat, 12 Dec 2026 02:47:57 +0000",
+      "date": "Sat, 12 Dec 2026 02:47:57 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://recommendgap.com\nComments URL: https://news.ycombinator.com/item?id=50862089\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50862089"
+    },
+    {
+      "title": "Show HN: I built an anonymous chat site with AI and Cloudflare",
+      "link": "https://twostrangers.org",
+      "pubDate": "Sat, 12 Dec 2026 02:43:09 +0000",
+      "date": "Sat, 12 Dec 2026 02:43:09 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I am not good at here. But I built a cool website, there is 540000 pv one day. I like this website, because It let me come back to the original Internet.\nComments URL: https://news.ycombinator.com/item?id=50862053\nPoints: 2\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=50862053"
+    },
+    {
+      "title": "Show HN: Aizen – Post-quantum TLS reverse proxy, tunnel, and scanner in Rust",
+      "link": "https://github.com/aizen-rs/aizen",
+      "pubDate": "Sat, 12 Dec 2026 02:32:14 +0000",
+      "date": "Sat, 12 Dec 2026 02:32:14 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/aizen-rs/aizen\nComments URL: https://news.ycombinator.com/item?id=50861996\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50861996"
     },
     {
       "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
@@ -22,7 +99,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://eraofai.org/\nComments URL: https://news.ycombinator.com/item?id=50861666\nPoints: 2\n# Comments: 1",
+      "contentSnippet": "Article URL: https://eraofai.org/\nComments URL: https://news.ycombinator.com/item?id=50861666\nPoints: 18\n# Comments: 4",
       "guid": "https://news.ycombinator.com/item?id=50861666"
     },
     {
@@ -44,7 +121,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://lab.bangsaenai.com\nComments URL: https://news.ycombinator.com/item?id=50861192\nPoints: 2\n# Comments: 0",
+      "contentSnippet": "Article URL: https://lab.bangsaenai.com\nComments URL: https://news.ycombinator.com/item?id=50861192\nPoints: 3\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50861192"
     },
     {
@@ -99,7 +176,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/ninjahawk/china-gpu-tracker\nComments URL: https://news.ycombinator.com/item?id=50860304\nPoints: 4\n# Comments: 0",
+      "contentSnippet": "Article URL: https://github.com/ninjahawk/china-gpu-tracker\nComments URL: https://news.ycombinator.com/item?id=50860304\nPoints: 5\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50860304"
     },
     {
@@ -154,7 +231,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://trustissues.fun/\nComments URL: https://news.ycombinator.com/item?id=50859535\nPoints: 2\n# Comments: 0",
+      "contentSnippet": "Article URL: https://trustissues.fun/\nComments URL: https://news.ycombinator.com/item?id=50859535\nPoints: 3\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50859535"
     },
     {
@@ -167,94 +244,6 @@
       "icon": "🔨",
       "contentSnippet": "Build as mostly an excuse to work on my terrible vocabulary without boring myself\nComments URL: https://news.ycombinator.com/item?id=50859529\nPoints: 2\n# Comments: 2",
       "guid": "https://news.ycombinator.com/item?id=50859529"
-    },
-    {
-      "title": "Show HN: Fudge Researcher – interviews you, then builds moodboards",
-      "link": "https://withfudge.com/",
-      "pubDate": "Fri, 11 Dec 2026 21:27:55 +0000",
-      "date": "Fri, 11 Dec 2026 21:27:55 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://withfudge.com/\nComments URL: https://news.ycombinator.com/item?id=50859515\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50859515"
-    },
-    {
-      "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
-      "link": "https://birchlabs.co.uk/mizuha-cosmos/",
-      "pubDate": "Fri, 11 Dec 2026 21:27:53 +0000",
-      "date": "Fri, 11 Dec 2026 21:27:53 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "welcome to Mizuha's Pocket Cosmos!\nexplore the galaxy, hop from planet to planet and play with fluids that have interesting properties (tension, viscosity, pressure, …). oh! and gum too; try not to get stuck in it.  \nmeet the jelly people, smelt gold, burst a dam, mix paints, plunge into a well, or just enjoy a shower (of rain or of meteors).\nuse your wand to conjure water, and attract or repel particles. no, it's not used for solving any puzzles and there's nothing like an objective. this is ju",
-      "guid": "https://news.ycombinator.com/item?id=50859513"
-    },
-    {
-      "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
-      "link": "https://github.com/nikhilshinday/plug",
-      "pubDate": "Fri, 11 Dec 2026 21:25:31 +0000",
-      "date": "Fri, 11 Dec 2026 21:25:31 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey HN! I've been really plugged into the idea sphere on X and HN (pun intended) around multi-agent coordination systems and agent harnesses for teams. Everybody is building their own opinionated products on what work should look like and how customers should relate to AI systems doing work for them.\nWe should build software that adapts to the ways that users want to interact with them rather than building static interfaces as a payoff of creating generally intelligent systems.\nEnter Plug: a typ",
-      "guid": "https://news.ycombinator.com/item?id=50859478"
-    },
-    {
-      "title": "Show HN: I audited 100 top domains' robots.txt and /llms.txt (CSV, script)",
-      "link": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
-      "pubDate": "Fri, 11 Dec 2026 20:50:40 +0000",
-      "date": "Fri, 11 Dec 2026 20:50:40 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026\nComments URL: https://news.ycombinator.com/item?id=50859029\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50859029"
-    },
-    {
-      "title": "Show HN: Dossier – An open platform for sharing agent artifacts",
-      "link": "https://github.com/ohseeeye/dossier",
-      "pubDate": "Fri, 11 Dec 2026 20:49:11 +0000",
-      "date": "Fri, 11 Dec 2026 20:49:11 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Dossier is a small CLI/server for sharing artifacts generated by agents. I made this after a period of bouncing around between Claude, Codex, and Antigravity and having a different \"artifact\" experience when wanting to share an output with coworkers.\nI have a history of working with OCI registries/tooling and thought existing OCI infrastructure works really well here - Registries are already available in most environments, and already handle storage and access control requirements.\nDossier itsel",
-      "guid": "https://news.ycombinator.com/item?id=50859011"
-    },
-    {
-      "title": "Show HN: The author of a 1993 DOS game let me make an official sequel",
-      "link": "https://redhook.specr.net",
-      "pubDate": "Fri, 11 Dec 2026 20:36:15 +0000",
-      "date": "Fri, 11 Dec 2026 20:36:15 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Redhook's Revenge was a DOS game from 1993: a naval board game where you roll dice, sail ships, take over ports Risk-style and answer maritime trivia. My sister and I played it so much we basically memorized every question.\nAbout 10 years ago I reverse engineered its packed asset format so I could inject new general knowledge questions. The tricky part was not shifting any of the memory offsets that pointed to sound effects or graphics, since that would crash the game. On a whim I tracked down t",
-      "guid": "https://news.ycombinator.com/item?id=50858868"
-    },
-    {
-      "title": "Show HN: 3D Interactive Guide to Dithering",
-      "link": "https://devonperoutky.com/dithering/",
-      "pubDate": "Fri, 11 Dec 2026 20:28:56 +0000",
-      "date": "Fri, 11 Dec 2026 20:28:56 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://devonperoutky.com/dithering/\nComments URL: https://news.ycombinator.com/item?id=50858767\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50858767"
-    },
-    {
-      "title": "There Is No Marketplace",
-      "link": "https://edtechinsiders.substack.com/p/there-is-no-marketplace",
-      "pubDate": "Fri, 11 Dec 2026 13:30:48 GMT",
-      "date": "Fri, 11 Dec 2026 13:30:48 GMT",
-      "source": "EdTech Insiders",
-      "category": "ai-education",
-      "icon": "🎙️",
-      "contentSnippet": "The biggest platforms in American schools have started charging for access to data that districts already own. School leaders should refuse to pay the toll.",
-      "guid": "https://edtechinsiders.substack.com/p/there-is-no-marketplace"
     }
   ]
 }
