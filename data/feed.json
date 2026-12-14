@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T02:58:23.550Z",
+  "generatedAt": "2026-12-14T03:46:53.983Z",
   "lookbackHours": 24,
   "totalItems": 22,
   "items": [
     {
       "title": "koala73/worldmonitor",
       "link": "https://github.com/koala73/worldmonitor",
-      "pubDate": "2026-12-14T02:58:22.758Z",
-      "date": "2026-12-14T02:58:22.758Z",
+      "pubDate": "2026-12-14T03:46:49.103Z",
+      "date": "2026-12-14T03:46:49.103Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -33,7 +33,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/physiclaw/PhysiClaw\nComments URL: https://news.ycombinator.com/item?id=50884028\nPoints: 3\n# Comments: 0",
+      "contentSnippet": "Article URL: https://github.com/physiclaw/PhysiClaw\nComments URL: https://news.ycombinator.com/item?id=50884028\nPoints: 7\n# Comments: 3",
       "guid": "https://news.ycombinator.com/item?id=50884028"
     },
     {
@@ -55,7 +55,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://dawnofthe.dad/metro\nComments URL: https://news.ycombinator.com/item?id=50884001\nPoints: 1\n# Comments: 0",
+      "contentSnippet": "Article URL: https://dawnofthe.dad/metro\nComments URL: https://news.ycombinator.com/item?id=50884001\nPoints: 2\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50884001"
     },
     {
@@ -99,7 +99,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://twitter.com/gokayfem/status/2132155118778757339\nComments URL: https://news.ycombinator.com/item?id=50883261\nPoints: 5\n# Comments: 0",
+      "contentSnippet": "Article URL: https://twitter.com/gokayfem/status/2132155118778757339\nComments URL: https://news.ycombinator.com/item?id=50883261\nPoints: 6\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=50883261"
     },
     {
