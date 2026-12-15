@@ -91,6 +91,11 @@ ai-feed/
 
 | Source | Category |
 |:---|:---|
+| OpenAI · News | news |
+| Google DeepMind · Blog | news |
+| TechCrunch · AI | news |
+| 量子位 | news |
+| Hacker News · Front Page（AI/教育关键词过滤） | news |
 | Khan Academy · Blog | ai-education |
 | Cult of Pedagogy | ai-education |
 | TCEA · Tech Notes | ai-education |
@@ -100,16 +105,20 @@ ai-feed/
 | Duolingo · Blog | ai-education |
 | Product Hunt · Education | ai-education |
 | Product Hunt · AI | new-tools |
-| Hacker News · Show HN | projects |
-| GitHub Trending · Daily（教育关键词过滤） | projects |
+| Hacker News · Show HN（AI/教育关键词过滤） | projects |
+| GitHub Trending · Daily（教育关键词过滤，先过滤后截断） | projects |
 | Simon Willison | builders |
 | Anthropic Engineering | builders |
 | Ethan Mollick · One Useful Thing | voices |
 | AI Snake Oil | voices |
 
-源结构按公众号数据复盘（2026-12）校准：ai-education 为核心赛道（7 源，占一半），
-对应已验证的爆款公式「海外新 AI 教育产品首发 + 老师工作流 + 免费可上手 + 英语学习」；
-商业分析（Stratechery/Not Boring）、模型工程（Karpathy/Lambert）、泛科技新闻（MIT TR/VentureBeat）已裁撤。
+源结构按公众号数据复盘（2026-12）校准：ai-education 为核心赛道（7 源），
+对应已验证的爆款公式「海外新 AI 教育产品首发 + 老师工作流 + 免费可上手 + 英语学习」。
+2026-12-14 补上 news 线（OpenAI/DeepMind/TechCrunch/量子位/HN 首页）：此前源列表没有任何
+模型发布类新闻源，GPT 大版本发布只能靠 Simon Willison 蹭到；学术开源工具（如港大 game-anything）
+走 HN 首页 + GitHub Trending。同日 Show HN 从「不过滤」改为 AI/教育关键词过滤（此前占池子 91% 淹没重点），
+并修复 prepare-feed.js 先截断后过滤的顺序 bug（GitHub Trending 关键词网形同虚设）。
+商业分析（Stratechery/Not Boring）、模型工程（Karpathy/Lambert）已裁撤。
 
 ## 首次运行引导（Onboarding）
 

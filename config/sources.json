@@ -1,6 +1,52 @@
 {
   "sources": [
     {
+      "name": "OpenAI · News",
+      "url": "https://openai.com/news/rss.xml",
+      "category": "news",
+      "icon": "📡",
+      "maxItems": 5,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "Google DeepMind · Blog",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "category": "news",
+      "icon": "🧠",
+      "maxItems": 5,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "TechCrunch · AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "news",
+      "icon": "📰",
+      "maxItems": 6,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "量子位",
+      "url": "https://www.qbitai.com/feed",
+      "category": "news",
+      "icon": "🗞️",
+      "maxItems": 5,
+      "skipKeywordFilter": true
+    },
+    {
+      "name": "Hacker News · Front Page",
+      "url": "https://hnrss.org/frontpage",
+      "category": "news",
+      "icon": "🧵",
+      "maxItems": 8,
+      "filterKeywords": [
+        "gpt", "chatgpt", "openai", "claude", "anthropic", "gemini", "deepmind",
+        "llm", "ai agent", "ai-", "artificial intelligence",
+        "machine learning", "deep learning", "open source", "open-source",
+        "edtech", "education", "student", "teacher", "tutor",
+        "k-12", "classroom", "learning"
+      ]
+    },
+    {
       "name": "Khan Academy · Blog",
       "url": "https://blog.khanacademy.org/feed/",
       "category": "ai-education",
@@ -75,7 +121,18 @@
       "url": "https://hnrss.org/show",
       "category": "projects",
       "icon": "🔨",
-      "skipKeywordFilter": true
+      "maxItems": 8,
+      "filterKeywords": [
+        "gpt", "chatgpt", "claude", "gemini", "llm", "ai agent", "ai-",
+        "tutor", "education", "student", "teacher", "homework", "classroom",
+        "k12", "k-12", "school", "homeschool", "curriculum", "lesson",
+        "flashcard", "spaced repetition", "quiz", "exam prep", "practice exam", "test prep",
+        "vocabulary", "pronunciation", "language learning", "learn english",
+        "study app", "study tool", "learn faster", "speed reading",
+        "math practice", "math tutor", "math for kids", "for kids", "kids", "children",
+        "edtech", "open source", "open-source",
+        "背单词", "英语", "学习", "教育", "儿童"
+      ]
     },
     {
       "name": "GitHub Trending · Daily",
@@ -85,10 +142,14 @@
       "maxItems": 5,
       "filterKeywords": [
         "tutor", "education", "student", "teacher",
-        "homework", "classroom", "k12", "k-12",
-        "flashcard", "spaced repetition", "quiz",
+        "homework", "classroom", "k12", "k-12", "school", "homeschool",
+        "flashcard", "spaced repetition", "quiz", "exam prep", "practice exam",
         "language learning", "learn english", "vocabulary",
-        "pronunciation", "study app", "背单词", "英语"
+        "pronunciation", "study app", "gamified", "game-based",
+        "educational game", "learning game", "edtech", "mooc",
+        "math practice", "math tutor", "math learning", "for kids", "kids", "children",
+        "lesson", "curriculum",
+        "背单词", "英语", "教育", "学习", "儿童", "少儿", "数学"
       ]
     },
     {

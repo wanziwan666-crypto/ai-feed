@@ -118,12 +118,14 @@ function buildCard(item) {
 
   let borderClass = '';
   if (isFire) borderClass = 'fire';
+  else if (item.category === 'news') borderClass = 'news';
   else if (item.category === 'projects') borderClass = 'tools';
   else if (item.category === 'usage' || item.category === 'discussions') borderClass = 'discuss';
   else if (item.category === 'builders') borderClass = 'source';
 
   let tagChips = '';
   if (isFire) tagChips = `<span class="tag-chip red">强选题</span>`;
+  else if (item.category === 'news') tagChips = `<span class="tag-chip blue">大新闻</span>`;
   else if (item.category === 'ai-education') tagChips = `<span class="tag-chip green">AI教育</span>`;
 
   return `
@@ -181,6 +183,7 @@ async function generate(data) {
       )) ||
       i.title.toLowerCase().includes('opus 4')
   );
+  const newsItems = allItems.filter((i) => i.category === 'news' && !fireItems.includes(i));
   const projectItems = allItems.filter((i) => i.category === 'projects' && !fireItems.includes(i));
   const builderItems = allItems.filter((i) => i.category === 'builders');
   const voiceItems = allItems.filter((i) => i.category === 'voices');
@@ -230,6 +233,7 @@ async function generate(data) {
   }
   .card:hover { box-shadow: 0 4px 14px rgba(102,126,234,0.18); }
   .card.fire { border-left-color: #ff6b6b; }
+  .card.news { border-left-color: #339af0; }
   .card.tools { border-left-color: #20c997; }
   .card.discuss { border-left-color: #ffa94d; }
   .card.source { border-left-color: #9775fa; }
@@ -244,6 +248,7 @@ async function generate(data) {
   .tag-chip { font-size: 10px; padding: 2px 8px; border-radius: 10px; background: #eef0ff; color: #667eea; border: 1px solid #dde0ff; }
   .tag-chip.red { background: #fff0f0; color: #e53e3e; border-color: #fed7d7; }
   .tag-chip.green { background: #f0fff4; color: #38a169; border-color: #c6f6d5; }
+  .tag-chip.blue { background: #e7f5ff; color: #1c7ed6; border-color: #a5d8ff; }
   .highlight-bar {
     background: linear-gradient(135deg, #ff6b6b, #ff8e53);
     color: #fff; text-align: center; padding: 14px 20px;
@@ -281,6 +286,7 @@ ${fireItems.length ? `
 </div>` : ''}
 
 ${buildSection(fireItems, '本期关注', '🔥')}
+${buildSection(newsItems, '大新闻', '📡')}
 ${buildSection(projectItems, '工具 & 项目', '🛠️')}
 ${buildSection(builderItems, 'Builder 更新', '🛠️')}
 ${buildSection(voiceItems, 'AI 实践者观点', '📣')}

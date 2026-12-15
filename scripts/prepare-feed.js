@@ -64,8 +64,10 @@ async function fetchSource(source) {
 
 function extractItems(feed, source) {
   const maxItems = source.maxItems || MAX_ITEMS_PER_SOURCE;
+  // 2026-12-14 修复：必须先过滤再截断。旧逻辑 slice 在 filter 前，
+  // GitHub Trending 的 daily/all.xml 有几百条、maxItems=5，等于只看 XML 前 5 条再过滤，
+  // 关键词网形同虚设（当天 22 条里该源只活了 1 条）。先过滤后，maxItems 语义变为「最多保留 N 条命中的」。
   const items = (feed.items || [])
-    .slice(0, maxItems)
     .filter(item => {
       if (item.pubDate) {
         const age = (Date.now() - new Date(item.pubDate).getTime()) / (1000 * 60 * 60);
@@ -74,6 +76,7 @@ function extractItems(feed, source) {
       if (source.skipKeywordFilter) return true;
       return matchKeywords(item.title, item.contentSnippet || item.content || '', source.filterKeywords);
     })
+    .slice(0, maxItems)
     .map(item => ({
       title: item.title || 'Untitled',
       link: item.link || '#',
