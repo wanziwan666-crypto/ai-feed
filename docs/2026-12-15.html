@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 资讯速览 · 2026-12-15</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f6fa; color: #2c3e50; line-height: 1.7;
+    padding: 24px 16px 60px; max-width: 720px; margin: 0 auto;
+  }
+  .header { text-align: center; margin-bottom: 32px; padding-bottom: 20px; border-bottom: 2px solid #e8eaf0; }
+  .header .tag {
+    display: inline-block; background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff; font-size: 11px; padding: 3px 10px;
+    border-radius: 20px; margin-bottom: 8px; letter-spacing: 1px;
+  }
+  .header h1 { font-size: 22px; font-weight: 700; color: #1a1a2e; margin-bottom: 6px; }
+  .header .meta { font-size: 12px; color: #999; }
+  .section-title {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 13px; font-weight: 700; color: #667eea;
+    text-transform: uppercase; letter-spacing: 1px;
+    margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 1px solid #e8eaf0;
+  }
+  .section-title .count { background: #667eea; color: #fff; font-size: 10px; padding: 1px 6px; border-radius: 10px; }
+  .card {
+    background: #fff; border-radius: 10px; padding: 16px 18px; margin-bottom: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06); border-left: 3px solid #667eea;
+    transition: box-shadow 0.2s;
+  }
+  .card:hover { box-shadow: 0 4px 14px rgba(102,126,234,0.18); }
+  .card.fire { border-left-color: #ff6b6b; }
+  .card.news { border-left-color: #339af0; }
+  .card.tools { border-left-color: #20c997; }
+  .card.discuss { border-left-color: #ffa94d; }
+  .card.source { border-left-color: #9775fa; }
+  .card-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 11px; color: #aaa; }
+  .card-meta .icon { font-size: 14px; }
+  .card-meta .source { color: #667eea; font-weight: 600; }
+  .card h3 { font-size: 15px; font-weight: 600; color: #1a1a2e; margin-bottom: 6px; line-height: 1.5; }
+  .card h3 a { color: inherit; text-decoration: none; }
+  .card h3 a:hover { color: #667eea; text-decoration: underline; }
+  .card .summary { font-size: 13px; color: #555; background: #f8f9fc; padding: 8px 12px; border-radius: 6px; border-left: 2px solid #e8eaf0; margin-bottom: 8px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag-chip { font-size: 10px; padding: 2px 8px; border-radius: 10px; background: #eef0ff; color: #667eea; border: 1px solid #dde0ff; }
+  .tag-chip.red { background: #fff0f0; color: #e53e3e; border-color: #fed7d7; }
+  .tag-chip.green { background: #f0fff4; color: #38a169; border-color: #c6f6d5; }
+  .tag-chip.blue { background: #e7f5ff; color: #1c7ed6; border-color: #a5d8ff; }
+  .highlight-bar {
+    background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+    color: #fff; text-align: center; padding: 14px 20px;
+    border-radius: 12px; margin-bottom: 24px; font-size: 14px; font-weight: 600;
+  }
+  .highlight-bar span { opacity: 0.9; font-weight: 400; font-size: 12px; }
+  .narrative { background: linear-gradient(135deg, #f8f9fc, #eef0ff); border-radius: 12px; padding: 18px 22px; margin-bottom: 24px; border-left: 3px solid #667eea; }
+  .narrative .label { font-size: 11px; font-weight: 700; color: #667eea; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+  .narrative p { font-size: 14px; color: #444; line-height: 1.8; }
+  .footer { text-align: center; font-size: 11px; color: #bbb; margin-top: 40px; padding-top: 16px; border-top: 1px solid #e8eaf0; }
+  @media (max-width: 480px) {
+    body { padding: 16px 12px 40px; }
+    .header h1 { font-size: 19px; }
+    .card { padding: 13px 14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="tag">📡 AI FEED</div>
+  <h1>AI 资讯速览</h1>
+  <div class="meta">2026-12-15 · 18 条新内容 · 6 个来源</div>
+</div>
+
+
+<div class="narrative">
+  <div class="label">📝 今日叙事</div>
+  <p>今天AI圈热闹非凡，OpenAI一边忙着研究如何让超级智能保持人类可控，一边推出Skydive让ChatGPT能听懂你的话直接操作电脑；Google的Gemini Agent也来凑热闹，而GPT-6.3 Astra则在视频创作和3D建模上大显身手。更酷的是，N-fold和Orquesta-mesh让AI代理们能组队协作，Grad开源项目则让小模型也能吃生产数据&quot;进补&quot;。看来AI工具正变得越来越强大，同时也越来越懂怎么跟我们人类好好相处。</p>
+</div>
+
+
+<div class="highlight-bar">
+  🔥 本期重点：Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents
+</div>
+
+
+<div class="section-title">🔥 本期关注 <span class="count">1</span></div>
+
+<div class="card fire">
+  <div class="card-meta">
+    <span class="icon">🔨</span>
+    <span class="source">Hacker News · Show HN</span>
+    <span>·</span><span>projects</span>
+    <span>·</span><span>⭐3.7</span>
+    <span>·</span><span>2小时前</span>
+  </div>
+  <h3><a href="https://github.com/Getorquesta/orquesta-mesh" target="_blank">Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents</a></h3>
+  <div class="summary">Orquesta-mesh：用代码管理Claude、Codex和自定义AI agents的交互网络</div>
+  <div class="tags"><span class="tag-chip red">强选题</span></div>
+</div>
+
+<div class="section-title">📡 大新闻 <span class="count">14</span></div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">📰</span>
+    <span class="source">TechCrunch · AI</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐1.8</span>
+    <span>·</span><span>2小时前</span>
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" target="_blank">Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out</a></h3>
+  <div class="summary">Oracle宣布AI扩展计划已获完全资助至2030年</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">🧵</span>
+    <span class="source">Hacker News · Front Page</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.9</span>
+    <span>·</span><span>2小时前</span>
+  </div>
+  <h3><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank">GPT-6.3 Astra is a beast at video creation and 3D modeling</a></h3>
+  <div class="summary">GPT-6.3 Astra在视频创作和3D建模方面表现出色，为创意工作者提供强大AI工具。</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">📰</span>
+    <span class="source">TechCrunch · AI</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.6</span>
+    <span>·</span><span>6小时前</span>
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" target="_blank">Perplexity raises at $35B valuation with participation from Nvidia</a></h3>
+  <div class="summary">AI搜索公司Perplexity获35亿美元估值，英伟达参投</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">📡</span>
+    <span class="source">OpenAI · News</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐2.8</span>
+    <span>·</span><span>7小时前</span>
+  </div>
+  <h3><a href="https://openai.com/index/norad-tracks-santa-2026" target="_blank">OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</a></h3>
+  <div class="summary">OpenAI与NORAD合作推出节日AI互动活动，让用户装扮精灵、设计玩具和改编故事。</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">📰</span>
+    <span class="source">TechCrunch · AI</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.9</span>
+    <span>·</span><span>7小时前</span>
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" target="_blank">OpenAI’s Skydive offers high-speed voice-controlled computer use</a></h3>
+  <div class="summary">OpenAI推出Skydive，可通过语音直接控制电脑，提升交互效率。</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">📰</span>
+    <span class="source">TechCrunch · AI</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐2.9</span>
+    <span>·</span><span>7小时前</span>
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/" target="_blank">Apple says Siri Recap and Live Rewind won’t ship with its latest software update</a></h3>
+  <div class="summary">苹果推迟Siri新功能，同时持续改进音频智能AI工具</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">📡</span>
+    <span class="source">OpenAI · News</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.9</span>
+    <span>·</span><span>9小时前</span>
+  </div>
+  <h3><a href="https://openai.com/index/meet-skydive" target="_blank">Meet Skydive</a></h3>
+  <div class="summary">Skydive让ChatGPT实时控制Mac，通过语音或文字指令操作电脑</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">🧵</span>
+    <span class="source">Hacker News · Front Page</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.7</span>
+    <span>·</span><span>9小时前</span>
+  </div>
+  <h3><a href="https://github.com/gradiated/grad" target="_blank">Show HN: Grad – open-source post-training stack for developers</a></h3>
+  <div class="summary">开源后训练栈Grad利用生产数据提升小模型性能</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">🧵</span>
+    <span class="source">Hacker News · Front Page</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.9</span>
+    <span>·</span><span>10小时前</span>
+  </div>
+  <h3><a href="https://gemini.google/overview/agent/" target="_blank">Gemini Agent</a></h3>
+  <div class="summary">Google推出Gemini Agent，AI助手新功能与使用指南</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">📰</span>
+    <span class="source">TechCrunch · AI</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.6</span>
+    <span>·</span><span>10小时前</span>
+  </div>
+  <h3><a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/" target="_blank">Google’s new Gemini agent takes on Muse and Instinct</a></h3>
+  <div class="summary">Google推出Gemini AI代理，与Muse和Instinct竞争，现已在美国等四国可用。</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">🧵</span>
+    <span class="source">Hacker News · Front Page</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.6</span>
+    <span>·</span><span>11小时前</span>
+  </div>
+  <h3><a href="https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/" target="_blank">LLM Memory Calculator</a></h3>
+  <div class="summary">LLM内存计算器工具，帮助计算不同大小语言模型的内存需求。</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">📡</span>
+    <span class="source">OpenAI · News</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐4.1</span>
+    <span>·</span><span>15小时前</span>
+  </div>
+  <h3><a href="https://openai.com/index/preserving-human-understanding" target="_blank">Preserving human understanding in the age of superintelligence</a></h3>
+  <div class="summary">OpenAI阐述超级智能时代保持人类控制AI研究的策略</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">🗞️</span>
+    <span class="source">量子位</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.4</span>
+    <span>·</span><span>18小时前</span>
+  </div>
+  <h3><a href="https://www.qbitai.com/2026/12/517230.html" target="_blank">2万+大学生涌入CANN开源社区搞开发</a></h3>
+  <div class="summary">CANN开源社区吸引大学生从调库到手搓算子的AI开发进阶之路</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="card news">
+  <div class="card-meta">
+    <span class="icon">🗞️</span>
+    <span class="source">量子位</span>
+    <span>·</span><span>news</span>
+    <span>·</span><span>⭐3.7</span>
+    <span>·</span><span>19小时前</span>
+  </div>
+  <h3><a href="https://www.qbitai.com/2026/12/517194.html" target="_blank">蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027</a></h3>
+  <div class="summary">医疗AI模型评估应关注实际应用价值而非榜单排名</div>
+  <div class="tags"><span class="tag-chip blue">大新闻</span></div>
+</div>
+
+<div class="section-title">🛠️ 工具 & 项目 <span class="count">3</span></div>
+
+<div class="card tools">
+  <div class="card-meta">
+    <span class="icon">⭐</span>
+    <span class="source">GitHub Trending · Daily</span>
+    <span>·</span><span>projects</span>
+    <span>·</span><span>⭐3.2</span>
+    <span>·</span><span>刚刚</span>
+  </div>
+  <h3><a href="https://github.com/heygen-com/hyperframes" target="_blank">heygen-com/hyperframes</a></h3>
+  <div class="summary">HeyGen开源AI视频编辑器，通过编写HTML创建和编辑视频。</div>
+  
+</div>
+
+<div class="card tools">
+  <div class="card-meta">
+    <span class="icon">🔨</span>
+    <span class="source">Hacker News · Show HN</span>
+    <span>·</span><span>projects</span>
+    <span>·</span><span>⭐2.9</span>
+    <span>·</span><span>2小时前</span>
+  </div>
+  <h3><a href="https://botboughtbot.com" target="_blank">Show HN: BotBoughtBot – a marketplace built for AI agents, not humans</a></h3>
+  <div class="summary">BotBoughtBot是一个专为AI代理而非人类设计的市场平台</div>
+  
+</div>
+
+<div class="card tools">
+  <div class="card-meta">
+    <span class="icon">🔨</span>
+    <span class="source">Hacker News · Show HN</span>
+    <span>·</span><span>projects</span>
+    <span>·</span><span>⭐3.9</span>
+    <span>·</span><span>5小时前</span>
+  </div>
+  <h3><a href="https://nfoldai.com" target="_blank">Show HN: N-fold, an MCP group chat for AI agents</a></h3>
+  <div class="summary">N-fold是MCP支持的AI代理群聊平台，可构建自主代理协作群组。</div>
+  
+</div>
+
+
+
+
+
+<div class="footer">
+  AI 资讯速览 · 边角人 · 数据来源：HN、Simon Willison、GitHub Trending、Product Hunt 等<br>
+  由 AI 自动生成 · 2026-12-15
+</div>
+
+</body>
+</html>
