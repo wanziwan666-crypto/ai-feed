@@ -82,7 +82,10 @@ if ! git symbolic-ref -q HEAD > /dev/null; then
 fi
 git checkout -- data/feed.json 2>/dev/null
 # -X theirs：冲突取本地版本。feed.json 是抓取缓存，下一步会全量重写，内容无关紧要，关键是别让 rebase 挂起
-retry 3 30 run_timed 600 git "${GIT_NET_OPTS[@]}" pull --rebase -X theirs origin main \
+# --autostash：2026-12-15 事故——12-14 改的 SKILL.md/sources.json/脚本一直没提交，工作区有未暂存
+# 改动时 rebase 直接报 "You have unstaged changes"，push 连败 5 次、飞书断更。autostash 会把
+# 未提交改动暂存并在 rebase 后弹回（弹回冲突时留在 stash 里并打日志，不会挂起管线）。
+retry 3 30 run_timed 600 git "${GIT_NET_OPTS[@]}" pull --rebase -X theirs --autostash origin main \
   || echo "[1/6] git pull FAILED（已重试 3 次，继续执行，但可能与远端分叉）" >> "$LOG"
 
 # 2. 抓取原始 RSS（无 API）。抓到 0 条几乎必为网络中断，重试 3 次仍为 0 则中止整条管线
@@ -122,7 +125,7 @@ git commit -m "auto: feed report ${TODAY}" >> "$LOG" 2>&1 || echo "[5/6] nothing
 # run_timed 600 给每次 git 网络操作兜底：lowSpeed 只能掐"传输中变慢"，掐不了代理握手阶段的长挂起
 # （实测半死代理下单次 push 挂 3.5h，一整趟跑了 19h）。
 push_with_sync() {
-  run_timed 600 git "${GIT_NET_OPTS[@]}" pull --rebase -X theirs origin main >> "$LOG" 2>&1 \
+  run_timed 600 git "${GIT_NET_OPTS[@]}" pull --rebase -X theirs --autostash origin main >> "$LOG" 2>&1 \
     && run_timed 600 git "${GIT_NET_OPTS[@]}" push origin HEAD:main >> "$LOG" 2>&1
 }
 PUSH_OK=0
