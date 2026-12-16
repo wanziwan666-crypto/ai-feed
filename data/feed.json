@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T03:00:53.489Z",
+  "generatedAt": "2026-12-16T10:39:15.917Z",
   "lookbackHours": 24,
-  "totalItems": 24,
+  "totalItems": 33,
   "items": [
     {
       "title": "heygen-com/hyperframes",
       "link": "https://github.com/heygen-com/hyperframes",
-      "pubDate": "2026-12-16T03:00:48.759Z",
-      "date": "2026-12-16T03:00:48.759Z",
+      "pubDate": "2026-12-16T10:39:15.463Z",
+      "date": "2026-12-16T10:39:15.463Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-16T03:00:48.759Z",
-      "date": "2026-12-16T03:00:48.759Z",
+      "pubDate": "2026-12-16T10:39:15.463Z",
+      "date": "2026-12-16T10:39:15.463Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -26,15 +26,169 @@
       "guid": "https://github.com/mattpocock/skills"
     },
     {
-      "title": "Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama",
-      "link": "https://github.com/Hash-7777/HashGentic-CLI",
-      "pubDate": "Tue, 15 Dec 2026 23:53:58 +0000",
-      "date": "Tue, 15 Dec 2026 23:53:58 +0000",
+      "title": "Show HN: Reactifact – typed artifacts and receipts for auditable AI agents",
+      "link": "https://github.com/bzdvdn/reactifact",
+      "pubDate": "Wed, 16 Dec 2026 09:21:31 +0000",
+      "date": "Wed, 16 Dec 2026 09:21:31 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "I made my fully capable cli agent fully in rust and free open sourced MIT , compatible with OLLama and cloud providers with subagents and extra fast interface and all the setting u might need :)\nComments URL: https://news.ycombinator.com/item?id=50912641\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50912641"
+      "contentSnippet": "Article URL: https://github.com/bzdvdn/reactifact\nComments URL: https://news.ycombinator.com/item?id=50916921\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50916921"
+    },
+    {
+      "title": "Show HN: NoteRecall – Local-first notes with character-verified citations, MCP",
+      "link": "https://www.zhiyuanv.com/en/gdpr-local-first-ai-notes.html",
+      "pubDate": "Wed, 16 Dec 2026 08:44:08 +0000",
+      "date": "Wed, 16 Dec 2026 08:44:08 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://www.zhiyuanv.com/en/gdpr-local-first-ai-notes.html\nComments URL: https://news.ycombinator.com/item?id=50916660\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50916660"
+    },
+    {
+      "title": "Show HN: The Illustrated Guide to SVG",
+      "link": "https://xfq.github.io/svg-tutorial/",
+      "pubDate": "Wed, 16 Dec 2026 07:50:27 +0000",
+      "date": "Wed, 16 Dec 2026 07:50:27 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://xfq.github.io/svg-tutorial/\nComments URL: https://news.ycombinator.com/item?id=50916258\nPoints: 1\n# Comments: 2",
+      "guid": "https://news.ycombinator.com/item?id=50916258"
+    },
+    {
+      "title": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts",
+      "link": "https://goldfish.getalby.com/",
+      "pubDate": "Wed, 16 Dec 2026 07:39:19 +0000",
+      "date": "Wed, 16 Dec 2026 07:39:19 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I'm Roland, one of the Alby team members working on Goldfish.\nThe past year the bitcoin community has experienced bad entropy (at least twice), supply chain attacks, and multiple customer data leaks.\nWe’ve been less and less comfortable with existing cold storage solutions.\nWe looked and realized that these risk factors can be avoided, but no existing bitcoin signer did it in a way that was still easy to use.\nSo we built our own - fully open source on a generic off-the-shelf all-in-one bo",
+      "guid": "https://news.ycombinator.com/item?id=50916159"
+    },
+    {
+      "title": "Show HN: Meshy – Encrypted peer-to-peer messaging between Claude Code workspaces",
+      "link": "https://github.com/ezbz/meshy",
+      "pubDate": "Wed, 16 Dec 2026 06:07:08 +0000",
+      "date": "Wed, 16 Dec 2026 06:07:08 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/ezbz/meshy\nComments URL: https://news.ycombinator.com/item?id=50915580\nPoints: 1\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=50915580"
+    },
+    {
+      "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
+      "link": "https://tranhoangtu-it.github.io/mcp-shield/",
+      "pubDate": "Wed, 16 Dec 2026 05:04:39 +0000",
+      "date": "Wed, 16 Dec 2026 05:04:39 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://tranhoangtu-it.github.io/mcp-shield/\nComments URL: https://news.ycombinator.com/item?id=50915152\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50915152"
+    },
+    {
+      "title": "I figured out how to handle cell phones in my classroom",
+      "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "pubDate": "Wed, 16 Dec 2026 04:54:00 +0000",
+      "date": "Wed, 16 Dec 2026 04:54:00 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved\nComments URL: https://news.ycombinator.com/item?id=50915069\nPoints: 349\n# Comments: 259",
+      "guid": "https://news.ycombinator.com/item?id=50915069"
+    },
+    {
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "link": "https://sparkyniner.github.io/undertone/",
+      "pubDate": "Wed, 16 Dec 2026 04:43:43 +0000",
+      "date": "Wed, 16 Dec 2026 04:43:43 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully ope",
+      "guid": "https://news.ycombinator.com/item?id=50914988"
+    },
+    {
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "link": "https://github.com/yazinsai/localgpt",
+      "pubDate": "Wed, 16 Dec 2026 04:35:52 +0000",
+      "date": "Wed, 16 Dec 2026 04:35:52 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/yazinsai/localgpt\nComments URL: https://news.ycombinator.com/item?id=50914919\nPoints: 16\n# Comments: 2",
+      "guid": "https://news.ycombinator.com/item?id=50914919"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "pubDate": "Wed, 16 Dec 2026 03:42:00 +0000",
+      "date": "Wed, 16 Dec 2026 03:42:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Muse app will be available only on iOS in India at launch",
+      "guid": "https://techcrunch.com/?p=3198325"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "pubDate": "Wed, 16 Dec 2026 03:26:39 +0000",
+      "date": "Wed, 16 Dec 2026 03:26:39 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/\nComments URL: https://news.ycombinator.com/item?id=50914441\nPoints: 235\n# Comments: 152",
+      "guid": "https://news.ycombinator.com/item?id=50914441"
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "pubDate": "Wed, 16 Dec 2026 01:42:12 +0000",
+      "date": "Wed, 16 Dec 2026 01:42:12 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/\nComments URL: https://news.ycombinator.com/item?id=50913660\nPoints: 136\n# Comments: 66",
+      "guid": "https://news.ycombinator.com/item?id=50913660"
+    },
+    {
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "pubDate": "Wed, 16 Dec 2026 01:02:34 +0000",
+      "date": "Wed, 16 Dec 2026 01:02:34 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\nComments URL: https://news.ycombinator.com/item?id=50913292\nPoints: 71\n# Comments: 73",
+      "guid": "https://news.ycombinator.com/item?id=50913292"
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "link": "https://openintelligence.foundation/protect-open-models/",
+      "pubDate": "Wed, 16 Dec 2026 00:36:57 +0000",
+      "date": "Wed, 16 Dec 2026 00:36:57 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "https://web.archive.org/web/20261216004833/https://openintel...\nComments URL: https://news.ycombinator.com/item?id=50913048\nPoints: 812\n# Comments: 274",
+      "guid": "https://news.ycombinator.com/item?id=50913048"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI · News",
+      "category": "news",
+      "icon": "📡",
+      "contentSnippet": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "guid": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -48,17 +202,6 @@
       "guid": "https://techcrunch.com/?p=3199338"
     },
     {
-      "title": "Show HN: Short Tutorial on Turing Machines",
-      "link": "https://www.youtube.com/playlist?list=PLPyY9nNogsws",
-      "pubDate": "Tue, 15 Dec 2026 23:44:43 +0000",
-      "date": "Tue, 15 Dec 2026 23:44:43 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I would love to get feedback on the style, pacing, and content of this tutorial.\nThis is the first step of me breaking out of my inertia to publish useful and consumable stuff on a regular basis. It is pretty simple (so not \"something non-trivial\" as ShowHN rules say), but hopefully I am not breaking the ShowHN rules.\nComments URL: https://news.ycombinator.com/item?id=50912547\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50912547"
-    },
-    {
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "pubDate": "Tue, 15 Dec 2026 23:35:00 +0000",
@@ -68,6 +211,17 @@
       "icon": "📰",
       "contentSnippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
       "guid": "https://techcrunch.com/?p=3199281"
+    },
+    {
+      "title": "Gemini Decision 2",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "pubDate": "Tue, 15 Dec 2026 22:07:20 +0000",
+      "date": "Tue, 15 Dec 2026 22:07:20 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "https://artificialanalysis.ai/evaluations/artificial-analysi...\nComments URL: https://news.ycombinator.com/item?id=50911482\nPoints: 435\n# Comments: 125",
+      "guid": "https://news.ycombinator.com/item?id=50911482"
     },
     {
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
@@ -103,17 +257,6 @@
       "guid": "https://techcrunch.com/?p=3197985"
     },
     {
-      "title": "AI agents are running into a busywork problem",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "pubDate": "Tue, 15 Dec 2026 19:48:51 +0000",
-      "date": "Tue, 15 Dec 2026 19:48:51 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "guid": "https://techcrunch.com/?p=3199101"
-    },
-    {
       "title": "Lyria 4: Evolving music generation into co-production",
       "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "pubDate": "Tue, 15 Dec 2026 18:01:30 +0000",
@@ -125,17 +268,6 @@
       "guid": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
     },
     {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "guid": "https://openai.com/index/the-judgement-bubble"
-    },
-    {
       "title": "Dynamic Weird Machine Programming",
       "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
@@ -145,6 +277,17 @@
       "icon": "📡",
       "contentSnippet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "guid": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "source": "OpenAI · News",
+      "category": "news",
+      "icon": "📡",
+      "contentSnippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "guid": "https://openai.com/index/the-judgement-bubble"
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -191,6 +334,17 @@
       "guid": "6b1bbea3d772c90001eca3db"
     },
     {
+      "title": "Geekflare Crawl API",
+      "link": "https://www.producthunt.com/products/geekflare-api",
+      "pubDate": "2026-12-15T12:54:34.000Z",
+      "date": "2026-12-15T12:54:34.000Z",
+      "source": "Product Hunt · AI",
+      "category": "new-tools",
+      "icon": "🆕",
+      "contentSnippet": "Discussion\n            |\n            Link",
+      "guid": "https://www.producthunt.com/products/geekflare-api"
+    },
+    {
       "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
       "link": "https://www.qbitai.com/2026/12/517395.html",
       "pubDate": "Tue, 15 Dec 2026 11:05:05 +0000",
@@ -211,61 +365,6 @@
       "icon": "🗞️",
       "contentSnippet": "单柜192卡全互连",
       "guid": "https://www.qbitai.com/?p=517388"
-    },
-    {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "pubDate": "Tue, 15 Dec 2026 09:55:26 +0000",
-      "date": "Tue, 15 Dec 2026 09:55:26 +0000",
-      "source": "Google DeepMind · Blog",
-      "category": "news",
-      "icon": "🧠",
-      "contentSnippet": "",
-      "guid": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-    },
-    {
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "link": "https://www.qbitai.com/2026/12/517377.html",
-      "pubDate": "Tue, 15 Dec 2026 09:41:45 +0000",
-      "date": "Tue, 15 Dec 2026 09:41:45 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-      "guid": "https://www.qbitai.com/?p=517377"
-    },
-    {
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "link": "https://www.qbitai.com/2026/12/517350.html",
-      "pubDate": "Tue, 15 Dec 2026 08:49:21 +0000",
-      "date": "Tue, 15 Dec 2026 08:49:21 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "",
-      "guid": "https://www.qbitai.com/?p=517350"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "date": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "guid": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "pubDate": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "date": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "guid": "https://openai.com/index/enterprise-ai-in-2027"
     }
   ]
 }
