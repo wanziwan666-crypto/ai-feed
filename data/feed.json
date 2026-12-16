@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T18:33:16.355Z",
+  "generatedAt": "2026-12-16T03:00:53.489Z",
   "lookbackHours": 24,
-  "totalItems": 37,
+  "totalItems": 24,
   "items": [
     {
       "title": "heygen-com/hyperframes",
       "link": "https://github.com/heygen-com/hyperframes",
-      "pubDate": "2026-12-15T18:33:15.768Z",
-      "date": "2026-12-15T18:33:15.768Z",
+      "pubDate": "2026-12-16T03:00:48.759Z",
+      "date": "2026-12-16T03:00:48.759Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -15,15 +15,103 @@
       "guid": "https://github.com/heygen-com/hyperframes"
     },
     {
-      "title": "Show HN: JTWingman – Open-source JARVIS-like personal agent for macOS",
-      "link": "https://github.com/JingtianWu/jtwingman",
-      "pubDate": "Tue, 15 Dec 2026 18:20:18 +0000",
-      "date": "Tue, 15 Dec 2026 18:20:18 +0000",
+      "title": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "pubDate": "2026-12-16T03:00:48.759Z",
+      "date": "2026-12-16T03:00:48.759Z",
+      "source": "GitHub Trending · Daily",
+      "category": "projects",
+      "icon": "⭐",
+      "contentSnippet": "Skills for Real Engineers. Straight from my .agents directory.\nhttps://aihero.dev/skills\n\n  \n  \n \n    \n    \n    \n  \n  \n \nSkills For Real Engineers\n \n\n \nMy agent skills that I use every day to do real engineering - not vibe coding.\n \nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n \nThese skills are designed to be small, easy to adapt, and ",
+      "guid": "https://github.com/mattpocock/skills"
+    },
+    {
+      "title": "Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama",
+      "link": "https://github.com/Hash-7777/HashGentic-CLI",
+      "pubDate": "Tue, 15 Dec 2026 23:53:58 +0000",
+      "date": "Tue, 15 Dec 2026 23:53:58 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "I started this in June in my free time, because I wanted to talk to my Mac the way Tony Stark talks to his house.\nIt can use your computer, visually walk you through things with live 3D drawings, and perform complex tasks in the background.\nThe demo is at the top of the README. Happy to answer anything.\nComments URL: https://news.ycombinator.com/item?id=50908576\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50908576"
+      "contentSnippet": "I made my fully capable cli agent fully in rust and free open sourced MIT , compatible with OLLama and cloud providers with subagents and extra fast interface and all the setting u might need :)\nComments URL: https://news.ycombinator.com/item?id=50912641\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50912641"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "pubDate": "Tue, 15 Dec 2026 23:48:41 +0000",
+      "date": "Tue, 15 Dec 2026 23:48:41 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "guid": "https://techcrunch.com/?p=3199338"
+    },
+    {
+      "title": "Show HN: Short Tutorial on Turing Machines",
+      "link": "https://www.youtube.com/playlist?list=PLPyY9nNogsws",
+      "pubDate": "Tue, 15 Dec 2026 23:44:43 +0000",
+      "date": "Tue, 15 Dec 2026 23:44:43 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I would love to get feedback on the style, pacing, and content of this tutorial.\nThis is the first step of me breaking out of my inertia to publish useful and consumable stuff on a regular basis. It is pretty simple (so not \"something non-trivial\" as ShowHN rules say), but hopefully I am not breaking the ShowHN rules.\nComments URL: https://news.ycombinator.com/item?id=50912547\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50912547"
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "pubDate": "Tue, 15 Dec 2026 23:35:00 +0000",
+      "date": "Tue, 15 Dec 2026 23:35:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "guid": "https://techcrunch.com/?p=3199281"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "pubDate": "Tue, 15 Dec 2026 21:34:10 +0000",
+      "date": "Tue, 15 Dec 2026 21:34:10 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "guid": "https://techcrunch.com/?p=3199070"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "pubDate": "Tue, 15 Dec 2026 20:49:47 +0000",
+      "date": "Tue, 15 Dec 2026 20:49:47 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "guid": "https://techcrunch.com/?p=3199191"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "pubDate": "Tue, 15 Dec 2026 20:28:45 +0000",
+      "date": "Tue, 15 Dec 2026 20:28:45 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "guid": "https://techcrunch.com/?p=3197985"
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "pubDate": "Tue, 15 Dec 2026 19:48:51 +0000",
+      "date": "Tue, 15 Dec 2026 19:48:51 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "guid": "https://techcrunch.com/?p=3199101"
     },
     {
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -59,17 +147,6 @@
       "guid": "https://openai.com/index/dynamic-weird-machine-programming"
     },
     {
-      "title": "Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures",
-      "link": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
-      "pubDate": "Tue, 15 Dec 2026 17:58:04 +0000",
-      "date": "Tue, 15 Dec 2026 17:58:04 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://proof-and-cipher.plainchili3.chatgpt.site/alarms\nComments URL: https://news.ycombinator.com/item?id=50908257\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50908257"
-    },
-    {
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "pubDate": "Tue, 15 Dec 2026 17:53:30 +0000",
@@ -81,61 +158,6 @@
       "guid": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
     },
     {
-      "title": "Show HN: Shared context across Gemini, Claude, ChatGPT (web and GUI and CLI)",
-      "link": "https://sklo.app",
-      "pubDate": "Tue, 15 Dec 2026 17:42:03 +0000",
-      "date": "Tue, 15 Dec 2026 17:42:03 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://sklo.app\nComments URL: https://news.ycombinator.com/item?id=50908020\nPoints: 3\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50908020"
-    },
-    {
-      "title": "Show HN: Entrpy – Social Memory for AI",
-      "link": "https://entrpy.dev/explore",
-      "pubDate": "Tue, 15 Dec 2026 17:31:38 +0000",
-      "date": "Tue, 15 Dec 2026 17:31:38 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey HN,\nI've been building Entrpy, a platform for storing, sharing and discovering AI memories.\nYou can connect ChatGPT and Claude via MCP and access the same memories across both.\nI'm exploring how people can share their knowledge and memories with others and make them accessible to AI assistants.\nIt's a very early alpha, and I'm developing it solo. Please don't store sensitive data or secrets.\n[https://entrpy.dev](https://entrpy.dev)\nI'd love to hear your feedback.\nComments URL: https://news.y",
-      "guid": "https://news.ycombinator.com/item?id=50907851"
-    },
-    {
-      "title": "Show HN: BreadPilot – An open-source 3D electronics lab for Arduino and Pico",
-      "link": "https://github.com/Prestical/BreadPilot",
-      "pubDate": "Tue, 15 Dec 2026 17:26:31 +0000",
-      "date": "Tue, 15 Dec 2026 17:26:31 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Prestical/BreadPilot\nComments URL: https://news.ycombinator.com/item?id=50907782\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50907782"
-    },
-    {
-      "title": "Show HN: A score-synced annotated listening guide for classical music",
-      "link": "https://tamersalama.github.io/annotated-listening/antar/",
-      "pubDate": "Tue, 15 Dec 2026 17:20:39 +0000",
-      "date": "Tue, 15 Dec 2026 17:20:39 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "This is a first attempt: Movement IV of Rimsky-Korsakov's Antar, with timed notes on the story, the themes, an orchestra map with melody carriers, synced to the performance and the score.\nI aligned the cues by detecting the score's page turns in the video, so timings are accurate to about ±2 seconds.\nBuild with Claude/DeepSeek/T3 Code and inspired by an age-old BBC Proms video of Mendelssohn's Violin Concerto with on-screen annotations.\nNext one is likely Scheherazade.\nComments URL: https://news",
-      "guid": "https://news.ycombinator.com/item?id=50907698"
-    },
-    {
-      "title": "Show HN: Pond, A local-first library for everything you save online",
-      "link": "https://pond.raphaelsalaja.com",
-      "pubDate": "Tue, 15 Dec 2026 17:06:06 +0000",
-      "date": "Tue, 15 Dec 2026 17:06:06 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN, I'm Raphael, the creator of Pond.\nTo keep a long story short, Pond keeps what you find on the web in a folder on your own computer. You might be wondering how it's different from apps like mymind or Raindrop. With those, I was still doing the saving which was just another step in a line of already cumbersome steps to save what I need. As well as this, I use a lot of apps, so I just wanted one place where everything could stay. Pond does all this for me. You connect your accounts once, and",
-      "guid": "https://news.ycombinator.com/item?id=50907488"
-    },
-    {
       "title": "7 Lessons Sesame Street Taught Me About Building Apps for Children",
       "link": "https://blog.khanacademy.org/sesame-street-lessons-kids-apps/",
       "pubDate": "Tue, 15 Dec 2026 16:51:03 +0000",
@@ -145,83 +167,6 @@
       "icon": "🎓",
       "contentSnippet": "By Caroline Hu Flexer, Co-Founder, Khan Academy Kids I grew up in the ’70s with Sesame Street on ... Read more\nThe post 7 Lessons Sesame Street Taught Me About Building Apps for Children appeared first on Khan Academy Blog.",
       "guid": "https://blog.khanacademy.org/?p=22821"
-    },
-    {
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "pubDate": "Tue, 15 Dec 2026 16:30:49 +0000",
-      "date": "Tue, 15 Dec 2026 16:30:49 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes\nComments URL: https://news.ycombinator.com/item?id=50906936\nPoints: 66\n# Comments: 44",
-      "guid": "https://news.ycombinator.com/item?id=50906936"
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
-      "pubDate": "Tue, 15 Dec 2026 16:19:24 +0000",
-      "date": "Tue, 15 Dec 2026 16:19:24 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://jo3-l.dev/posts/chonky-sdk/\nComments URL: https://news.ycombinator.com/item?id=50906767\nPoints: 39\n# Comments: 9",
-      "guid": "https://news.ycombinator.com/item?id=50906767"
-    },
-    {
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "link": "https://arxiv.org/abs/2612.19018",
-      "pubDate": "Tue, 15 Dec 2026 15:44:26 +0000",
-      "date": "Tue, 15 Dec 2026 15:44:26 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://arxiv.org/abs/2612.19018\nComments URL: https://news.ycombinator.com/item?id=50906326\nPoints: 22\n# Comments: 2",
-      "guid": "https://news.ycombinator.com/item?id=50906326"
-    },
-    {
-      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
-      "link": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-      "pubDate": "Tue, 15 Dec 2026 15:15:41 +0000",
-      "date": "Tue, 15 Dec 2026 15:15:41 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50905945\nPoints: 24\n# Comments: 10",
-      "guid": "https://news.ycombinator.com/item?id=50905945"
-    },
-    {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "pubDate": "Tue, 15 Dec 2026 15:11:14 +0000",
-      "date": "Tue, 15 Dec 2026 15:11:14 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "guid": "https://techcrunch.com/?p=3198785"
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "link": "https://go.dev/blog/llm-era",
-      "pubDate": "Tue, 15 Dec 2026 14:53:47 +0000",
-      "date": "Tue, 15 Dec 2026 14:53:47 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://go.dev/blog/llm-era\nComments URL: https://news.ycombinator.com/item?id=50905666\nPoints: 97\n# Comments: 9",
-      "guid": "https://news.ycombinator.com/item?id=50905666"
-    },
-    {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "guid": "https://techcrunch.com/?p=3198486"
     },
     {
       "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
@@ -246,39 +191,6 @@
       "guid": "6b1bbea3d772c90001eca3db"
     },
     {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "pubDate": "Tue, 15 Dec 2026 12:41:58 +0000",
-      "date": "Tue, 15 Dec 2026 12:41:58 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "guid": "https://techcrunch.com/?p=3198726"
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "pubDate": "Tue, 15 Dec 2026 12:24:20 +0000",
-      "date": "Tue, 15 Dec 2026 12:24:20 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-      "guid": "https://techcrunch.com/?p=3198723"
-    },
-    {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "pubDate": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "guid": "https://techcrunch.com/?p=3198487"
-    },
-    {
       "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
       "link": "https://www.qbitai.com/2026/12/517395.html",
       "pubDate": "Tue, 15 Dec 2026 11:05:05 +0000",
@@ -299,6 +211,17 @@
       "icon": "🗞️",
       "contentSnippet": "单柜192卡全互连",
       "guid": "https://www.qbitai.com/?p=517388"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "pubDate": "Tue, 15 Dec 2026 09:55:26 +0000",
+      "date": "Tue, 15 Dec 2026 09:55:26 +0000",
+      "source": "Google DeepMind · Blog",
+      "category": "news",
+      "icon": "🧠",
+      "contentSnippet": "",
+      "guid": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
     },
     {
       "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
@@ -343,72 +266,6 @@
       "icon": "📡",
       "contentSnippet": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "guid": "https://openai.com/index/enterprise-ai-in-2027"
-    },
-    {
-      "title": "Claude Widgets",
-      "link": "https://www.producthunt.com/products/claude",
-      "pubDate": "2026-12-15T01:25:40.000Z",
-      "date": "2026-12-15T01:25:40.000Z",
-      "source": "Product Hunt · AI",
-      "category": "new-tools",
-      "icon": "🆕",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/claude"
-    },
-    {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "pubDate": "Tue, 15 Dec 2026 00:46:47 +0000",
-      "date": "Tue, 15 Dec 2026 00:46:47 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "guid": "https://techcrunch.com/?p=3198614"
-    },
-    {
-      "title": "Phone Bans Bring New Edtech Challenge for Administrators: What’s the Best Way to Enforce the Rules?",
-      "link": "https://www.edsurge.com/news/phone-bans-bring-new-edtech-challenge-for-administrators-whats-the-best-way-to-enforce-the-rules",
-      "pubDate": "Tue, 15 Dec 2026 00:00:00 GMT",
-      "date": "Tue, 15 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "Geofencing apps, signal-blocking bags and smart lockers promise ease, but most schools rely on cheaper, tech-free solutions.",
-      "guid": "post-guid-6e924585"
-    },
-    {
-      "title": "Skydive in ChatGPT",
-      "link": "https://www.producthunt.com/products/openai",
-      "pubDate": "2026-12-14T20:31:35.000Z",
-      "date": "2026-12-14T20:31:35.000Z",
-      "source": "Product Hunt · AI",
-      "category": "new-tools",
-      "icon": "🆕",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/openai"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
-      "date": "Mon, 14 Dec 2026 20:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "guid": "https://openai.com/index/norad-tracks-santa-2026"
-    },
-    {
-      "title": "Krisp Voice Isolation API",
-      "link": "https://www.producthunt.com/products/krisp",
-      "pubDate": "2026-12-14T18:34:07.000Z",
-      "date": "2026-12-14T18:34:07.000Z",
-      "source": "Product Hunt · AI",
-      "category": "new-tools",
-      "icon": "🆕",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/krisp"
     }
   ]
 }
