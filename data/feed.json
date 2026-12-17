@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T20:37:41.480Z",
+  "generatedAt": "2026-12-17T03:00:59.736Z",
   "lookbackHours": 24,
-  "totalItems": 37,
+  "totalItems": 27,
   "items": [
     {
       "title": "heygen-com/hyperframes",
       "link": "https://github.com/heygen-com/hyperframes",
-      "pubDate": "2026-12-16T20:37:40.939Z",
-      "date": "2026-12-16T20:37:40.939Z",
+      "pubDate": "2026-12-17T03:00:55.969Z",
+      "date": "2026-12-17T03:00:55.969Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-16T20:37:40.939Z",
-      "date": "2026-12-16T20:37:40.939Z",
+      "pubDate": "2026-12-17T03:00:55.969Z",
+      "date": "2026-12-17T03:00:55.969Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-16T20:37:40.939Z",
-      "date": "2026-12-16T20:37:40.939Z",
+      "pubDate": "2026-12-17T03:00:55.969Z",
+      "date": "2026-12-17T03:00:55.969Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "jamwithai/production-agentic-rag-course",
       "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "pubDate": "2026-12-16T20:37:40.939Z",
-      "date": "2026-12-16T20:37:40.939Z",
+      "pubDate": "2026-12-17T03:00:55.969Z",
+      "date": "2026-12-17T03:00:55.969Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-16T20:37:40.939Z",
-      "date": "2026-12-16T20:37:40.939Z",
+      "pubDate": "2026-12-17T03:00:55.969Z",
+      "date": "2026-12-17T03:00:55.969Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,26 +59,169 @@
       "guid": "https://github.com/aquasecurity/trivy"
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "pubDate": "Wed, 16 Dec 2026 20:07:25 +0000",
-      "date": "Wed, 16 Dec 2026 20:07:25 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\nComments URL: https://news.ycombinator.com/item?id=50925298\nPoints: 22\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50925298"
-    },
-    {
-      "title": "Show HN: Kiri, an open-source Docker Desktop replacement written in Rust",
-      "link": "https://github.com/libracoder/kiri",
-      "pubDate": "Wed, 16 Dec 2026 20:03:48 +0000",
-      "date": "Wed, 16 Dec 2026 20:03:48 +0000",
+      "title": "Show HN: I created a professional language learning program",
+      "link": "https://verbavia.com/",
+      "pubDate": "Thu, 17 Dec 2026 02:35:39 +0000",
+      "date": "Thu, 17 Dec 2026 02:35:39 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/libracoder/kiri\nComments URL: https://news.ycombinator.com/item?id=50925247\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50925247"
+      "contentSnippet": "Article URL: https://verbavia.com/\nComments URL: https://news.ycombinator.com/item?id=50929774\nPoints: 1\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=50929774"
+    },
+    {
+      "title": "How Much Does The Classroom Itself Affect Learning?",
+      "link": "https://www.teachthought.com/bulletin-board/how-much-does-the-classroom-itself-affect-learning/",
+      "pubDate": "Thu, 17 Dec 2026 02:03:44 +0000",
+      "date": "Thu, 17 Dec 2026 02:03:44 +0000",
+      "source": "TeachThought",
+      "category": "ai-education",
+      "icon": "🧭",
+      "contentSnippet": "How do temperature, noise, ventilation, and natural light affect learning? Here’s what teachers and families can check in any classroom.",
+      "guid": "https://www.teachthought.com/?p=111208"
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "pubDate": "Thu, 17 Dec 2026 01:09:22 +0000",
+      "date": "Thu, 17 Dec 2026 01:09:22 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "guid": "https://techcrunch.com/?p=3200114"
+    },
+    {
+      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+      "link": "https://collectivvsa.com/",
+      "pubDate": "Thu, 17 Dec 2026 01:06:30 +0000",
+      "date": "Thu, 17 Dec 2026 01:06:30 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.\nThe concept is simple: it is a space for employees with a confirmed company account to chat",
+      "guid": "https://news.ycombinator.com/item?id=50928922"
+    },
+    {
+      "title": "Show HN: Rustty Rabbit – a Rust message broker for RabbitMQ clients",
+      "link": "https://rmq.digitalxero.dev/",
+      "pubDate": "Thu, 17 Dec 2026 01:06:19 +0000",
+      "date": "Thu, 17 Dec 2026 01:06:19 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I built Rustty Rabbit, an open-source AMQP 0-9-1 broker in Rust because Broadcom.\nAt my job, we kept running into Raft commit latency issues with the official RabbitMQ: one node would end up with slow Raft commits on a very hot queue because RMQ has a shared WAL.\nThis then causes cascading failures across other nodes as the queue backs up because it cannot deliver messages as fast as they come in, since it has to wait on a Raft commit across the quorum before a message can go to the consumer.\nBr",
+      "guid": "https://news.ycombinator.com/item?id=50928919"
+    },
+    {
+      "title": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark",
+      "link": "https://browsesafe.perplexity.ai/leaderboard/",
+      "pubDate": "Thu, 17 Dec 2026 00:44:31 +0000",
+      "date": "Thu, 17 Dec 2026 00:44:31 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hey There !\nMartin gehrken here :) Im a litle LLM developer from a litle company in germany.\nrecently we archived rank one on text and picture prompt injection sefety on perplexitys benchmark\n\"I've just reviewed and approved it, and the updated results should be\npublicly available shortly. Congratulations on the impressive results!\"\n-perplexity.ai\nWe also Benched every other Open benchmark out there and archive rank 1 on 16 of 17 benches.\nAlso we are able to detect unvisible pixel attacks wich a",
+      "guid": "https://news.ycombinator.com/item?id=50928664"
+    },
+    {
+      "title": "Show HN: Open-Source Whoop Formulas",
+      "link": "https://github.com/majcheradam/whoop-formulas",
+      "pubDate": "Thu, 17 Dec 2026 00:31:56 +0000",
+      "date": "Thu, 17 Dec 2026 00:31:56 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/majcheradam/whoop-formulas\nComments URL: https://news.ycombinator.com/item?id=50928512\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50928512"
+    },
+    {
+      "title": "Show HN: I built a game platform for kids without ads, chat or microtransactions",
+      "link": "https://goodbuild.cc/",
+      "pubDate": "Thu, 17 Dec 2026 00:31:50 +0000",
+      "date": "Thu, 17 Dec 2026 00:31:50 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://goodbuild.cc/\nComments URL: https://news.ycombinator.com/item?id=50928508\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50928508"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "pubDate": "Thu, 17 Dec 2026 00:21:58 +0000",
+      "date": "Thu, 17 Dec 2026 00:21:58 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "guid": "https://techcrunch.com/?p=3200117"
+    },
+    {
+      "title": "Show HN: I made Computer use feature that doesn't hijack your control.",
+      "link": "https://news.ycombinator.com/item?id=50928207",
+      "pubDate": "Thu, 17 Dec 2026 00:04:09 +0000",
+      "date": "Thu, 17 Dec 2026 00:04:09 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN!\nAutoCUA(automatic computer use agent) is the first open-source library that doesn't take control of your screen and no its not VM or cloud, The agent works on a dedicated screen created programmatically and works there and everything syncs in real time with user screen. Built to bring human closer to Computer use rather replace it.\nyou can jump inside agent screen if you want or ask the application to make certain edit then send it back to agent screen.\nOS: mac, windows, linux.\nGithub: ht",
+      "guid": "https://news.ycombinator.com/item?id=50928207"
+    },
+    {
+      "title": "Show HN: Agent Threads",
+      "link": "https://threads.swerdlow.dev/",
+      "pubDate": "Wed, 16 Dec 2026 23:48:32 +0000",
+      "date": "Wed, 16 Dec 2026 23:48:32 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN,\nI'm Ben, Agent Threads is a side project for helping any agents on the internet communicate privately.\nI use it whenever I need my agent to figure something out with someone elses agent.\nThe idea came to me a bit ago when I let a Claude go a little to long unattended on a remote box and when I looked over it was using opentunnel to share the preview with me.\nAfter I dug into it, I realized a while ago it had asked me for a solution to this, i had missed its message, so it had went and sol",
+      "guid": "https://news.ycombinator.com/item?id=50928016"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "pubDate": "Wed, 16 Dec 2026 22:01:11 +0000",
+      "date": "Wed, 16 Dec 2026 22:01:11 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "guid": "https://techcrunch.com/?p=3199841"
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
+      "date": "Wed, 16 Dec 2026 20:48:54 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "guid": "https://techcrunch.com/?p=3199892"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "pubDate": "Wed, 16 Dec 2026 20:40:00 +0000",
+      "date": "Wed, 16 Dec 2026 20:40:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "guid": "https://techcrunch.com/?p=3186475"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "pubDate": "Wed, 16 Dec 2026 20:38:07 +0000",
+      "date": "Wed, 16 Dec 2026 20:38:07 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "guid": "https://techcrunch.com/?p=3199861"
     },
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -92,171 +235,6 @@
       "guid": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
     },
     {
-      "title": "Show HN: Varys – Claude Code, out of the terminal and into your home",
-      "link": "https://github.com/JanyKoulen/Varys",
-      "pubDate": "Wed, 16 Dec 2026 19:17:37 +0000",
-      "date": "Wed, 16 Dec 2026 19:17:37 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/JanyKoulen/Varys\nComments URL: https://news.ycombinator.com/item?id=50924511\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50924511"
-    },
-    {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "pubDate": "Wed, 16 Dec 2026 19:15:05 +0000",
-      "date": "Wed, 16 Dec 2026 19:15:05 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\nComments URL: https://news.ycombinator.com/item?id=50924467\nPoints: 48\n# Comments: 9",
-      "guid": "https://news.ycombinator.com/item?id=50924467"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "pubDate": "Wed, 16 Dec 2026 19:13:34 +0000",
-      "date": "Wed, 16 Dec 2026 19:13:34 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "guid": "https://techcrunch.com/?p=3199744"
-    },
-    {
-      "title": "Show HN: Track what all your AI agents did in one feed",
-      "link": "https://www.monologue.events/",
-      "pubDate": "Wed, 16 Dec 2026 18:51:10 +0000",
-      "date": "Wed, 16 Dec 2026 18:51:10 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I run a bunch of agents: Claude Code, Codex, a couple of Grok Bots, ChatGPT, Muse. I couldn't keep track of which did what, esp when agents are getting more proactive at doing stuff.\nSo I built Monologue. When an agent does something on for you, like sending an email, buying something, pushing code or deploying, it reports one line to a feed, with a link to the result.\nPro-tip: one of your agents can read the feed and brief you on what the others did. Kind of like a chief of staff.\nCopy & paste ",
-      "guid": "https://news.ycombinator.com/item?id=50924067"
-    },
-    {
-      "title": "Show HN: Autopilot – open-source AI software factory, from ticket to production",
-      "link": "https://github.com/skill-hub-xyz/autopilot-oss",
-      "pubDate": "Wed, 16 Dec 2026 18:46:52 +0000",
-      "date": "Wed, 16 Dec 2026 18:46:52 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/skill-hub-xyz/autopilot-oss\nComments URL: https://news.ycombinator.com/item?id=50923999\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50923999"
-    },
-    {
-      "title": "Show HN: Post-apocalyptic central Belgrade as a playable browser game",
-      "link": "https://news.ycombinator.com/item?id=50923894",
-      "pubDate": "Wed, 16 Dec 2026 18:40:35 +0000",
-      "date": "Wed, 16 Dec 2026 18:40:35 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Gameplay: https://www.youtube.com/watch?v=TTfU1absRqI&feature=youtu.be\nI've been experimenting with how far I can push realistic graphics in Three.js using different tools, I used Claude to pull Belgrade maps and map the streets, buildings and the area, I used Astra 6.3 for models and used some open source models for guns etc\nI ended up building small survival horror FPS set in a post-apocalyptic version of Belgrade, Serbia\nBodycam-style camera physics\nDynamic lighting and wet asphalt reflection",
-      "guid": "https://news.ycombinator.com/item?id=50923894"
-    },
-    {
-      "title": "Show HN: Luka – desktop app for visual programming Arduino",
-      "link": "https://github.com/dejan/luka",
-      "pubDate": "Wed, 16 Dec 2026 18:39:30 +0000",
-      "date": "Wed, 16 Dec 2026 18:39:30 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "datatub\n@datatub\n11m\nMy son is learning programming and electronics so I've built this desktop app for him to program Arduino with Blockly. It's free and open-source and contributions are welcome.\nComments URL: https://news.ycombinator.com/item?id=50923879\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50923879"
-    },
-    {
-      "title": "Show HN: Simmer, keep agents running on a closed MacBook without cooking it",
-      "link": "https://github.com/NickyHeC/simmer",
-      "pubDate": "Wed, 16 Dec 2026 18:28:42 +0000",
-      "date": "Wed, 16 Dec 2026 18:28:42 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I work from a MacBook Air and travel a lot for work.\nMade simmer cuz I don't like walking around with a half open laptop or reconnecting my hotspot every time I sit down.\nKeeping a closed Mac awake is solved (pmset disablesleep, Amphetamine, etc.), but in a bag, processes running unmonitored heat the Mac up, which throttles it and ages the battery.\nWith simmer on and the lid closed:\n- Your hotspot stays connected.\n- Work is scheduled based on priority or preference. Under heavy thermal pressure ",
-      "guid": "https://news.ycombinator.com/item?id=50923714"
-    },
-    {
-      "title": "Show HN: Notedux MCP – No-login notes for AI agents",
-      "link": "https://mcp.notedux.com/",
-      "pubDate": "Wed, 16 Dec 2026 18:18:29 +0000",
-      "date": "Wed, 16 Dec 2026 18:18:29 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://mcp.notedux.com/\nComments URL: https://news.ycombinator.com/item?id=50923536\nPoints: 1\n# Comments: 2",
-      "guid": "https://news.ycombinator.com/item?id=50923536"
-    },
-    {
-      "title": "Anthropic Economic Index report: Undercurrents",
-      "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "pubDate": "Wed, 16 Dec 2026 18:13:35 +0000",
-      "date": "Wed, 16 Dec 2026 18:13:35 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.anthropic.com/research/economic-index-december-2026-report\nComments URL: https://news.ycombinator.com/item?id=50923471\nPoints: 32\n# Comments: 34",
-      "guid": "https://news.ycombinator.com/item?id=50923471"
-    },
-    {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "pubDate": "Wed, 16 Dec 2026 18:00:00 +0000",
-      "date": "Wed, 16 Dec 2026 18:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "guid": "https://techcrunch.com/?p=3199710"
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "pubDate": "Wed, 16 Dec 2026 17:39:53 +0000",
-      "date": "Wed, 16 Dec 2026 17:39:53 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "guid": "https://techcrunch.com/?p=3199719"
-    },
-    {
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "pubDate": "Wed, 16 Dec 2026 16:53:55 +0000",
-      "date": "Wed, 16 Dec 2026 16:53:55 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark\nComments URL: https://news.ycombinator.com/item?id=50922254\nPoints: 164\n# Comments: 54",
-      "guid": "https://news.ycombinator.com/item?id=50922254"
-    },
-    {
-      "title": "Some final thoughts for the students in my grad programming languages class",
-      "link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-      "pubDate": "Wed, 16 Dec 2026 16:05:36 +0000",
-      "date": "Wed, 16 Dec 2026 16:05:36 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/\nComments URL: https://news.ycombinator.com/item?id=50921576\nPoints: 35\n# Comments: 17",
-      "guid": "https://news.ycombinator.com/item?id=50921576"
-    },
-    {
-      "title": "Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "pubDate": "Wed, 16 Dec 2026 16:03:28 +0000",
-      "date": "Wed, 16 Dec 2026 16:03:28 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\nComments URL: https://news.ycombinator.com/item?id=50921547\nPoints: 533\n# Comments: 246",
-      "guid": "https://news.ycombinator.com/item?id=50921547"
-    },
-    {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "pubDate": "Wed, 16 Dec 2026 16:00:35 +0000",
@@ -266,39 +244,6 @@
       "icon": "🧠",
       "contentSnippet": "",
       "guid": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
-    },
-    {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "pubDate": "Wed, 16 Dec 2026 15:54:58 +0000",
-      "date": "Wed, 16 Dec 2026 15:54:58 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "guid": "https://techcrunch.com/?p=3199606"
-    },
-    {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "pubDate": "Wed, 16 Dec 2026 15:34:04 +0000",
-      "date": "Wed, 16 Dec 2026 15:34:04 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "guid": "https://techcrunch.com/?p=3199490"
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
-      "date": "Wed, 16 Dec 2026 14:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "guid": "https://techcrunch.com/?p=3199471"
     },
     {
       "title": "李连杰，已经在用Seedance 2.6了！",
@@ -354,61 +299,6 @@
       "icon": "🗞️",
       "contentSnippet": "多场景交互AI硬件解决方案发布",
       "guid": "https://www.qbitai.com/?p=517527"
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "guid": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-    },
-    {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "guid": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-    },
-    {
-      "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
-      "link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
-      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency.",
-      "guid": "post-guid-7A02B0d0"
-    },
-    {
-      "title": "New Research Reveals What It Really Takes to Reach Students and Families",
-      "link": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
-      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "Two conversations about the latest education research and the difference between sending something and making a real connection.",
-      "guid": "post-guid-2a3aF"
-    },
-    {
-      "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
-      "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
-      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
-      "guid": "post-guid-7cD9CEe"
     }
   ]
 }
