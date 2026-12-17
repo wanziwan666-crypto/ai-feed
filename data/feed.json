@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T03:58:46.644Z",
+  "generatedAt": "2026-12-17T12:07:37.865Z",
   "lookbackHours": 24,
-  "totalItems": 32,
+  "totalItems": 29,
   "items": [
     {
       "title": "heygen-com/hyperframes",
       "link": "https://github.com/heygen-com/hyperframes",
-      "pubDate": "2026-12-17T03:58:46.121Z",
-      "date": "2026-12-17T03:58:46.121Z",
+      "pubDate": "2026-12-17T12:07:37.435Z",
+      "date": "2026-12-17T12:07:37.435Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-17T03:58:46.121Z",
-      "date": "2026-12-17T03:58:46.121Z",
+      "pubDate": "2026-12-17T12:07:37.435Z",
+      "date": "2026-12-17T12:07:37.435Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-17T03:58:46.121Z",
-      "date": "2026-12-17T03:58:46.121Z",
+      "pubDate": "2026-12-17T12:07:37.435Z",
+      "date": "2026-12-17T12:07:37.435Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "jamwithai/production-agentic-rag-course",
       "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "pubDate": "2026-12-17T03:58:46.121Z",
-      "date": "2026-12-17T03:58:46.121Z",
+      "pubDate": "2026-12-17T12:07:37.435Z",
+      "date": "2026-12-17T12:07:37.435Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-17T03:58:46.121Z",
-      "date": "2026-12-17T03:58:46.121Z",
+      "pubDate": "2026-12-17T12:07:37.435Z",
+      "date": "2026-12-17T12:07:37.435Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,26 +59,114 @@
       "guid": "https://github.com/aquasecurity/trivy"
     },
     {
-      "title": "Show HN: A browser-based noise meter for classrooms (no audio leaves the device)",
-      "link": "https://noisemeterforclassroom.com/",
-      "pubDate": "Thu, 17 Dec 2026 03:23:49 +0000",
-      "date": "Thu, 17 Dec 2026 03:23:49 +0000",
+      "title": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
+      "link": "https://parfumtracker.app/en",
+      "pubDate": "Thu, 17 Dec 2026 11:56:19 +0000",
+      "date": "Thu, 17 Dec 2026 11:56:19 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://noisemeterforclassroom.com/\nComments URL: https://news.ycombinator.com/item?id=50930186\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50930186"
+      "contentSnippet": "hi HN,\nI built ParfumTracker, a fragrance price tracker website. Since I've lurked here for a long time, I want to preface by saying I don't think it's as impressive as other stuff I've seen here, like a new OS or database engine. But I am still proud of how it turned out, and it solved a big problem for me.\nI am from Brazil and niche fragrances are already absurdly expensive, so I started buying from US discounters and LLMs weren't being thorough enough on the search for the best deal, taking t",
+      "guid": "https://news.ycombinator.com/item?id=50934456"
     },
     {
-      "title": "Show HN: I created a professional language learning program",
-      "link": "https://verbavia.com/",
-      "pubDate": "Thu, 17 Dec 2026 02:35:39 +0000",
-      "date": "Thu, 17 Dec 2026 02:35:39 +0000",
+      "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
+      "link": "https://github.com/hanoixan/termpaper",
+      "pubDate": "Thu, 17 Dec 2026 11:48:51 +0000",
+      "date": "Thu, 17 Dec 2026 11:48:51 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://verbavia.com/\nComments URL: https://news.ycombinator.com/item?id=50929774\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50929774"
+      "contentSnippet": "Termpaper is a terminal emulator for Windows, macOS and Linux. After decades of using bash with terminal standards from the 1970s, I felt it was time to do some iteration. It solves two problems for me at once:\n1. It's a configurable and ergonomic terminal app that lets me create a shell window layout and restore it with folders and last-run executables after a reboot, reliably, across multiple platforms and shell types.\n2. It lets me bring dynamic browser content into any shell.\nQuick video, co",
+      "guid": "https://news.ycombinator.com/item?id=50934382"
+    },
+    {
+      "title": "Show HN: CouncilAI – an LLM council desktop app for Windows, with local models",
+      "link": "https://councilai.ca/",
+      "pubDate": "Thu, 17 Dec 2026 11:45:10 +0000",
+      "date": "Thu, 17 Dec 2026 11:45:10 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://councilai.ca/\nComments URL: https://news.ycombinator.com/item?id=50934342\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50934342"
+    },
+    {
+      "title": "Show HN: EvalDiff – 100% local LLM eval JSONL diff and CI gate (no uploads)",
+      "link": "https://evaldiff.miaodui.workers.dev/try",
+      "pubDate": "Thu, 17 Dec 2026 11:43:35 +0000",
+      "date": "Thu, 17 Dec 2026 11:43:35 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://evaldiff.miaodui.workers.dev/try\nComments URL: https://news.ycombinator.com/item?id=50934326\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50934326"
+    },
+    {
+      "title": "Show HN: New Day – open-source ERP built for AI agents, deterministic ledger",
+      "link": "https://github.com/integrated-ee/newday-erp",
+      "pubDate": "Thu, 17 Dec 2026 11:30:25 +0000",
+      "date": "Thu, 17 Dec 2026 11:30:25 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/integrated-ee/newday-erp\nComments URL: https://news.ycombinator.com/item?id=50934224\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50934224"
+    },
+    {
+      "title": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast",
+      "link": "https://atacama.sh/app",
+      "pubDate": "Thu, 17 Dec 2026 11:22:02 +0000",
+      "date": "Thu, 17 Dec 2026 11:22:02 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I’m Luke Lucas, founder of Atacama in Belfast. Earlier this week we released Atacama 1, a [small] large language model we trained from scratch. (262M active params)\nYou can try Atacama 1 Chat at the link above without an account. It’s an early research preview, so please only use public information.\nAtacama 1 Base ranked first among 13 model versions (https://atacama.sh/research?utm_source=hacker_news&utm_campa...\nOpenAI-compatible API (currently free): https://atacama.sh/developers?utm_s",
+      "guid": "https://news.ycombinator.com/item?id=50934156"
+    },
+    {
+      "title": "Show HN: DropDM – Open-Source Instagram DM Automation on Cloudflare Workers",
+      "link": "https://github.com/hasanyahsitr/dropdm",
+      "pubDate": "Thu, 17 Dec 2026 10:51:55 +0000",
+      "date": "Thu, 17 Dec 2026 10:51:55 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/hasanyahsitr/dropdm\nComments URL: https://news.ycombinator.com/item?id=50933891\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50933891"
+    },
+    {
+      "title": "Show HN: Lamarck – An open-source digital twin of your life",
+      "link": "https://github.com/adiabatichq/lamarck",
+      "pubDate": "Thu, 17 Dec 2026 10:30:28 +0000",
+      "date": "Thu, 17 Dec 2026 10:30:28 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/adiabatichq/lamarck\nComments URL: https://news.ycombinator.com/item?id=50933723\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50933723"
+    },
+    {
+      "title": "Gemini Live 1 & Gemini Live Duplex 1",
+      "link": "https://www.producthunt.com/products/google",
+      "pubDate": "2026-12-17T07:15:33.000Z",
+      "date": "2026-12-17T07:15:33.000Z",
+      "source": "Product Hunt · AI",
+      "category": "new-tools",
+      "icon": "🆕",
+      "contentSnippet": "Discussion\n            |\n            Link",
+      "guid": "https://www.producthunt.com/products/google"
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "pubDate": "Thu, 17 Dec 2026 04:53:24 +0000",
+      "date": "Thu, 17 Dec 2026 04:53:24 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "guid": "https://techcrunch.com/?p=3199837"
     },
     {
       "title": "How Much Does The Classroom Itself Affect Learning?",
@@ -103,61 +191,6 @@
       "guid": "https://techcrunch.com/?p=3200114"
     },
     {
-      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
-      "link": "https://collectivvsa.com/",
-      "pubDate": "Thu, 17 Dec 2026 01:06:30 +0000",
-      "date": "Thu, 17 Dec 2026 01:06:30 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.\nThe concept is simple: it is a space for employees with a confirmed company account to chat",
-      "guid": "https://news.ycombinator.com/item?id=50928922"
-    },
-    {
-      "title": "Show HN: Rustty Rabbit – a Rust message broker for RabbitMQ clients",
-      "link": "https://rmq.digitalxero.dev/",
-      "pubDate": "Thu, 17 Dec 2026 01:06:19 +0000",
-      "date": "Thu, 17 Dec 2026 01:06:19 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I built Rustty Rabbit, an open-source AMQP 0-9-1 broker in Rust because Broadcom.\nAt my job, we kept running into Raft commit latency issues with the official RabbitMQ: one node would end up with slow Raft commits on a very hot queue because RMQ has a shared WAL.\nThis then causes cascading failures across other nodes as the queue backs up because it cannot deliver messages as fast as they come in, since it has to wait on a Raft commit across the quorum before a message can go to the consumer.\nBr",
-      "guid": "https://news.ycombinator.com/item?id=50928919"
-    },
-    {
-      "title": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark",
-      "link": "https://browsesafe.perplexity.ai/leaderboard/",
-      "pubDate": "Thu, 17 Dec 2026 00:44:31 +0000",
-      "date": "Thu, 17 Dec 2026 00:44:31 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey There !\nMartin gehrken here :) Im a litle LLM developer from a litle company in germany.\nrecently we archived rank one on text and picture prompt injection sefety on perplexitys benchmark\n\"I've just reviewed and approved it, and the updated results should be\npublicly available shortly. Congratulations on the impressive results!\"\n-perplexity.ai\nWe also Benched every other Open benchmark out there and archive rank 1 on 16 of 17 benches.\nAlso we are able to detect unvisible pixel attacks wich a",
-      "guid": "https://news.ycombinator.com/item?id=50928664"
-    },
-    {
-      "title": "Show HN: Open-Source Whoop Formulas",
-      "link": "https://github.com/majcheradam/whoop-formulas",
-      "pubDate": "Thu, 17 Dec 2026 00:31:56 +0000",
-      "date": "Thu, 17 Dec 2026 00:31:56 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/majcheradam/whoop-formulas\nComments URL: https://news.ycombinator.com/item?id=50928512\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50928512"
-    },
-    {
-      "title": "Show HN: I built a game platform for kids without ads, chat or microtransactions",
-      "link": "https://goodbuild.cc/",
-      "pubDate": "Thu, 17 Dec 2026 00:31:50 +0000",
-      "date": "Thu, 17 Dec 2026 00:31:50 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://goodbuild.cc/\nComments URL: https://news.ycombinator.com/item?id=50928508\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50928508"
-    },
-    {
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
       "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "pubDate": "Thu, 17 Dec 2026 00:21:58 +0000",
@@ -169,15 +202,15 @@
       "guid": "https://techcrunch.com/?p=3200117"
     },
     {
-      "title": "Show HN: I made Computer use feature that doesn't hijack your control.",
-      "link": "https://news.ycombinator.com/item?id=50928207",
-      "pubDate": "Thu, 17 Dec 2026 00:04:09 +0000",
-      "date": "Thu, 17 Dec 2026 00:04:09 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN!\nAutoCUA(automatic computer use agent) is the first open-source library that doesn't take control of your screen and no its not VM or cloud, The agent works on a dedicated screen created programmatically and works there and everything syncs in real time with user screen. Built to bring human closer to Computer use rather replace it.\nyou can jump inside agent screen if you want or ask the application to make certain edit then send it back to agent screen.\nOS: mac, windows, linux.\nGithub: ht",
-      "guid": "https://news.ycombinator.com/item?id=50928207"
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI · News",
+      "category": "news",
+      "icon": "📡",
+      "contentSnippet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "guid": "https://openai.com/business/customer-stories/perfectted"
     },
     {
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
@@ -189,17 +222,6 @@
       "icon": "🧵",
       "contentSnippet": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.",
       "guid": "https://news.ycombinator.com/item?id=50927980"
-    },
-    {
-      "title": "I don't want your goddamn Claude output",
-      "link": "https://news.ycombinator.com/item?id=50927814",
-      "pubDate": "Wed, 16 Dec 2026 23:28:40 +0000",
-      "date": "Wed, 16 Dec 2026 23:28:40 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet.\n“Does this make sense?”\nFuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conve",
-      "guid": "https://news.ycombinator.com/item?id=50927814"
     },
     {
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
@@ -246,17 +268,6 @@
       "guid": "https://techcrunch.com/?p=3186475"
     },
     {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "pubDate": "Wed, 16 Dec 2026 20:38:07 +0000",
-      "date": "Wed, 16 Dec 2026 20:38:07 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "guid": "https://techcrunch.com/?p=3199861"
-    },
-    {
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "pubDate": "Wed, 16 Dec 2026 20:07:25 +0000",
@@ -264,7 +275,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\nComments URL: https://news.ycombinator.com/item?id=50925298\nPoints: 250\n# Comments: 102",
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\nComments URL: https://news.ycombinator.com/item?id=50925298\nPoints: 325\n# Comments: 121",
       "guid": "https://news.ycombinator.com/item?id=50925298"
     },
     {
@@ -279,15 +290,15 @@
       "guid": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
     },
     {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "pubDate": "Wed, 16 Dec 2026 19:15:05 +0000",
-      "date": "Wed, 16 Dec 2026 19:15:05 +0000",
+      "title": "Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "pubDate": "Wed, 16 Dec 2026 16:03:28 +0000",
+      "date": "Wed, 16 Dec 2026 16:03:28 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\nComments URL: https://news.ycombinator.com/item?id=50924467\nPoints: 137\n# Comments: 98",
-      "guid": "https://news.ycombinator.com/item?id=50924467"
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\nComments URL: https://news.ycombinator.com/item?id=50921547\nPoints: 712\n# Comments: 327",
+      "guid": "https://news.ycombinator.com/item?id=50921547"
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -301,59 +312,15 @@
       "guid": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     },
     {
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "link": "https://www.qbitai.com/2026/12/517567.html",
-      "pubDate": "Wed, 16 Dec 2026 10:43:47 +0000",
-      "date": "Wed, 16 Dec 2026 10:43:47 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "用上了5年前的芯片",
-      "guid": "https://www.qbitai.com/?p=517567"
-    },
-    {
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "link": "https://www.qbitai.com/2026/12/517585.html",
-      "pubDate": "Wed, 16 Dec 2026 10:42:32 +0000",
-      "date": "Wed, 16 Dec 2026 10:42:32 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "早4个月的RabbitVis：能拆122层，还省一半钱",
-      "guid": "https://www.qbitai.com/?p=517585"
-    },
-    {
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "link": "https://www.qbitai.com/2026/12/517538.html",
-      "pubDate": "Wed, 16 Dec 2026 09:43:28 +0000",
-      "date": "Wed, 16 Dec 2026 09:43:28 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-      "guid": "https://www.qbitai.com/?p=517538"
-    },
-    {
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "link": "https://www.qbitai.com/2026/12/517531.html",
-      "pubDate": "Wed, 16 Dec 2026 07:33:27 +0000",
-      "date": "Wed, 16 Dec 2026 07:33:27 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-      "guid": "https://www.qbitai.com/?p=517531"
-    },
-    {
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "link": "https://www.qbitai.com/2026/12/517527.html",
-      "pubDate": "Wed, 16 Dec 2026 07:17:20 +0000",
-      "date": "Wed, 16 Dec 2026 07:17:20 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "多场景交互AI硬件解决方案发布",
-      "guid": "https://www.qbitai.com/?p=517527"
+      "title": "Gemini Decision 2",
+      "link": "https://www.producthunt.com/products/gemini-decision-2",
+      "pubDate": "2026-12-16T12:45:34.000Z",
+      "date": "2026-12-16T12:45:34.000Z",
+      "source": "Product Hunt · AI",
+      "category": "new-tools",
+      "icon": "🆕",
+      "contentSnippet": "Discussion\n            |\n            Link",
+      "guid": "https://www.producthunt.com/products/gemini-decision-2"
     }
   ]
 }
