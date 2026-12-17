@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T03:00:59.736Z",
+  "generatedAt": "2026-12-17T03:58:46.644Z",
   "lookbackHours": 24,
-  "totalItems": 27,
+  "totalItems": 32,
   "items": [
     {
       "title": "heygen-com/hyperframes",
       "link": "https://github.com/heygen-com/hyperframes",
-      "pubDate": "2026-12-17T03:00:55.969Z",
-      "date": "2026-12-17T03:00:55.969Z",
+      "pubDate": "2026-12-17T03:58:46.121Z",
+      "date": "2026-12-17T03:58:46.121Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-17T03:00:55.969Z",
-      "date": "2026-12-17T03:00:55.969Z",
+      "pubDate": "2026-12-17T03:58:46.121Z",
+      "date": "2026-12-17T03:58:46.121Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-17T03:00:55.969Z",
-      "date": "2026-12-17T03:00:55.969Z",
+      "pubDate": "2026-12-17T03:58:46.121Z",
+      "date": "2026-12-17T03:58:46.121Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "jamwithai/production-agentic-rag-course",
       "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "pubDate": "2026-12-17T03:00:55.969Z",
-      "date": "2026-12-17T03:00:55.969Z",
+      "pubDate": "2026-12-17T03:58:46.121Z",
+      "date": "2026-12-17T03:58:46.121Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,13 +50,24 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-17T03:00:55.969Z",
-      "date": "2026-12-17T03:00:55.969Z",
+      "pubDate": "2026-12-17T03:58:46.121Z",
+      "date": "2026-12-17T03:58:46.121Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more\nhttps://trivy.dev\n\n \n  \n \n     \n \n \n📖 Documentation\n \n \nTrivy (pronunciation) is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues.\n \nTargets (what Trivy can scan):\n \n \n \nContainer Image\n \n \nFilesystem\n \n \nGit Repository (remote)\n \n \nVirtual Machine Image\n \n \nKubernetes\n \n \nScanners (what T",
       "guid": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "title": "Show HN: A browser-based noise meter for classrooms (no audio leaves the device)",
+      "link": "https://noisemeterforclassroom.com/",
+      "pubDate": "Thu, 17 Dec 2026 03:23:49 +0000",
+      "date": "Thu, 17 Dec 2026 03:23:49 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://noisemeterforclassroom.com/\nComments URL: https://news.ycombinator.com/item?id=50930186\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50930186"
     },
     {
       "title": "Show HN: I created a professional language learning program",
@@ -169,15 +180,37 @@
       "guid": "https://news.ycombinator.com/item?id=50928207"
     },
     {
-      "title": "Show HN: Agent Threads",
-      "link": "https://threads.swerdlow.dev/",
-      "pubDate": "Wed, 16 Dec 2026 23:48:32 +0000",
-      "date": "Wed, 16 Dec 2026 23:48:32 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN,\nI'm Ben, Agent Threads is a side project for helping any agents on the internet communicate privately.\nI use it whenever I need my agent to figure something out with someone elses agent.\nThe idea came to me a bit ago when I let a Claude go a little to long unattended on a remote box and when I looked over it was using opentunnel to share the preview with me.\nAfter I dug into it, I realized a while ago it had asked me for a solution to this, i had missed its message, so it had went and sol",
-      "guid": "https://news.ycombinator.com/item?id=50928016"
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "pubDate": "Wed, 16 Dec 2026 23:44:46 +0000",
+      "date": "Wed, 16 Dec 2026 23:44:46 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.",
+      "guid": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "title": "I don't want your goddamn Claude output",
+      "link": "https://news.ycombinator.com/item?id=50927814",
+      "pubDate": "Wed, 16 Dec 2026 23:28:40 +0000",
+      "date": "Wed, 16 Dec 2026 23:28:40 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet.\n“Does this make sense?”\nFuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conve",
+      "guid": "https://news.ycombinator.com/item?id=50927814"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
+      "pubDate": "Wed, 16 Dec 2026 23:02:25 +0000",
+      "date": "Wed, 16 Dec 2026 23:02:25 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.\nThe idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite,",
+      "guid": "https://news.ycombinator.com/item?id=50927560"
     },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -224,6 +257,17 @@
       "guid": "https://techcrunch.com/?p=3199861"
     },
     {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "pubDate": "Wed, 16 Dec 2026 20:07:25 +0000",
+      "date": "Wed, 16 Dec 2026 20:07:25 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\nComments URL: https://news.ycombinator.com/item?id=50925298\nPoints: 250\n# Comments: 102",
+      "guid": "https://news.ycombinator.com/item?id=50925298"
+    },
+    {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "pubDate": "Wed, 16 Dec 2026 20:03:38 +0000",
@@ -233,6 +277,17 @@
       "icon": "🧠",
       "contentSnippet": "",
       "guid": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "pubDate": "Wed, 16 Dec 2026 19:15:05 +0000",
+      "date": "Wed, 16 Dec 2026 19:15:05 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\nComments URL: https://news.ycombinator.com/item?id=50924467\nPoints: 137\n# Comments: 98",
+      "guid": "https://news.ycombinator.com/item?id=50924467"
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
