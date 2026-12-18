@@ -1,35 +1,13 @@
 {
-  "generatedAt": "2026-12-18T03:20:40.057Z",
+  "generatedAt": "2026-12-18T11:48:06.607Z",
   "lookbackHours": 24,
-  "totalItems": 22,
+  "totalItems": 27,
   "items": [
-    {
-      "title": "heygen-com/hyperframes",
-      "link": "https://github.com/heygen-com/hyperframes",
-      "pubDate": "2026-12-18T03:20:39.592Z",
-      "date": "2026-12-18T03:20:39.592Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\nhttps://hyperframes.studio\n\n \n \n \n   \n   \n   \n \n  \n  \n  \n      \n \nThe open-source AI video editor: create, edit, remake.\n \nWrite HTML. Render video. Built for agents.\n \n     \n \n Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube \n \n\n  \n\n \nHyperFrames is HeyGen's AI video editor for people and agents. Describe a video, br",
-      "guid": "https://github.com/heygen-com/hyperframes"
-    },
-    {
-      "title": "shanraisshan/claude-code-best-practice",
-      "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-18T03:20:39.592Z",
-      "date": "2026-12-18T03:20:39.592Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "from vibe coding to agentic engineering - practice makes claude perfect\nhttps://linkedin.com/in/shanraisshan\n\nclaude-code-best-practice\n \nfrom vibe coding to agentic engineering - practice makes claude perfect\n \n \n \n      \n  = Agents ·  = Commands ·  = Skills\n \n \n  \n \n      \n \n \n Boris Cherny on X (tweet 1 · tweet 2 · tweet 3) \n \n\n \n\n  Tip\nVisit the How to Use section to take full advantage of this repo.\n \n \n🧠 CONCEPTS\n \n \n  \n  \n \n   Feature \n   Location \n   Description \n  \n \n  \n  \n  \n \n    Sub",
-      "guid": "https://github.com/shanraisshan/claude-code-best-practice"
-    },
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-18T03:20:39.592Z",
-      "date": "2026-12-18T03:20:39.592Z",
+      "pubDate": "2026-12-18T11:48:06.186Z",
+      "date": "2026-12-18T11:48:06.186Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -37,21 +15,32 @@
       "guid": "https://github.com/mattpocock/skills"
     },
     {
-      "title": "jamwithai/production-agentic-rag-course",
-      "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "pubDate": "2026-12-18T03:20:39.592Z",
-      "date": "2026-12-18T03:20:39.592Z",
+      "title": "shanraisshan/claude-code-best-practice",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "pubDate": "2026-12-18T11:48:06.186Z",
+      "date": "2026-12-18T11:48:06.186Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
-      "contentSnippet": "The Mother of AI Project\n \nPhase 1 RAG Systems: arXiv Paper Curator\n \n \n \nA Learner-Focused Journey into Production RAG Systems\n \n \nLearn to build modern AI systems from the ground up through hands-on implementation\n \n \nMaster the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation)\n \n \n      \n \n \n    \n \n📖 About This Course\n \nThis is a learner-focused project where you'll build a complete research assistant system that automatically fetches academic papers, understands the",
-      "guid": "https://github.com/jamwithai/production-agentic-rag-course"
+      "contentSnippet": "from vibe coding to agentic engineering - practice makes claude perfect\nhttps://linkedin.com/in/shanraisshan\n\nclaude-code-best-practice\n \nfrom vibe coding to agentic engineering - practice makes claude perfect\n \n \n \n      \n  = Agents ·  = Commands ·  = Skills\n \n \n  \n \n      \n \n \n Boris Cherny on X (tweet 1 · tweet 2 · tweet 3) \n \n\n \n\n  Tip\nVisit the How to Use section to take full advantage of this repo.\n \n \n🧠 CONCEPTS\n \n \n  \n  \n \n   Feature \n   Location \n   Description \n  \n \n  \n  \n  \n \n    Sub",
+      "guid": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "title": "gofiber/fiber",
+      "link": "https://github.com/gofiber/fiber",
+      "pubDate": "2026-12-18T11:48:06.186Z",
+      "date": "2026-12-18T11:48:06.186Z",
+      "source": "GitHub Trending · Daily",
+      "category": "projects",
+      "icon": "⭐",
+      "contentSnippet": "⚡️ Express inspired web framework written in Go\nhttps://gofiber.io\n\n  \n  \n \n    \n    \n  \n  \n                         \n \n Fiber is an Express inspired web framework built on top of Fasthttp, the fastest HTTP engine for Go. Designed to ease things up for fast development with zero memory allocation and performance in mind. \n \n \n \n  \n  \n \n    \n    \n  \n  \n \n  \n  \n \n    \n    \n  \n  \n \n    \n \n Tool Sponsors - supporting Fiber with free IDE licenses and AI credits \n \n        \n \n \n \n⚙️ Installation\n \nFib",
+      "guid": "https://github.com/gofiber/fiber"
     },
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-18T03:20:39.592Z",
-      "date": "2026-12-18T03:20:39.592Z",
+      "pubDate": "2026-12-18T11:48:06.186Z",
+      "date": "2026-12-18T11:48:06.186Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,40 +48,117 @@
       "guid": "https://github.com/aquasecurity/trivy"
     },
     {
-      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
-      "link": "https://hemanth1999k.github.io/ai-code-review/",
-      "pubDate": "Fri, 18 Dec 2026 02:37:38 +0000",
-      "date": "Fri, 18 Dec 2026 02:37:38 +0000",
+      "title": "Show HN: Extracting the Library of Congress' Newspapers",
+      "link": "https://snewpapers.com/connect",
+      "pubDate": "Fri, 18 Dec 2026 11:05:17 +0000",
+      "date": "Fri, 18 Dec 2026 11:05:17 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "A self-hosted PR reviewer for GitHub and Bitbucket.\nYou comment /ai-review on a pull request; four agents (security, correctness, reliability, bloat) review it, then a separate model tries to prove each finding wrong before anything is posted.\nIt also learns from your replies: answer a finding with \"by design\" or \"won't fix\" and it isn't raised again, on that pull request or (with a database) on later ones. Repeated findings from different agents are merged into one comment.\nWorks with Claude, G",
-      "guid": "https://news.ycombinator.com/item?id=50946214"
+      "contentSnippet": "Hello HN,\nThis is a followup to my post from 7 months ago: https://news.ycombinator.com/item?id=47984614\nI've still been cracking away at extracting old newspapers.  I learned a lot from the first attempt, and the feedback from this community was invaluable.\nThe major update and reason for this post is that SNEWPapers has moved away from search box land and is now a fully fledged LLM integration.  You can find us now in the official Claude & ChatGPT plugin directories, which turn your AI into a ",
+      "guid": "https://news.ycombinator.com/item?id=50949810"
     },
     {
-      "title": "Show HN: Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes",
-      "link": "https://playcateno.com/",
-      "pubDate": "Fri, 18 Dec 2026 02:15:39 +0000",
-      "date": "Fri, 18 Dec 2026 02:15:39 +0000",
+      "title": "Show HN: Zero-dep CLI/browser audit for AI agent retry and failed-trace spend",
+      "link": "https://norynta.github.io/agent-cost-audit/",
+      "pubDate": "Fri, 18 Dec 2026 10:57:38 +0000",
+      "date": "Fri, 18 Dec 2026 10:57:38 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Hey guys,\nI made this minimal game recently and its been a hit with my friends so I wanted to share it. Just a heads up that it is quite challenging.\nThe goal of the game is to place tiles and clear the full board. Each placed tile weakens the tiles around it and each tile that is reduced to 0 disappears and subsequently reduces its neighbors.\nThe idea behind the game was to create a game with a very simple mechanic (in this case, placing one tile at a time) where the game itself was difficult t",
-      "guid": "https://news.ycombinator.com/item?id=50946057"
+      "contentSnippet": "Article URL: https://norynta.github.io/agent-cost-audit/\nComments URL: https://news.ycombinator.com/item?id=50949741\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50949741"
     },
     {
-      "title": "Show HN: VibeDrop – show of your vibe coded app or tools",
-      "link": "https://vibedrop.01a.in/",
-      "pubDate": "Fri, 18 Dec 2026 01:38:29 +0000",
-      "date": "Fri, 18 Dec 2026 01:38:29 +0000",
+      "title": "Show HN: XTeam – A task board where the devs are AI agents",
+      "link": "https://github.com/odosui/xteam/",
+      "pubDate": "Fri, 18 Dec 2026 10:44:32 +0000",
+      "date": "Fri, 18 Dec 2026 10:44:32 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Share your AI-built web apps, games, and weekend tools. Vote on the wildest builds, swap prompting notes, and rate the top pros & cons.\nComments URL: https://news.ycombinator.com/item?id=50945786\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50945786"
+      "contentSnippet": "Article URL: https://github.com/odosui/xteam/\nComments URL: https://news.ycombinator.com/item?id=50949621\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50949621"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
+      "link": "https://github.com/nkopylov/hindsight-go-port/",
+      "pubDate": "Fri, 18 Dec 2026 10:38:57 +0000",
+      "date": "Fri, 18 Dec 2026 10:38:57 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/nkopylov/hindsight-go-port/\nComments URL: https://news.ycombinator.com/item?id=50949571\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50949571"
+    },
+    {
+      "title": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
+      "link": "https://wisetom.com/practice/",
+      "pubDate": "Fri, 18 Dec 2026 09:22:35 +0000",
+      "date": "Fri, 18 Dec 2026 09:22:35 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I'm Tim, and I've been building WiseTom over this year.\nWhile the world races to make machines smarter, I've been thinking a lot about how we can make people more capable.\nAsk anything today and something will give you an answer in seconds. But an answer you read isn't something you know, and something you know isn't yet something you can do; also, personally, it is never a good way to learn for me in apps like ChatGPT.\nYou read a book, you get the idea, and then never do anything about i",
+      "guid": "https://news.ycombinator.com/item?id=50948957"
+    },
+    {
+      "title": "Show HN: CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender",
+      "link": "https://github.com/AmChuri/codesculpt",
+      "pubDate": "Fri, 18 Dec 2026 08:59:11 +0000",
+      "date": "Fri, 18 Dec 2026 08:59:11 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/AmChuri/codesculpt\nComments URL: https://news.ycombinator.com/item?id=50948762\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50948762"
+    },
+    {
+      "title": "Show HN: Local AI assistant blueprint – build one on your own PC",
+      "link": "https://github.com/prokurorus/local-ai-assistant-blueprint",
+      "pubDate": "Fri, 18 Dec 2026 08:24:00 +0000",
+      "date": "Fri, 18 Dec 2026 08:24:00 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/prokurorus/local-ai-assistant-blueprint\nComments URL: https://news.ycombinator.com/item?id=50948491\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50948491"
+    },
+    {
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "link": "https://arxiv.org/abs/2612.28743",
+      "pubDate": "Fri, 18 Dec 2026 07:55:04 +0000",
+      "date": "Fri, 18 Dec 2026 07:55:04 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://arxiv.org/abs/2612.28743\nComments URL: https://news.ycombinator.com/item?id=50948271\nPoints: 49\n# Comments: 46",
+      "guid": "https://news.ycombinator.com/item?id=50948271"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
+      "pubDate": "Fri, 18 Dec 2026 05:30:04 +0000",
+      "date": "Fri, 18 Dec 2026 05:30:04 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/web-casa/divemakeup\nComments URL: https://news.ycombinator.com/item?id=50947359\nPoints: 135\n# Comments: 69",
+      "guid": "https://news.ycombinator.com/item?id=50947359"
+    },
+    {
+      "title": "Drift: One Life",
+      "link": "https://www.producthunt.com/products/drift-one-life",
+      "pubDate": "2026-12-18T02:41:46.000Z",
+      "date": "2026-12-18T02:41:46.000Z",
+      "source": "Product Hunt · Education",
+      "category": "ai-education",
+      "icon": "🎒",
+      "contentSnippet": "Discussion\n            |\n            Link",
+      "guid": "https://www.producthunt.com/products/drift-one-life"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
       "date": "Fri, 18 Dec 2026 01:32:25 +0000",
@@ -114,26 +180,26 @@
       "guid": "https://techcrunch.com/?p=3200444"
     },
     {
-      "title": "Show HN: A better open-source alternative of Readwise",
-      "link": "https://heycurio.app",
-      "pubDate": "Thu, 17 Dec 2026 23:00:54 +0000",
-      "date": "Thu, 17 Dec 2026 23:00:54 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://heycurio.app\nComments URL: https://news.ycombinator.com/item?id=50944265\nPoints: 4\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50944265"
+      "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+      "link": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "source": "EdSurge · Education Tech",
+      "category": "ai-education",
+      "icon": "📚",
+      "contentSnippet": "",
+      "guid": "post-guid-68D09972"
     },
     {
-      "title": "Show HN: Sofatofu, a CRM not designed for humans",
-      "link": "https://sofatofu.com/",
-      "pubDate": "Thu, 17 Dec 2026 22:36:51 +0000",
-      "date": "Thu, 17 Dec 2026 22:36:51 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Late August this year my partner and I started wondering whether a tool designed for agents would be fundamentally different than the same tool designed for humans. We don't have an answer yet, but we started building one, a CRM, to find out.\nSo far we've learned that there are features you can afford assuming an AI-first experience (forcing a read before a write, asking for a reason for every write) which would be completely unreasonable for humans, because they add friction. At the same time, ",
-      "guid": "https://news.ycombinator.com/item?id=50943964"
+      "title": "Neural Canvas",
+      "link": "https://www.producthunt.com/products/neural-canvas-3",
+      "pubDate": "2026-12-17T23:41:09.000Z",
+      "date": "2026-12-17T23:41:09.000Z",
+      "source": "Product Hunt · Education",
+      "category": "ai-education",
+      "icon": "🎒",
+      "contentSnippet": "Discussion\n            |\n            Link",
+      "guid": "https://www.producthunt.com/products/neural-canvas-3"
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -180,17 +246,6 @@
       "guid": "https://techcrunch.com/?p=3200578"
     },
     {
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "link": "https://whiteboard.build/",
-      "pubDate": "Thu, 17 Dec 2026 19:35:30 +0000",
-      "date": "Thu, 17 Dec 2026 19:35:30 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].\nEach Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build.\nWe built Whiteboard for oursel",
-      "guid": "https://news.ycombinator.com/item?id=50941287"
-    },
-    {
       "title": "Claude Conjectures",
       "link": "https://www.anthropic.com/conjectures",
       "pubDate": "Thu, 17 Dec 2026 17:05:34 +0000",
@@ -198,7 +253,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 511\n# Comments: 299",
+      "contentSnippet": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 607\n# Comments: 357",
       "guid": "https://news.ycombinator.com/item?id=50938868"
     },
     {
@@ -213,17 +268,6 @@
       "guid": "https://openai.com/index/global-post-election-report"
     },
     {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "link": "https://news.ycombinator.com/item?id=50936177",
-      "pubDate": "Thu, 17 Dec 2026 14:24:41 +0000",
-      "date": "Thu, 17 Dec 2026 14:24:41 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Hey,\nLong time lurker here.\nI simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.\nI cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected",
-      "guid": "https://news.ycombinator.com/item?id=50936177"
-    },
-    {
       "title": "How pawn promotion works in chess",
       "link": "https://blog.duolingo.com/pawn-promotion-chess/",
       "pubDate": "Thu, 17 Dec 2026 13:00:00 GMT",
@@ -235,15 +279,26 @@
       "guid": "6b16dc624e4c9900018cee41"
     },
     {
-      "title": "Gemini Live 1 & Gemini Live Duplex 1",
-      "link": "https://www.producthunt.com/products/google",
-      "pubDate": "2026-12-17T07:15:33.000Z",
-      "date": "2026-12-17T07:15:33.000Z",
-      "source": "Product Hunt · AI",
-      "category": "new-tools",
-      "icon": "🆕",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/google"
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "link": "https://www.qbitai.com/2026/12/517829.html",
+      "pubDate": "Thu, 17 Dec 2026 11:50:19 +0000",
+      "date": "Thu, 17 Dec 2026 11:50:19 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "跨本体跨任务零样本泛化",
+      "guid": "https://www.qbitai.com/?p=517829"
+    },
+    {
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "link": "https://www.qbitai.com/2026/12/517821.html",
+      "pubDate": "Thu, 17 Dec 2026 11:48:44 +0000",
+      "date": "Thu, 17 Dec 2026 11:48:44 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "24小时AI自主科研系统，完全开源",
+      "guid": "https://www.qbitai.com/?p=517821"
     }
   ]
 }
