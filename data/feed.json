@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T03:00:56.951Z",
+  "generatedAt": "2026-12-18T03:20:40.057Z",
   "lookbackHours": 24,
-  "totalItems": 24,
+  "totalItems": 22,
   "items": [
     {
       "title": "heygen-com/hyperframes",
       "link": "https://github.com/heygen-com/hyperframes",
-      "pubDate": "2026-12-18T03:00:52.660Z",
-      "date": "2026-12-18T03:00:52.660Z",
+      "pubDate": "2026-12-18T03:20:39.592Z",
+      "date": "2026-12-18T03:20:39.592Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-18T03:00:52.660Z",
-      "date": "2026-12-18T03:00:52.660Z",
+      "pubDate": "2026-12-18T03:20:39.592Z",
+      "date": "2026-12-18T03:20:39.592Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-18T03:00:52.660Z",
-      "date": "2026-12-18T03:00:52.660Z",
+      "pubDate": "2026-12-18T03:20:39.592Z",
+      "date": "2026-12-18T03:20:39.592Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "jamwithai/production-agentic-rag-course",
       "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "pubDate": "2026-12-18T03:00:52.660Z",
-      "date": "2026-12-18T03:00:52.660Z",
+      "pubDate": "2026-12-18T03:20:39.592Z",
+      "date": "2026-12-18T03:20:39.592Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-18T03:00:52.660Z",
-      "date": "2026-12-18T03:00:52.660Z",
+      "pubDate": "2026-12-18T03:20:39.592Z",
+      "date": "2026-12-18T03:20:39.592Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -180,6 +180,28 @@
       "guid": "https://techcrunch.com/?p=3200578"
     },
     {
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "link": "https://whiteboard.build/",
+      "pubDate": "Thu, 17 Dec 2026 19:35:30 +0000",
+      "date": "Thu, 17 Dec 2026 19:35:30 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].\nEach Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build.\nWe built Whiteboard for oursel",
+      "guid": "https://news.ycombinator.com/item?id=50941287"
+    },
+    {
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "pubDate": "Thu, 17 Dec 2026 17:05:34 +0000",
+      "date": "Thu, 17 Dec 2026 17:05:34 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 511\n# Comments: 299",
+      "guid": "https://news.ycombinator.com/item?id=50938868"
+    },
+    {
       "title": "Global post-election report",
       "link": "https://openai.com/index/global-post-election-report",
       "pubDate": "Thu, 17 Dec 2026 17:00:00 GMT",
@@ -191,6 +213,17 @@
       "guid": "https://openai.com/index/global-post-election-report"
     },
     {
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "link": "https://news.ycombinator.com/item?id=50936177",
+      "pubDate": "Thu, 17 Dec 2026 14:24:41 +0000",
+      "date": "Thu, 17 Dec 2026 14:24:41 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Hey,\nLong time lurker here.\nI simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.\nI cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected",
+      "guid": "https://news.ycombinator.com/item?id=50936177"
+    },
+    {
       "title": "How pawn promotion works in chess",
       "link": "https://blog.duolingo.com/pawn-promotion-chess/",
       "pubDate": "Thu, 17 Dec 2026 13:00:00 GMT",
@@ -200,61 +233,6 @@
       "icon": "🦉",
       "contentSnippet": "Make your pawn the hero of your next chess match!",
       "guid": "6b16dc624e4c9900018cee41"
-    },
-    {
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "link": "https://www.qbitai.com/2026/12/517829.html",
-      "pubDate": "Thu, 17 Dec 2026 11:50:19 +0000",
-      "date": "Thu, 17 Dec 2026 11:50:19 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "跨本体跨任务零样本泛化",
-      "guid": "https://www.qbitai.com/?p=517829"
-    },
-    {
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "link": "https://www.qbitai.com/2026/12/517821.html",
-      "pubDate": "Thu, 17 Dec 2026 11:48:44 +0000",
-      "date": "Thu, 17 Dec 2026 11:48:44 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "24小时AI自主科研系统，完全开源",
-      "guid": "https://www.qbitai.com/?p=517821"
-    },
-    {
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "link": "https://www.qbitai.com/2026/12/517805.html",
-      "pubDate": "Thu, 17 Dec 2026 10:54:26 +0000",
-      "date": "Thu, 17 Dec 2026 10:54:26 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "国产算力生态迎来新变量",
-      "guid": "https://www.qbitai.com/?p=517805"
-    },
-    {
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "link": "https://www.qbitai.com/2026/12/517786.html",
-      "pubDate": "Thu, 17 Dec 2026 10:00:11 +0000",
-      "date": "Thu, 17 Dec 2026 10:00:11 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-      "guid": "https://www.qbitai.com/?p=517786"
-    },
-    {
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "link": "https://www.qbitai.com/2026/12/517780.html",
-      "pubDate": "Thu, 17 Dec 2026 09:49:46 +0000",
-      "date": "Thu, 17 Dec 2026 09:49:46 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-      "guid": "https://www.qbitai.com/?p=517780"
     },
     {
       "title": "Gemini Live 1 & Gemini Live Duplex 1",
