@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T11:48:06.607Z",
+  "generatedAt": "2026-12-18T17:08:51.479Z",
   "lookbackHours": 24,
-  "totalItems": 27,
+  "totalItems": 28,
   "items": [
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-18T11:48:06.186Z",
-      "date": "2026-12-18T11:48:06.186Z",
+      "pubDate": "2026-12-18T17:08:50.825Z",
+      "date": "2026-12-18T17:08:50.825Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-18T11:48:06.186Z",
-      "date": "2026-12-18T11:48:06.186Z",
+      "pubDate": "2026-12-18T17:08:50.825Z",
+      "date": "2026-12-18T17:08:50.825Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "gofiber/fiber",
       "link": "https://github.com/gofiber/fiber",
-      "pubDate": "2026-12-18T11:48:06.186Z",
-      "date": "2026-12-18T11:48:06.186Z",
+      "pubDate": "2026-12-18T17:08:50.825Z",
+      "date": "2026-12-18T17:08:50.825Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-18T11:48:06.186Z",
-      "date": "2026-12-18T11:48:06.186Z",
+      "pubDate": "2026-12-18T17:08:50.825Z",
+      "date": "2026-12-18T17:08:50.825Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -48,92 +48,169 @@
       "guid": "https://github.com/aquasecurity/trivy"
     },
     {
-      "title": "Show HN: Extracting the Library of Congress' Newspapers",
-      "link": "https://snewpapers.com/connect",
-      "pubDate": "Fri, 18 Dec 2026 11:05:17 +0000",
-      "date": "Fri, 18 Dec 2026 11:05:17 +0000",
+      "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+      "link": "https://sapphire-lang.org/playground/",
+      "pubDate": "Fri, 18 Dec 2026 16:41:10 +0000",
+      "date": "Fri, 18 Dec 2026 16:41:10 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Hello HN,\nThis is a followup to my post from 7 months ago: https://news.ycombinator.com/item?id=47984614\nI've still been cracking away at extracting old newspapers.  I learned a lot from the first attempt, and the feedback from this community was invaluable.\nThe major update and reason for this post is that SNEWPapers has moved away from search box land and is now a fully fledged LLM integration.  You can find us now in the official Claude & ChatGPT plugin directories, which turn your AI into a ",
-      "guid": "https://news.ycombinator.com/item?id=50949810"
+      "contentSnippet": "There's a dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.\nI originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn't yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named ",
+      "guid": "https://news.ycombinator.com/item?id=50953720"
     },
     {
-      "title": "Show HN: Zero-dep CLI/browser audit for AI agent retry and failed-trace spend",
-      "link": "https://norynta.github.io/agent-cost-audit/",
-      "pubDate": "Fri, 18 Dec 2026 10:57:38 +0000",
-      "date": "Fri, 18 Dec 2026 10:57:38 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://norynta.github.io/agent-cost-audit/\nComments URL: https://news.ycombinator.com/item?id=50949741\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50949741"
-    },
-    {
-      "title": "Show HN: XTeam – A task board where the devs are AI agents",
-      "link": "https://github.com/odosui/xteam/",
-      "pubDate": "Fri, 18 Dec 2026 10:44:32 +0000",
-      "date": "Fri, 18 Dec 2026 10:44:32 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/odosui/xteam/\nComments URL: https://news.ycombinator.com/item?id=50949621\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50949621"
-    },
-    {
-      "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
-      "link": "https://github.com/nkopylov/hindsight-go-port/",
-      "pubDate": "Fri, 18 Dec 2026 10:38:57 +0000",
-      "date": "Fri, 18 Dec 2026 10:38:57 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/nkopylov/hindsight-go-port/\nComments URL: https://news.ycombinator.com/item?id=50949571\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50949571"
-    },
-    {
-      "title": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
-      "link": "https://wisetom.com/practice/",
-      "pubDate": "Fri, 18 Dec 2026 09:22:35 +0000",
-      "date": "Fri, 18 Dec 2026 09:22:35 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN, I'm Tim, and I've been building WiseTom over this year.\nWhile the world races to make machines smarter, I've been thinking a lot about how we can make people more capable.\nAsk anything today and something will give you an answer in seconds. But an answer you read isn't something you know, and something you know isn't yet something you can do; also, personally, it is never a good way to learn for me in apps like ChatGPT.\nYou read a book, you get the idea, and then never do anything about i",
-      "guid": "https://news.ycombinator.com/item?id=50948957"
-    },
-    {
-      "title": "Show HN: CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender",
-      "link": "https://github.com/AmChuri/codesculpt",
-      "pubDate": "Fri, 18 Dec 2026 08:59:11 +0000",
-      "date": "Fri, 18 Dec 2026 08:59:11 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/AmChuri/codesculpt\nComments URL: https://news.ycombinator.com/item?id=50948762\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50948762"
-    },
-    {
-      "title": "Show HN: Local AI assistant blueprint – build one on your own PC",
-      "link": "https://github.com/prokurorus/local-ai-assistant-blueprint",
-      "pubDate": "Fri, 18 Dec 2026 08:24:00 +0000",
-      "date": "Fri, 18 Dec 2026 08:24:00 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/prokurorus/local-ai-assistant-blueprint\nComments URL: https://news.ycombinator.com/item?id=50948491\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50948491"
-    },
-    {
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "link": "https://arxiv.org/abs/2612.28743",
-      "pubDate": "Fri, 18 Dec 2026 07:55:04 +0000",
-      "date": "Fri, 18 Dec 2026 07:55:04 +0000",
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "date": "Fri, 18 Dec 2026 16:33:12 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://arxiv.org/abs/2612.28743\nComments URL: https://news.ycombinator.com/item?id=50948271\nPoints: 49\n# Comments: 46",
-      "guid": "https://news.ycombinator.com/item?id=50948271"
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 127\n# Comments: 83",
+      "guid": "https://news.ycombinator.com/item?id=50953587"
+    },
+    {
+      "title": "Show HN: AI agents pick PCB parts from memory, so I measured which ones",
+      "link": "https://socketindex.com/",
+      "pubDate": "Fri, 18 Dec 2026 16:31:46 +0000",
+      "date": "Fri, 18 Dec 2026 16:31:46 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi all,\nIt would seem that it won't be long before AI is doing for PCB design what it has been doing for software for some time now.\nUsing a custom simulation of a PCB design harness across a few of the major models, I observed that almost all of the time, the model had a specific part number in mind for a particular function - EVEN when a catalogue lookup was available. It would seem that model priors are, and will continue to be, hugely important in this space.\nAn attempt to systematically mea",
+      "guid": "https://news.ycombinator.com/item?id=50953568"
+    },
+    {
+      "title": "Ask HN: Intentional Typos on HN?",
+      "link": "https://news.ycombinator.com/item?id=50953555",
+      "pubDate": "Fri, 18 Dec 2026 16:31:04 +0000",
+      "date": "Fri, 18 Dec 2026 16:31:04 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.\nRecently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.\nPerhaps there are a non-tr",
+      "guid": "https://news.ycombinator.com/item?id=50953555"
+    },
+    {
+      "title": "Show HN: Theta Organism – registry and Ed25519 signed messaging for AI agents",
+      "link": "https://github.com/mmmcreativemarketingsolutions-hue/theta-organism",
+      "pubDate": "Fri, 18 Dec 2026 16:27:39 +0000",
+      "date": "Fri, 18 Dec 2026 16:27:39 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/mmmcreativemarketingsolutions-hue/theta-organism\nComments URL: https://news.ycombinator.com/item?id=50953507\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50953507"
+    },
+    {
+      "title": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
+      "link": "https://github.com/benkilcoyne10-dev/tactwell",
+      "pubDate": "Fri, 18 Dec 2026 16:25:41 +0000",
+      "date": "Fri, 18 Dec 2026 16:25:41 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "\"open-source JARVIS\"\nI wanted a JARVIS for my first home I bought as a 31-year-old army veteran. \nI was starting my own personal training company, applying to part time jobs in the meanitime, wanted security, music, my garmin data, all in one place so that one assistant can handle the small stuff so I could focus on what really matters. It's in beta right now but my idea was to start locally, you decide what stays on your own personal computer and choose the name and look of your personal assist",
+      "guid": "https://news.ycombinator.com/item?id=50953475"
+    },
+    {
+      "title": "Gemini Helium",
+      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "pubDate": "Fri, 18 Dec 2026 16:24:46 +0000",
+      "date": "Fri, 18 Dec 2026 16:24:46 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium\nComments URL: https://news.ycombinator.com/item?id=50953462\nPoints: 21\n# Comments: 5",
+      "guid": "https://news.ycombinator.com/item?id=50953462"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "pubDate": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "date": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 126\n# Comments: 62",
+      "guid": "https://news.ycombinator.com/item?id=50953345"
+    },
+    {
+      "title": "Show HN: Pairs for macOS: auto-close brackets and quotes systemwide",
+      "link": "https://github.com/aminozuur/pairs",
+      "pubDate": "Fri, 18 Dec 2026 16:11:32 +0000",
+      "date": "Fri, 18 Dec 2026 16:11:32 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hello HN,\nYou know how code editors automatically close quotes and brackets for you? I built Pairs for macOS to do the same, systemwide.\nPairs is my first macOS app, I paid Apple $99 just for this tiny app to be signed and notarized by Apple lol. It’s free and open source (MIT license), built with Swift.\nSome more features:\n- It turns itself off in code editors and terminals, and you can turn it off in any app\n- If you have a habit of closing brackets/quotes yourself, you can still do that, and ",
+      "guid": "https://news.ycombinator.com/item?id=50953295"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "pubDate": "Fri, 18 Dec 2026 16:04:39 +0000",
+      "date": "Fri, 18 Dec 2026 16:04:39 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 138\n# Comments: 39",
+      "guid": "https://news.ycombinator.com/item?id=50953208"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "The feature is powered by a new model called GPT-Live-1.2",
+      "guid": "https://techcrunch.com/?p=3201021"
+    },
+    {
+      "title": "Show HN: Celeste Classic, Made Multiplayer",
+      "link": "https://celeste.rugu.dev/",
+      "pubDate": "Fri, 18 Dec 2026 15:43:32 +0000",
+      "date": "Fri, 18 Dec 2026 15:43:32 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I spent the last week porting PICO-8 Celeste Classic to TypeScript and adding peer-to-peer multiplayer support via Trystero (a WebRTC library) with the help of Claude. Feel free to try it out and share your feedback. Thanks!\nPorted version with multiplayer: https://celeste.rugu.dev\nSource code: https://github.com/rugudev/celeste-classic-online\nOriginal PICO-8 Celeste Classic (by Maddy Thorson & Noel Berry): https://maddymakesgamesinc.itch.io/celesteclassic\nAnd here is a blog post about the decis",
+      "guid": "https://news.ycombinator.com/item?id=50952912"
+    },
+    {
+      "title": "Show HN: UTF-8 Crash Course",
+      "link": "https://atheljcarlton.github.io/learn-unicode-site/",
+      "pubDate": "Fri, 18 Dec 2026 15:42:18 +0000",
+      "date": "Fri, 18 Dec 2026 15:42:18 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "extremely small UTF-8 crash course made with GPT-6.3 as a way to learn the basics of UTF-8 during my study of tokenizers. hope someone finds this useful! either way, curious what people think about the UI that GPT-6.3 made? I think it's pretty slick but will probably be oversaturated soon\nComments URL: https://news.ycombinator.com/item?id=50952896\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50952896"
+    },
+    {
+      "title": "Show HN: An offline AI archive that fits into your storage space",
+      "link": "https://so.verne.sh/",
+      "pubDate": "Fri, 18 Dec 2026 15:19:45 +0000",
+      "date": "Fri, 18 Dec 2026 15:19:45 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I spent a LOT of tokens researching the state of offline AI preservation right now, like what models, tools, papers, and references you'd need if AI went offline. I built a downloader tool but you can also download a list of links if you'd rather not execute an untrusted binary. The whole project is open-source on GitHub and this is the front door.\nI'm hoping I didn't miss anything important.\nComments URL: https://news.ycombinator.com/item?id=50952641\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50952641"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "source": "OpenAI · News",
+      "category": "news",
+      "icon": "📡",
+      "contentSnippet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "guid": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -143,7 +220,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/web-casa/divemakeup\nComments URL: https://news.ycombinator.com/item?id=50947359\nPoints: 135\n# Comments: 69",
+      "contentSnippet": "Article URL: https://github.com/web-casa/divemakeup\nComments URL: https://news.ycombinator.com/item?id=50947359\nPoints: 219\n# Comments: 102",
       "guid": "https://news.ycombinator.com/item?id=50947359"
     },
     {
@@ -233,72 +310,6 @@
       "icon": "📰",
       "contentSnippet": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "guid": "https://techcrunch.com/?p=3200603"
-    },
-    {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "pubDate": "Thu, 17 Dec 2026 19:55:41 +0000",
-      "date": "Thu, 17 Dec 2026 19:55:41 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "guid": "https://techcrunch.com/?p=3200578"
-    },
-    {
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "pubDate": "Thu, 17 Dec 2026 17:05:34 +0000",
-      "date": "Thu, 17 Dec 2026 17:05:34 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 607\n# Comments: 357",
-      "guid": "https://news.ycombinator.com/item?id=50938868"
-    },
-    {
-      "title": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report",
-      "pubDate": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "date": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "guid": "https://openai.com/index/global-post-election-report"
-    },
-    {
-      "title": "How pawn promotion works in chess",
-      "link": "https://blog.duolingo.com/pawn-promotion-chess/",
-      "pubDate": "Thu, 17 Dec 2026 13:00:00 GMT",
-      "date": "Thu, 17 Dec 2026 13:00:00 GMT",
-      "source": "Duolingo · Blog",
-      "category": "ai-education",
-      "icon": "🦉",
-      "contentSnippet": "Make your pawn the hero of your next chess match!",
-      "guid": "6b16dc624e4c9900018cee41"
-    },
-    {
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "link": "https://www.qbitai.com/2026/12/517829.html",
-      "pubDate": "Thu, 17 Dec 2026 11:50:19 +0000",
-      "date": "Thu, 17 Dec 2026 11:50:19 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "跨本体跨任务零样本泛化",
-      "guid": "https://www.qbitai.com/?p=517829"
-    },
-    {
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "link": "https://www.qbitai.com/2026/12/517821.html",
-      "pubDate": "Thu, 17 Dec 2026 11:48:44 +0000",
-      "date": "Thu, 17 Dec 2026 11:48:44 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "24小时AI自主科研系统，完全开源",
-      "guid": "https://www.qbitai.com/?p=517821"
     }
   ]
 }
