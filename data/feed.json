@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T21:38:26.700Z",
+  "generatedAt": "2026-12-18T03:00:56.951Z",
   "lookbackHours": 24,
-  "totalItems": 34,
+  "totalItems": 24,
   "items": [
     {
       "title": "heygen-com/hyperframes",
       "link": "https://github.com/heygen-com/hyperframes",
-      "pubDate": "2026-12-17T21:38:26.140Z",
-      "date": "2026-12-17T21:38:26.140Z",
+      "pubDate": "2026-12-18T03:00:52.660Z",
+      "date": "2026-12-18T03:00:52.660Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-17T21:38:26.140Z",
-      "date": "2026-12-17T21:38:26.140Z",
+      "pubDate": "2026-12-18T03:00:52.660Z",
+      "date": "2026-12-18T03:00:52.660Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-17T21:38:26.140Z",
-      "date": "2026-12-17T21:38:26.140Z",
+      "pubDate": "2026-12-18T03:00:52.660Z",
+      "date": "2026-12-18T03:00:52.660Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "jamwithai/production-agentic-rag-course",
       "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "pubDate": "2026-12-17T21:38:26.140Z",
-      "date": "2026-12-17T21:38:26.140Z",
+      "pubDate": "2026-12-18T03:00:52.660Z",
+      "date": "2026-12-18T03:00:52.660Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,13 +50,101 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-17T21:38:26.140Z",
-      "date": "2026-12-17T21:38:26.140Z",
+      "pubDate": "2026-12-18T03:00:52.660Z",
+      "date": "2026-12-18T03:00:52.660Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more\nhttps://trivy.dev\n\n \n  \n \n     \n \n \n📖 Documentation\n \n \nTrivy (pronunciation) is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues.\n \nTargets (what Trivy can scan):\n \n \n \nContainer Image\n \n \nFilesystem\n \n \nGit Repository (remote)\n \n \nVirtual Machine Image\n \n \nKubernetes\n \n \nScanners (what T",
       "guid": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+      "link": "https://hemanth1999k.github.io/ai-code-review/",
+      "pubDate": "Fri, 18 Dec 2026 02:37:38 +0000",
+      "date": "Fri, 18 Dec 2026 02:37:38 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "A self-hosted PR reviewer for GitHub and Bitbucket.\nYou comment /ai-review on a pull request; four agents (security, correctness, reliability, bloat) review it, then a separate model tries to prove each finding wrong before anything is posted.\nIt also learns from your replies: answer a finding with \"by design\" or \"won't fix\" and it isn't raised again, on that pull request or (with a database) on later ones. Repeated findings from different agents are merged into one comment.\nWorks with Claude, G",
+      "guid": "https://news.ycombinator.com/item?id=50946214"
+    },
+    {
+      "title": "Show HN: Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes",
+      "link": "https://playcateno.com/",
+      "pubDate": "Fri, 18 Dec 2026 02:15:39 +0000",
+      "date": "Fri, 18 Dec 2026 02:15:39 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hey guys,\nI made this minimal game recently and its been a hit with my friends so I wanted to share it. Just a heads up that it is quite challenging.\nThe goal of the game is to place tiles and clear the full board. Each placed tile weakens the tiles around it and each tile that is reduced to 0 disappears and subsequently reduces its neighbors.\nThe idea behind the game was to create a game with a very simple mechanic (in this case, placing one tile at a time) where the game itself was difficult t",
+      "guid": "https://news.ycombinator.com/item?id=50946057"
+    },
+    {
+      "title": "Show HN: VibeDrop – show of your vibe coded app or tools",
+      "link": "https://vibedrop.01a.in/",
+      "pubDate": "Fri, 18 Dec 2026 01:38:29 +0000",
+      "date": "Fri, 18 Dec 2026 01:38:29 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Share your AI-built web apps, games, and weekend tools. Vote on the wildest builds, swap prompting notes, and rate the top pros & cons.\nComments URL: https://news.ycombinator.com/item?id=50945786\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50945786"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "date": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "guid": "https://techcrunch.com/?p=3200852"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "pubDate": "Fri, 18 Dec 2026 01:02:00 +0000",
+      "date": "Fri, 18 Dec 2026 01:02:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "guid": "https://techcrunch.com/?p=3200444"
+    },
+    {
+      "title": "Show HN: A better open-source alternative of Readwise",
+      "link": "https://heycurio.app",
+      "pubDate": "Thu, 17 Dec 2026 23:00:54 +0000",
+      "date": "Thu, 17 Dec 2026 23:00:54 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://heycurio.app\nComments URL: https://news.ycombinator.com/item?id=50944265\nPoints: 4\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50944265"
+    },
+    {
+      "title": "Show HN: Sofatofu, a CRM not designed for humans",
+      "link": "https://sofatofu.com/",
+      "pubDate": "Thu, 17 Dec 2026 22:36:51 +0000",
+      "date": "Thu, 17 Dec 2026 22:36:51 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Late August this year my partner and I started wondering whether a tool designed for agents would be fundamentally different than the same tool designed for humans. We don't have an answer yet, but we started building one, a CRM, to find out.\nSo far we've learned that there are features you can afford assuming an AI-first experience (forcing a read before a write, asking for a reason for every write) which would be completely unreasonable for humans, because they add friction. At the same time, ",
+      "guid": "https://news.ycombinator.com/item?id=50943964"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "pubDate": "Thu, 17 Dec 2026 22:16:36 +0000",
+      "date": "Thu, 17 Dec 2026 22:16:36 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "guid": "https://techcrunch.com/?p=3200768"
     },
     {
       "title": "Mercor acknowledges customers paused projects after security incident",
@@ -70,17 +158,6 @@
       "guid": "https://techcrunch.com/?p=3200773"
     },
     {
-      "title": "Show HN: Remember Draw Something? I loved it, so I brought it back",
-      "link": "https://ratmal.app",
-      "pubDate": "Thu, 17 Dec 2026 20:56:53 +0000",
-      "date": "Thu, 17 Dec 2026 20:56:53 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey HN,\nremember Draw Something? Back in 2012 half of my friends were playing\nit. And I just LOVED how simple and addictive it was.\nRight now everybody is building these fat 3D games with AI. I wanted\nthe opposite: something super simple that I can play with my friends on the go and even with my kids.\nSo I did. No install, no app, no account.\nMy son posted it in the family chat and grandma and grandpa just\nstarted playing. Didn't ask a single question. That was the moment I\nknew this kind of gam",
-      "guid": "https://news.ycombinator.com/item?id=50942582"
-    },
-    {
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "pubDate": "Thu, 17 Dec 2026 20:52:29 +0000",
@@ -90,39 +167,6 @@
       "icon": "📰",
       "contentSnippet": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "guid": "https://techcrunch.com/?p=3200603"
-    },
-    {
-      "title": "Show HN: Humanoit – Open-source 3D character editor in the browser",
-      "link": "https://github.com/azakhary/humanoit",
-      "pubDate": "Thu, 17 Dec 2026 20:44:34 +0000",
-      "date": "Thu, 17 Dec 2026 20:44:34 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Video: https://youtu.be/QbsPAXk_zOc\nComments URL: https://news.ycombinator.com/item?id=50942393\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50942393"
-    },
-    {
-      "title": "Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit",
-      "link": "https://github.com/bhanuprassad/lifefetch",
-      "pubDate": "Thu, 17 Dec 2026 20:43:28 +0000",
-      "date": "Thu, 17 Dec 2026 20:43:28 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/bhanuprassad/lifefetch\nComments URL: https://news.ycombinator.com/item?id=50942369\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50942369"
-    },
-    {
-      "title": "Show HN: SedimentDB – A document database for browser 991x faster than IndexedDB",
-      "link": "https://github.com/Linefold/sedimentdb",
-      "pubDate": "Thu, 17 Dec 2026 20:21:47 +0000",
-      "date": "Thu, 17 Dec 2026 20:21:47 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "we open sourced sedimentdb, the database we built for our sync engine - a filtered count over 100k docs in the browser takes 0.09 ms\nsedimentdb (ours): 0.09 ms\nIndexedDB: 89 ms\nDexie: 86 ms\nCheck us out at https://github.com/Linefold/sedimentdb\nhttps://x.com/wizardashwin/status/2133481243899826639\nComments URL: https://news.ycombinator.com/item?id=50942009\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50942009"
     },
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -136,94 +180,6 @@
       "guid": "https://techcrunch.com/?p=3200578"
     },
     {
-      "title": "Show HN: Mythra – Open-Source AI Production Studio Demo",
-      "link": "https://demo.mythra.tech/login",
-      "pubDate": "Thu, 17 Dec 2026 19:55:27 +0000",
-      "date": "Thu, 17 Dec 2026 19:55:27 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://demo.mythra.tech/login\nComments URL: https://news.ycombinator.com/item?id=50941588\nPoints: 1\n# Comments: 6",
-      "guid": "https://news.ycombinator.com/item?id=50941588"
-    },
-    {
-      "title": "Show HN: DBOS Rust – Postgres-Native Durable Execution in Rust",
-      "link": "https://github.com/dbos-inc/dbos-transact-rust",
-      "pubDate": "Thu, 17 Dec 2026 19:45:40 +0000",
-      "date": "Thu, 17 Dec 2026 19:45:40 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN,\nWe built DBOS Rust, an open-source Rust library for Postgres-native durable execution.\nThe idea behind durable execution is to checkpoint every step your program takes in a database so that if a process stops (fails, intentionally suspends, or a machine dies), your program can recover from those checkpoints to restore its exact state and continue from where it left off instead of starting over. In practice, this makes it easier to build reliable systems for use cases like AI agents, data ",
-      "guid": "https://news.ycombinator.com/item?id=50941442"
-    },
-    {
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "link": "https://whiteboard.build/",
-      "pubDate": "Thu, 17 Dec 2026 19:35:30 +0000",
-      "date": "Thu, 17 Dec 2026 19:35:30 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].\nEach Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build.\nWe built Whiteboard for oursel",
-      "guid": "https://news.ycombinator.com/item?id=50941287"
-    },
-    {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "pubDate": "Thu, 17 Dec 2026 19:30:32 +0000",
-      "date": "Thu, 17 Dec 2026 19:30:32 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-      "guid": "https://techcrunch.com/?p=3199724"
-    },
-    {
-      "title": "Show HN: Connect your saved links, PDFs, and notes to Claude and Cursor via MCP",
-      "link": "https://sunchay.com/features/mcp",
-      "pubDate": "Thu, 17 Dec 2026 19:27:28 +0000",
-      "date": "Thu, 17 Dec 2026 19:27:28 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://sunchay.com/features/mcp\nComments URL: https://news.ycombinator.com/item?id=50941164\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50941164"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
-      "date": "Thu, 17 Dec 2026 18:29:37 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "guid": "https://techcrunch.com/?p=3200622"
-    },
-    {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "pubDate": "Thu, 17 Dec 2026 18:09:35 +0000",
-      "date": "Thu, 17 Dec 2026 18:09:35 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "guid": "https://techcrunch.com/?p=3200528"
-    },
-    {
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "pubDate": "Thu, 17 Dec 2026 17:05:34 +0000",
-      "date": "Thu, 17 Dec 2026 17:05:34 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 363\n# Comments: 205",
-      "guid": "https://news.ycombinator.com/item?id=50938868"
-    },
-    {
       "title": "Global post-election report",
       "link": "https://openai.com/index/global-post-election-report",
       "pubDate": "Thu, 17 Dec 2026 17:00:00 GMT",
@@ -233,39 +189,6 @@
       "icon": "📡",
       "contentSnippet": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "guid": "https://openai.com/index/global-post-election-report"
-    },
-    {
-      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "link": "https://www.impulselabs.ai/",
-      "pubDate": "Thu, 17 Dec 2026 15:08:05 +0000",
-      "date": "Thu, 17 Dec 2026 15:08:05 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Hi HN,\nI'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP.\nCoding agents are great at writing the training code part. But we found that if you don't have ML experience it's not easy to figure out which models to try, trai",
-      "guid": "https://news.ycombinator.com/item?id=50936869"
-    },
-    {
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "link": "https://openii.gs/",
-      "pubDate": "Thu, 17 Dec 2026 14:31:16 +0000",
-      "date": "Thu, 17 Dec 2026 14:31:16 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as VTech/Laser did) gave you a leg up on the effort. Fortunately Microsoft 6502 BASIC is MIT-licensed as of 2025",
-      "guid": "https://news.ycombinator.com/item?id=50936289"
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "link": "https://news.ycombinator.com/item?id=50936177",
-      "pubDate": "Thu, 17 Dec 2026 14:24:41 +0000",
-      "date": "Thu, 17 Dec 2026 14:24:41 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Hey,\nLong time lurker here.\nI simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.\nI cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected",
-      "guid": "https://news.ycombinator.com/item?id=50936177"
     },
     {
       "title": "How pawn promotion works in chess",
@@ -343,39 +266,6 @@
       "icon": "🆕",
       "contentSnippet": "Discussion\n            |\n            Link",
       "guid": "https://www.producthunt.com/products/google"
-    },
-    {
-      "title": "How Much Does The Classroom Itself Affect Learning?",
-      "link": "https://www.teachthought.com/bulletin-board/how-much-does-the-classroom-itself-affect-learning/",
-      "pubDate": "Thu, 17 Dec 2026 02:03:44 +0000",
-      "date": "Thu, 17 Dec 2026 02:03:44 +0000",
-      "source": "TeachThought",
-      "category": "ai-education",
-      "icon": "🧭",
-      "contentSnippet": "How do temperature, noise, ventilation, and natural light affect learning? Here’s what teachers and families can check in any classroom.",
-      "guid": "https://www.teachthought.com/?p=111208"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "guid": "https://openai.com/business/customer-stories/perfectted"
-    },
-    {
-      "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
-      "link": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "Assignments that stretch student thinking must change at the pace of technology.",
-      "guid": "post-guid-c7133C29"
     }
   ]
 }
