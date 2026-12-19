@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T03:14:21.257Z",
+  "generatedAt": "2026-12-19T03:00:53.793Z",
   "lookbackHours": 24,
-  "totalItems": 28,
+  "totalItems": 24,
   "items": [
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-19T03:14:20.699Z",
-      "date": "2026-12-19T03:14:20.699Z",
+      "pubDate": "2026-12-19T03:00:50.117Z",
+      "date": "2026-12-19T03:00:50.117Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-19T03:14:20.699Z",
-      "date": "2026-12-19T03:14:20.699Z",
+      "pubDate": "2026-12-19T03:00:50.117Z",
+      "date": "2026-12-19T03:00:50.117Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "gofiber/fiber",
       "link": "https://github.com/gofiber/fiber",
-      "pubDate": "2026-12-19T03:14:20.699Z",
-      "date": "2026-12-19T03:14:20.699Z",
+      "pubDate": "2026-12-19T03:00:50.117Z",
+      "date": "2026-12-19T03:00:50.117Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,24 +39,13 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-19T03:14:20.699Z",
-      "date": "2026-12-19T03:14:20.699Z",
+      "pubDate": "2026-12-19T03:00:50.117Z",
+      "date": "2026-12-19T03:00:50.117Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more\nhttps://trivy.dev\n\n \n  \n \n     \n \n \n📖 Documentation\n \n \nTrivy (pronunciation) is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues.\n \nTargets (what Trivy can scan):\n \n \n \nContainer Image\n \n \nFilesystem\n \n \nGit Repository (remote)\n \n \nVirtual Machine Image\n \n \nKubernetes\n \n \nScanners (what T",
       "guid": "https://github.com/aquasecurity/trivy"
-    },
-    {
-      "title": "Show HN: Octet – a daily quiz where each of the eight rounds works differently",
-      "link": "https://playoctet.com/",
-      "pubDate": "Sat, 19 Dec 2026 02:48:00 +0000",
-      "date": "Sat, 19 Dec 2026 02:48:00 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN. I like quizzes and I like setting them, and I wanted a daily one where no two days are the same style or format of quiz questions (I get bored pretty quick too).\nThere's no sign-up and no ads. I'm not making any money - this is just a fun project.\nThe sky art is an 1860 pastel by Eugène Boudin, the objects are mostly public-domain museum pieces, and the globe is obviously NASA's Blue Marble.\nThe line-up changes every day because I'm still finding out which rounds are fun. About 50 people ",
-      "guid": "https://news.ycombinator.com/item?id=50960804"
     },
     {
       "title": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
@@ -101,17 +90,6 @@
       "icon": "📰",
       "contentSnippet": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "guid": "https://techcrunch.com/?p=3201166"
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
-      "date": "Fri, 18 Dec 2026 23:17:24 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 301\n# Comments: 75",
-      "guid": "https://news.ycombinator.com/item?id=50958822"
     },
     {
       "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
@@ -169,6 +147,17 @@
       "guid": "https://news.ycombinator.com/item?id=50957742"
     },
     {
+      "title": "Show HN: Niblings – a voice AI agent like Muse Charm, running on a $29 puck",
+      "link": "https://bloodynora.ai/",
+      "pubDate": "Fri, 18 Dec 2026 21:19:07 +0000",
+      "date": "Fri, 18 Dec 2026 21:19:07 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://bloodynora.ai/\nComments URL: https://news.ycombinator.com/item?id=50957440\nPoints: 1\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=50957440"
+    },
+    {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "pubDate": "Fri, 18 Dec 2026 20:48:26 +0000",
@@ -178,39 +167,6 @@
       "icon": "📰",
       "contentSnippet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
       "guid": "https://techcrunch.com/?p=3201329"
-    },
-    {
-      "title": "Gemini Helium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000",
-      "date": "Fri, 18 Dec 2026 16:33:12 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 632\n# Comments: 516",
-      "guid": "https://news.ycombinator.com/item?id=50953587"
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "link": "https://github.com/anthropics/rattle",
-      "pubDate": "Fri, 18 Dec 2026 16:15:01 +0000",
-      "date": "Fri, 18 Dec 2026 16:15:01 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 590\n# Comments: 365",
-      "guid": "https://news.ycombinator.com/item?id=50953345"
-    },
-    {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "pubDate": "Fri, 18 Dec 2026 16:04:39 +0000",
-      "date": "Fri, 18 Dec 2026 16:04:39 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 409\n# Comments: 179",
-      "guid": "https://news.ycombinator.com/item?id=50953208"
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
