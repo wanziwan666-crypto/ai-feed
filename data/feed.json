@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T03:00:53.793Z",
+  "generatedAt": "2026-12-19T11:15:40.166Z",
   "lookbackHours": 24,
-  "totalItems": 24,
+  "totalItems": 25,
   "items": [
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-19T03:00:50.117Z",
-      "date": "2026-12-19T03:00:50.117Z",
+      "pubDate": "2026-12-19T11:15:39.486Z",
+      "date": "2026-12-19T11:15:39.486Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-19T03:00:50.117Z",
-      "date": "2026-12-19T03:00:50.117Z",
+      "pubDate": "2026-12-19T11:15:39.486Z",
+      "date": "2026-12-19T11:15:39.486Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -26,21 +26,21 @@
       "guid": "https://github.com/shanraisshan/claude-code-best-practice"
     },
     {
-      "title": "gofiber/fiber",
-      "link": "https://github.com/gofiber/fiber",
-      "pubDate": "2026-12-19T03:00:50.117Z",
-      "date": "2026-12-19T03:00:50.117Z",
+      "title": "unitycatalog/unitycatalog",
+      "link": "https://github.com/unitycatalog/unitycatalog",
+      "pubDate": "2026-12-19T11:15:39.486Z",
+      "date": "2026-12-19T11:15:39.486Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
-      "contentSnippet": "⚡️ Express inspired web framework written in Go\nhttps://gofiber.io\n\n  \n  \n \n    \n    \n  \n  \n                         \n \n Fiber is an Express inspired web framework built on top of Fasthttp, the fastest HTTP engine for Go. Designed to ease things up for fast development with zero memory allocation and performance in mind. \n \n \n \n  \n  \n \n    \n    \n  \n  \n \n  \n  \n \n    \n    \n  \n  \n \n    \n \n Tool Sponsors - supporting Fiber with free IDE licenses and AI credits \n \n        \n \n \n \n⚙️ Installation\n \nFib",
-      "guid": "https://github.com/gofiber/fiber"
+      "contentSnippet": "Open, Multi-modal Catalog for Data & AI\nhttps://unitycatalog.io/\n \nUnity Catalog: Open, Multimodal Catalog for Data, AI & Context\n \nUnity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents.\n \n \n \nUnified catalog for data and AI - Govern, audit and secure tabular data, unstructured assets, agents, MCPs and AI assets with a single interface.\n \n \nUnity Ontology (prototype, coming in 1.0) - An open, governed context layer for AI agents and people—combi",
+      "guid": "https://github.com/unitycatalog/unitycatalog"
     },
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-19T03:00:50.117Z",
-      "date": "2026-12-19T03:00:50.117Z",
+      "pubDate": "2026-12-19T11:15:39.486Z",
+      "date": "2026-12-19T11:15:39.486Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -48,37 +48,125 @@
       "guid": "https://github.com/aquasecurity/trivy"
     },
     {
-      "title": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
-      "link": "https://agentsplit.net",
-      "pubDate": "Sat, 19 Dec 2026 00:59:00 +0000",
-      "date": "Sat, 19 Dec 2026 00:59:00 +0000",
-      "source": "Hacker News · Show HN",
+      "title": "NVIDIA/physicsnemo",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "pubDate": "2026-12-19T11:15:39.486Z",
+      "date": "2026-12-19T11:15:39.486Z",
+      "source": "GitHub Trending · Daily",
       "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hello HN. I for one am embracing the end of SaaS. I've always thought Splitwise's paid plan was completely unreasonable and I think no one should have to pay for a service as simple as splitting expenses.\nAgents are eating all software, and they deserve to have first-party, native support.\nAgentSplit is a fork of Spliit, with the server rewritten with Bun and Postgres. It is built to be agent-first, with the primary method of interaction being an MCP server with OAuth.\nIt runs on one small GCP V",
-      "guid": "https://news.ycombinator.com/item?id=50959944"
+      "icon": "⭐",
+      "contentSnippet": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models\nhttps://developer.nvidia.com/physicsnemo\n\nNVIDIA PhysicsNeMo\n \n Build, train, and scale physics AI models with PyTorch. \n \n \n  \n  \n  \n  \n  \n  \n \n Documentation · Examples · Models · Blog · Discussions · Contributing \n \n \nNVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for sci",
+      "guid": "https://github.com/NVIDIA/physicsnemo"
     },
     {
-      "title": "Show HN: Ward – count what Claude Code and Codex did on your Mac",
-      "link": "https://github.com/whereisdw/ward",
-      "pubDate": "Sat, 19 Dec 2026 00:29:03 +0000",
-      "date": "Sat, 19 Dec 2026 00:29:03 +0000",
+      "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
+      "link": "https://github.com/elreco/opendive",
+      "pubDate": "Sat, 19 Dec 2026 10:23:48 +0000",
+      "date": "Sat, 19 Dec 2026 10:23:48 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/whereisdw/ward\nComments URL: https://news.ycombinator.com/item?id=50959668\nPoints: 3\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50959668"
+      "contentSnippet": "Article URL: https://github.com/elreco/opendive\nComments URL: https://news.ycombinator.com/item?id=50963623\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50963623"
     },
     {
-      "title": "Show HN: Ronce – Agent-ready open-source infra inventory and dependency map",
-      "link": "https://github.com/tirai-ai/ronce",
-      "pubDate": "Sat, 19 Dec 2026 00:12:35 +0000",
-      "date": "Sat, 19 Dec 2026 00:12:35 +0000",
+      "title": "Show HN: Breach – a social media platform for humpback whales",
+      "link": "https://breach.blue",
+      "pubDate": "Sat, 19 Dec 2026 10:13:27 +0000",
+      "date": "Sat, 19 Dec 2026 10:13:27 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/tirai-ai/ronce\nComments URL: https://news.ycombinator.com/item?id=50959499\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50959499"
+      "contentSnippet": "Breach turns real humpback sightings into a mock Strava called https://risa.breach.blue, mock Polarsteps called https://wake.breach.blue and real Bluesky posts https://bsky.app/profile/breach.blue/feed/whales\nThe idea came to me when I heard about https://happywhale.com, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open ",
+      "guid": "https://news.ycombinator.com/item?id=50963575"
+    },
+    {
+      "title": "Show HN: Synapse-1 - 28B LLM in 96MB flat O(1) working memory",
+      "link": "https://huggingface.co/SYEDSHAAZ/Synapse-1-28B",
+      "pubDate": "Sat, 19 Dec 2026 09:55:35 +0000",
+      "date": "Sat, 19 Dec 2026 09:55:35 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://huggingface.co/SYEDSHAAZ/Synapse-1-28B\nComments URL: https://news.ycombinator.com/item?id=50963481\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50963481"
+    },
+    {
+      "title": "Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it",
+      "link": "https://ctrlwhy.web.app",
+      "pubDate": "Sat, 19 Dec 2026 09:54:56 +0000",
+      "date": "Sat, 19 Dec 2026 09:54:56 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://ctrlwhy.web.app\nComments URL: https://news.ycombinator.com/item?id=50963479\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50963479"
+    },
+    {
+      "title": "Show HN: Control AI agents on your Mac with iPhone",
+      "link": "https://www.macremote.io",
+      "pubDate": "Sat, 19 Dec 2026 08:27:15 +0000",
+      "date": "Sat, 19 Dec 2026 08:27:15 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I had enough of waiting for agents to finish running on my laptop before I head out with my laptop. Got myself a Mac mini and built this to control it with both my Macbook and iPhone on the go.\nStarted initially with screen sharing, then added terminals, the now 2-way audio sync to command Skydive when I'm out.\nData transfer is encrypted two ways and on local network only. Use tailscale to connect it from anywhere.\nLmk what you think!\nComments URL: https://news.ycombinator.com/item?id=50962952\nP",
+      "guid": "https://news.ycombinator.com/item?id=50962952"
+    },
+    {
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "link": "https://mlnews.fyi/",
+      "pubDate": "Sat, 19 Dec 2026 07:25:36 +0000",
+      "date": "Sat, 19 Dec 2026 07:25:36 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).\nML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.\nIt also has:\n* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. https://mlnews.fyi/?eval=ve",
+      "guid": "https://news.ycombinator.com/item?id=50962553"
+    },
+    {
+      "title": "Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs",
+      "link": "https://cdxengine.com/fold_en",
+      "pubDate": "Sat, 19 Dec 2026 06:57:03 +0000",
+      "date": "Sat, 19 Dec 2026 06:57:03 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://cdxengine.com/fold_en\nComments URL: https://news.ycombinator.com/item?id=50962365\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50962365"
+    },
+    {
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "link": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "pubDate": "Sat, 19 Dec 2026 05:22:59 +0000",
+      "date": "Sat, 19 Dec 2026 05:22:59 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.\nSo you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over /dev/shm/ (fronted by Switchyard), which saves good latency.\nCurrently built it for 4 full models end-to-end, including Page",
+      "guid": "https://news.ycombinator.com/item?id=50961785"
+    },
+    {
+      "title": "Ask HN: How can one help improve open models?",
+      "link": "https://news.ycombinator.com/item?id=50960937",
+      "pubDate": "Sat, 19 Dec 2026 03:07:18 +0000",
+      "date": "Sat, 19 Dec 2026 03:07:18 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 257\n# Comments: 82",
+      "guid": "https://news.ycombinator.com/item?id=50960937"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "pubDate": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "date": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 540\n# Comments: 566",
+      "guid": "https://news.ycombinator.com/item?id=50960304"
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -92,37 +180,15 @@
       "guid": "https://techcrunch.com/?p=3201166"
     },
     {
-      "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
-      "link": "https://github.com/moutasemalakkad/context-lift",
-      "pubDate": "Fri, 18 Dec 2026 23:12:59 +0000",
-      "date": "Fri, 18 Dec 2026 23:12:59 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/moutasemalakkad/context-lift\nComments URL: https://news.ycombinator.com/item?id=50958775\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50958775"
-    },
-    {
-      "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
-      "link": "https://github.com/Dmytroportianka/local-ai-toolkit",
-      "pubDate": "Fri, 18 Dec 2026 23:04:12 +0000",
-      "date": "Fri, 18 Dec 2026 23:04:12 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Dmytroportianka/local-ai-toolkit\nComments URL: https://news.ycombinator.com/item?id=50958671\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50958671"
-    },
-    {
-      "title": "Show HN: Distribution Factory – Manage Ad Campaigns from Claude Code or Codex",
-      "link": "https://telosplatforms.com/products/distribution-factory",
-      "pubDate": "Fri, 18 Dec 2026 22:44:37 +0000",
-      "date": "Fri, 18 Dec 2026 22:44:37 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN, I'm Saad the CEO and founder of TelosPlatforms and AI infrastructure company. We built Distribution Factory at Telos because we REALLY didn't like doing marketing. Its an agentic CMO who will handle all your performance marketing, AEO and competitor research\nKey features\n- Connect ad accounts via MCP\n- Aggregate and let your AI agent analyze marketing data like a data scientist\n- Review thousands of competitor ads\n- Automatically generate ads with accompanying landing pages based on what ",
-      "guid": "https://news.ycombinator.com/item?id=50958480"
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "date": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 479\n# Comments: 116",
+      "guid": "https://news.ycombinator.com/item?id=50958822"
     },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -136,28 +202,6 @@
       "guid": "https://techcrunch.com/?p=3201173"
     },
     {
-      "title": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
-      "link": "https://metarank.co/",
-      "pubDate": "Fri, 18 Dec 2026 21:42:44 +0000",
-      "date": "Fri, 18 Dec 2026 21:42:44 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I recently bought earbuds and spent a couple of hours reading review sites. Many of these sites have 'best headphone' lists but they're not necessarily best for what I care about.\nIt inspired me to build metarank, which gathers together expert reviews like metacritic, and then weights the feature scores based on the search. I also wanted an opportunity to try out a decision model[1] to see what they are capable of.\nHow it works:\n1. For each product category an LLM reads a bunch of reviews across",
-      "guid": "https://news.ycombinator.com/item?id=50957742"
-    },
-    {
-      "title": "Show HN: Niblings – a voice AI agent like Muse Charm, running on a $29 puck",
-      "link": "https://bloodynora.ai/",
-      "pubDate": "Fri, 18 Dec 2026 21:19:07 +0000",
-      "date": "Fri, 18 Dec 2026 21:19:07 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://bloodynora.ai/\nComments URL: https://news.ycombinator.com/item?id=50957440\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50957440"
-    },
-    {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "pubDate": "Fri, 18 Dec 2026 20:48:26 +0000",
@@ -167,6 +211,28 @@
       "icon": "📰",
       "contentSnippet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
       "guid": "https://techcrunch.com/?p=3201329"
+    },
+    {
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "date": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 715\n# Comments: 582",
+      "guid": "https://news.ycombinator.com/item?id=50953587"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "pubDate": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "date": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 681\n# Comments: 394",
+      "guid": "https://news.ycombinator.com/item?id=50953345"
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -211,61 +277,6 @@
       "icon": "📡",
       "contentSnippet": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "guid": "https://openai.com/index/human-oversight-of-ai-research"
-    },
-    {
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "link": "https://www.qbitai.com/2026/12/517873.html",
-      "pubDate": "Fri, 18 Dec 2026 09:38:37 +0000",
-      "date": "Fri, 18 Dec 2026 09:38:37 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "",
-      "guid": "https://www.qbitai.com/?p=517873"
-    },
-    {
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
-      "link": "https://www.qbitai.com/2026/12/517876.html",
-      "pubDate": "Fri, 18 Dec 2026 09:38:27 +0000",
-      "date": "Fri, 18 Dec 2026 09:38:27 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "Livo要做仿生大脑。",
-      "guid": "https://www.qbitai.com/?p=517876"
-    },
-    {
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "link": "https://www.qbitai.com/2026/12/517864.html",
-      "pubDate": "Fri, 18 Dec 2026 09:32:41 +0000",
-      "date": "Fri, 18 Dec 2026 09:32:41 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "还是算力的问题",
-      "guid": "https://www.qbitai.com/?p=517864"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "guid": "https://openai.com/index/how-we-built-intelligent-ui"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "guid": "https://openai.com/index/introducing-gpt-live-1-2"
     }
   ]
 }
