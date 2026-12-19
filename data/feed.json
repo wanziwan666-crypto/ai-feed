@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T21:27:11.580Z",
+  "generatedAt": "2026-12-19T03:14:21.257Z",
   "lookbackHours": 24,
-  "totalItems": 29,
+  "totalItems": 28,
   "items": [
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-18T21:27:11.171Z",
-      "date": "2026-12-18T21:27:11.171Z",
+      "pubDate": "2026-12-19T03:14:20.699Z",
+      "date": "2026-12-19T03:14:20.699Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-18T21:27:11.171Z",
-      "date": "2026-12-18T21:27:11.171Z",
+      "pubDate": "2026-12-19T03:14:20.699Z",
+      "date": "2026-12-19T03:14:20.699Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "gofiber/fiber",
       "link": "https://github.com/gofiber/fiber",
-      "pubDate": "2026-12-18T21:27:11.171Z",
-      "date": "2026-12-18T21:27:11.171Z",
+      "pubDate": "2026-12-19T03:14:20.699Z",
+      "date": "2026-12-19T03:14:20.699Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,13 +39,134 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-18T21:27:11.171Z",
-      "date": "2026-12-18T21:27:11.171Z",
+      "pubDate": "2026-12-19T03:14:20.699Z",
+      "date": "2026-12-19T03:14:20.699Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more\nhttps://trivy.dev\n\n \n  \n \n     \n \n \n📖 Documentation\n \n \nTrivy (pronunciation) is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues.\n \nTargets (what Trivy can scan):\n \n \n \nContainer Image\n \n \nFilesystem\n \n \nGit Repository (remote)\n \n \nVirtual Machine Image\n \n \nKubernetes\n \n \nScanners (what T",
       "guid": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "title": "Show HN: Octet – a daily quiz where each of the eight rounds works differently",
+      "link": "https://playoctet.com/",
+      "pubDate": "Sat, 19 Dec 2026 02:48:00 +0000",
+      "date": "Sat, 19 Dec 2026 02:48:00 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN. I like quizzes and I like setting them, and I wanted a daily one where no two days are the same style or format of quiz questions (I get bored pretty quick too).\nThere's no sign-up and no ads. I'm not making any money - this is just a fun project.\nThe sky art is an 1860 pastel by Eugène Boudin, the objects are mostly public-domain museum pieces, and the globe is obviously NASA's Blue Marble.\nThe line-up changes every day because I'm still finding out which rounds are fun. About 50 people ",
+      "guid": "https://news.ycombinator.com/item?id=50960804"
+    },
+    {
+      "title": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
+      "link": "https://agentsplit.net",
+      "pubDate": "Sat, 19 Dec 2026 00:59:00 +0000",
+      "date": "Sat, 19 Dec 2026 00:59:00 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hello HN. I for one am embracing the end of SaaS. I've always thought Splitwise's paid plan was completely unreasonable and I think no one should have to pay for a service as simple as splitting expenses.\nAgents are eating all software, and they deserve to have first-party, native support.\nAgentSplit is a fork of Spliit, with the server rewritten with Bun and Postgres. It is built to be agent-first, with the primary method of interaction being an MCP server with OAuth.\nIt runs on one small GCP V",
+      "guid": "https://news.ycombinator.com/item?id=50959944"
+    },
+    {
+      "title": "Show HN: Ward – count what Claude Code and Codex did on your Mac",
+      "link": "https://github.com/whereisdw/ward",
+      "pubDate": "Sat, 19 Dec 2026 00:29:03 +0000",
+      "date": "Sat, 19 Dec 2026 00:29:03 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/whereisdw/ward\nComments URL: https://news.ycombinator.com/item?id=50959668\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50959668"
+    },
+    {
+      "title": "Show HN: Ronce – Agent-ready open-source infra inventory and dependency map",
+      "link": "https://github.com/tirai-ai/ronce",
+      "pubDate": "Sat, 19 Dec 2026 00:12:35 +0000",
+      "date": "Sat, 19 Dec 2026 00:12:35 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/tirai-ai/ronce\nComments URL: https://news.ycombinator.com/item?id=50959499\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50959499"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "date": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "guid": "https://techcrunch.com/?p=3201166"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "date": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 301\n# Comments: 75",
+      "guid": "https://news.ycombinator.com/item?id=50958822"
+    },
+    {
+      "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
+      "link": "https://github.com/moutasemalakkad/context-lift",
+      "pubDate": "Fri, 18 Dec 2026 23:12:59 +0000",
+      "date": "Fri, 18 Dec 2026 23:12:59 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/moutasemalakkad/context-lift\nComments URL: https://news.ycombinator.com/item?id=50958775\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50958775"
+    },
+    {
+      "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+      "link": "https://github.com/Dmytroportianka/local-ai-toolkit",
+      "pubDate": "Fri, 18 Dec 2026 23:04:12 +0000",
+      "date": "Fri, 18 Dec 2026 23:04:12 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/Dmytroportianka/local-ai-toolkit\nComments URL: https://news.ycombinator.com/item?id=50958671\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50958671"
+    },
+    {
+      "title": "Show HN: Distribution Factory – Manage Ad Campaigns from Claude Code or Codex",
+      "link": "https://telosplatforms.com/products/distribution-factory",
+      "pubDate": "Fri, 18 Dec 2026 22:44:37 +0000",
+      "date": "Fri, 18 Dec 2026 22:44:37 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I'm Saad the CEO and founder of TelosPlatforms and AI infrastructure company. We built Distribution Factory at Telos because we REALLY didn't like doing marketing. Its an agentic CMO who will handle all your performance marketing, AEO and competitor research\nKey features\n- Connect ad accounts via MCP\n- Aggregate and let your AI agent analyze marketing data like a data scientist\n- Review thousands of competitor ads\n- Automatically generate ads with accompanying landing pages based on what ",
+      "guid": "https://news.ycombinator.com/item?id=50958480"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "pubDate": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "date": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "guid": "https://techcrunch.com/?p=3201173"
+    },
+    {
+      "title": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
+      "link": "https://metarank.co/",
+      "pubDate": "Fri, 18 Dec 2026 21:42:44 +0000",
+      "date": "Fri, 18 Dec 2026 21:42:44 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I recently bought earbuds and spent a couple of hours reading review sites. Many of these sites have 'best headphone' lists but they're not necessarily best for what I care about.\nIt inspired me to build metarank, which gathers together expert reviews like metacritic, and then weights the feature scores based on the search. I also wanted an opportunity to try out a decision model[1] to see what they are capable of.\nHow it works:\n1. For each product category an LLM reads a bunch of reviews across",
+      "guid": "https://news.ycombinator.com/item?id=50957742"
     },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -59,50 +180,6 @@
       "guid": "https://techcrunch.com/?p=3201329"
     },
     {
-      "title": "Show HN: An animated shoelace knot checker",
-      "link": "https://assortedfantasy.github.io/knot-check/",
-      "pubDate": "Fri, 18 Dec 2026 20:28:32 +0000",
-      "date": "Fri, 18 Dec 2026 20:28:32 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I find that my natural style of shoelace tying produces a knot that keeps coming undone. Canonically known as the granny knot. To try to avoid this problem I decided the best way would be a small animated test that you can run to check if you need to flip one of your steps.\nDisclaimer: This work was done using GPT Astra 6.3. I did planning, review, and Q/A.\nComments URL: https://news.ycombinator.com/item?id=50956901\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50956901"
-    },
-    {
-      "title": "Show HN: I built a spec language and used it to find bugs in know libraries",
-      "link": "https://github.com/laros-labs/canon",
-      "pubDate": "Fri, 18 Dec 2026 19:55:05 +0000",
-      "date": "Fri, 18 Dec 2026 19:55:05 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey HN,\nI've been building laros, a multi-entity memory (hitting 97% on MEME, about to release) with Claude. It was all good and beautiful until I dived into the code and found out what most seasoned devs discover at some point: Claude lies. Bluffs. Invents its own rules and conventions and follows them to unimaginable ends. We've all seen the stories on the net.\nThe design and architecture of the project was in AGENTS.md, ARCHITECTURE.md, docs/core.md and so on. Claude kept appending, changing,",
-      "guid": "https://news.ycombinator.com/item?id=50956499"
-    },
-    {
-      "title": "Show HN: Rewind – A deterministic VM finding bugs and replaying execution",
-      "link": "https://rewindvm.dev/",
-      "pubDate": "Fri, 18 Dec 2026 19:44:20 +0000",
-      "date": "Fri, 18 Dec 2026 19:44:20 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hello Orange People,\nI’ve been building Rewind VM (https://rewindvm.dev/), a deterministic VM for recording, replaying, and inspecting Linux executions—especially messy builds and hard-to-reproduce bugs. I chose to make it \"Nix-forward\", meaning it works best with Nix-packaged software but it works for anything in an OCI container as well.\nWhy I built it:\nI wanted to better understand how a deterministic VM works. One thing led to another, and in the modern LLM era[1], I decided to give it a lot",
-      "guid": "https://news.ycombinator.com/item?id=50956385"
-    },
-    {
-      "title": "Show HN: 50-shop sample from a 58K-shop Etsy sales-growth panel",
-      "link": "https://github.com/GeminiGeorge22/etsy-fast-growing-shops-dataset",
-      "pubDate": "Fri, 18 Dec 2026 18:52:44 +0000",
-      "date": "Fri, 18 Dec 2026 18:52:44 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/GeminiGeorge22/etsy-fast-growing-shops-dataset\nComments URL: https://news.ycombinator.com/item?id=50955695\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50955695"
-    },
-    {
       "title": "Gemini Helium",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000",
@@ -110,19 +187,8 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 459\n# Comments: 399",
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 632\n# Comments: 516",
       "guid": "https://news.ycombinator.com/item?id=50953587"
-    },
-    {
-      "title": "Ask HN: Intentional Typos on HN?",
-      "link": "https://news.ycombinator.com/item?id=50953555",
-      "pubDate": "Fri, 18 Dec 2026 16:31:04 +0000",
-      "date": "Fri, 18 Dec 2026 16:31:04 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.\nRecently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.\nPerhaps there are a non-tr",
-      "guid": "https://news.ycombinator.com/item?id=50953555"
     },
     {
       "title": "Anthropic's Rattle Language",
@@ -132,7 +198,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 429\n# Comments: 306",
+      "contentSnippet": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 590\n# Comments: 365",
       "guid": "https://news.ycombinator.com/item?id=50953345"
     },
     {
@@ -143,7 +209,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 325\n# Comments: 148",
+      "contentSnippet": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 409\n# Comments: 179",
       "guid": "https://news.ycombinator.com/item?id=50953208"
     },
     {
@@ -244,83 +310,6 @@
       "icon": "📡",
       "contentSnippet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "guid": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "title": "Drift: One Life",
-      "link": "https://www.producthunt.com/products/drift-one-life",
-      "pubDate": "2026-12-18T02:41:46.000Z",
-      "date": "2026-12-18T02:41:46.000Z",
-      "source": "Product Hunt · Education",
-      "category": "ai-education",
-      "icon": "🎒",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/drift-one-life"
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
-      "date": "Fri, 18 Dec 2026 01:32:25 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "guid": "https://techcrunch.com/?p=3200852"
-    },
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "pubDate": "Fri, 18 Dec 2026 01:02:00 +0000",
-      "date": "Fri, 18 Dec 2026 01:02:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "guid": "https://techcrunch.com/?p=3200444"
-    },
-    {
-      "title": "Market beyond your means",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "guid": "https://openai.com/index/market-beyond-your-means"
-    },
-    {
-      "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
-      "link": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
-      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "",
-      "guid": "post-guid-68D09972"
-    },
-    {
-      "title": "Neural Canvas",
-      "link": "https://www.producthunt.com/products/neural-canvas-3",
-      "pubDate": "2026-12-17T23:41:09.000Z",
-      "date": "2026-12-17T23:41:09.000Z",
-      "source": "Product Hunt · Education",
-      "category": "ai-education",
-      "icon": "🎒",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/neural-canvas-3"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "pubDate": "Thu, 17 Dec 2026 22:16:36 +0000",
-      "date": "Thu, 17 Dec 2026 22:16:36 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "guid": "https://techcrunch.com/?p=3200768"
     }
   ]
 }
