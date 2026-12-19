@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T16:17:49.455Z",
+  "generatedAt": "2026-12-19T20:44:17.642Z",
   "lookbackHours": 24,
-  "totalItems": 18,
+  "totalItems": 27,
   "items": [
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-19T16:17:48.788Z",
-      "date": "2026-12-19T16:17:48.788Z",
+      "pubDate": "2026-12-19T20:44:17.315Z",
+      "date": "2026-12-19T20:44:17.315Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-19T16:17:48.788Z",
-      "date": "2026-12-19T16:17:48.788Z",
+      "pubDate": "2026-12-19T20:44:17.315Z",
+      "date": "2026-12-19T20:44:17.315Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "unitycatalog/unitycatalog",
       "link": "https://github.com/unitycatalog/unitycatalog",
-      "pubDate": "2026-12-19T16:17:48.788Z",
-      "date": "2026-12-19T16:17:48.788Z",
+      "pubDate": "2026-12-19T20:44:17.315Z",
+      "date": "2026-12-19T20:44:17.315Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-19T16:17:48.788Z",
-      "date": "2026-12-19T16:17:48.788Z",
+      "pubDate": "2026-12-19T20:44:17.315Z",
+      "date": "2026-12-19T20:44:17.315Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "NVIDIA/physicsnemo",
       "link": "https://github.com/NVIDIA/physicsnemo",
-      "pubDate": "2026-12-19T16:17:48.788Z",
-      "date": "2026-12-19T16:17:48.788Z",
+      "pubDate": "2026-12-19T20:44:17.315Z",
+      "date": "2026-12-19T20:44:17.315Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,37 +59,158 @@
       "guid": "https://github.com/NVIDIA/physicsnemo"
     },
     {
-      "title": "Show HN: AgentDeck – E2EE Mobile Remote for Claude Code, Codex, and ACP Agents",
-      "link": "https://github.com/mantou132/AgentDeck",
-      "pubDate": "Sat, 19 Dec 2026 16:03:17 +0000",
-      "date": "Sat, 19 Dec 2026 16:03:17 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/mantou132/AgentDeck\nComments URL: https://news.ycombinator.com/item?id=50966416\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50966416"
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
+      "date": "Sat, 19 Dec 2026 20:43:28 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "guid": "https://techcrunch.com/?p=3201744"
     },
     {
-      "title": "Show HN: First Person Tales – a roleplay with LLM app",
-      "link": "https://github.com/ElunGR/first-person-tales",
-      "pubDate": "Sat, 19 Dec 2026 16:02:17 +0000",
-      "date": "Sat, 19 Dec 2026 16:02:17 +0000",
+      "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
+      "link": "https://veriline.org",
+      "pubDate": "Sat, 19 Dec 2026 20:13:15 +0000",
+      "date": "Sat, 19 Dec 2026 20:13:15 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "I got into roleplay with LLM lately, yet platforms that I have tried felt limited. So I made a small app with simplest design that works fine. You create your character and describe world (optional) and then just play, there are enough of utility tools such as image generation, translation and so on.\nMaybe someone will like the idea and use it for inspiration for a proper project. I'm not a programmer myself so the app mostly shows the idea, and was not intended for mass distribution, code was w",
-      "guid": "https://news.ycombinator.com/item?id=50966398"
+      "contentSnippet": "Article URL: https://veriline.org\nComments URL: https://news.ycombinator.com/item?id=50969600\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50969600"
     },
     {
-      "title": "Show HN: Open source security rules for Opengrep, tested on real CVEs",
-      "link": "https://github.com/CybeDefend/cybedefend-scanners",
-      "pubDate": "Sat, 19 Dec 2026 14:44:49 +0000",
-      "date": "Sat, 19 Dec 2026 14:44:49 +0000",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "date": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "guid": "https://techcrunch.com/?p=3201736"
+    },
+    {
+      "title": "Show HN: BlueSki – an open-source macOS desktop assistant",
+      "link": "https://github.com/gvbytes/BlueSki",
+      "pubDate": "Sat, 19 Dec 2026 19:23:59 +0000",
+      "date": "Sat, 19 Dec 2026 19:23:59 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "CybeDefend wrote 602 security rules optimised for Opengrep 2.2. \nThey follow user input across functions and files and we tested them on 394 public CVEs before and after the fix. They find 91% of the vulnerable cases of the OWASP Benchmark for Java.\nHope it's helpful, it's open source\nComments URL: https://news.ycombinator.com/item?id=50965449\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=50965449"
+      "contentSnippet": "Article URL: https://github.com/gvbytes/BlueSki\nComments URL: https://news.ycombinator.com/item?id=50968984\nPoints: 2\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=50968984"
+    },
+    {
+      "title": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
+      "link": "https://gitlab.com/snipedbywifi/trawminal",
+      "pubDate": "Sat, 19 Dec 2026 19:08:13 +0000",
+      "date": "Sat, 19 Dec 2026 19:08:13 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hey HN readers!\nI'm snipedbywifi (https://gitlab.com/snipedbywifi), and the title may seem familiar to y'all HN lurkers [0]  DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore.\nAnyways, Trawminal is a game where you play as a software engineer that was just laid off. Your \"job\" is to earn enough money to survive. There's 7 scenarios (read more in the README.md; no spoilers there), and certain plot points that switch between scenarios mid-game. After that, you bet on what could ",
+      "guid": "https://news.ycombinator.com/item?id=50968780"
+    },
+    {
+      "title": "Show HN: Generate clip-art word posters from 2005",
+      "link": "https://postermaker2000.com/",
+      "pubDate": "Sat, 19 Dec 2026 18:50:39 +0000",
+      "date": "Sat, 19 Dec 2026 18:50:39 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Sick of seeing LLM-generated posters everywhere, I took matters in my own hand and built a website that generates posters using an LLM.\nHowever, the posters look like they were made 20 years ago. The clip-art it uses is pre-ai.\nComments URL: https://news.ycombinator.com/item?id=50968596\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50968596"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "link": "https://news.ycombinator.com/item?id=50968353",
+      "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
+      "date": "Sat, 19 Dec 2026 18:29:30 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\nI've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\nThe quality deteri",
+      "guid": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "title": "Show HN: Nebula – an embeddable MicroVM and container runtime for desktop apps",
+      "link": "https://github.com/Flux159/nebula",
+      "pubDate": "Sat, 19 Dec 2026 18:22:57 +0000",
+      "date": "Sat, 19 Dec 2026 18:22:57 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN,\nI'm sharing a project that I made a few months ago that has gotten some traction due to an gaming app I released on top of it. I think that the gaming app is fun, but the interesting portion for the HN audience is the infrastructure that made it possible - nebula.\nNebula is a way for apps to embed a microvm and a minimal container runtime into their electron or native desktop apps. Think \"use containers in your app without having to tell users anything about installing Docker, Podman, or ",
+      "guid": "https://news.ycombinator.com/item?id=50968272"
+    },
+    {
+      "title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+      "link": "https://guise.nightmode.dev/",
+      "pubDate": "Sat, 19 Dec 2026 18:13:08 +0000",
+      "date": "Sat, 19 Dec 2026 18:13:08 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I work across multiple contracts, each with its own GitHub, cloud, and AI coding accounts. I got tired of switching accounts in half a dozen CLI tools every time I changed projects, so I built Guise to switch them all at once, either with a single command or automatically when I cd into a project.\nGuise can also facilitate sharing of skills, AGENTS.md/CLAUDE.md files, and more, and leverages existing configuration management regimes like gcloud configurations, etc.\nComments URL: https://news.yco",
+      "guid": "https://news.ycombinator.com/item?id=50968169"
+    },
+    {
+      "title": "Show HN: House of Cards Intro (Palo Alto Remix)",
+      "link": "https://www.youtube.com/watch?v=JEJPDlj5MFI",
+      "pubDate": "Sat, 19 Dec 2026 18:06:32 +0000",
+      "date": "Sat, 19 Dec 2026 18:06:32 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I asked GPT 6.3 Astra to recreate the House of Cards (Netflix series) intro video using Palo Alto instead of Washington DC. It took about 2 hours total between computer and rendering. The model sourced photos from the internet for each scene, recreated each in Blender, rendered the scenes and stitched them together synchronized to the music. Insane.\nComments URL: https://news.ycombinator.com/item?id=50968094\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50968094"
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "pubDate": "Sat, 19 Dec 2026 17:41:33 +0000",
+      "date": "Sat, 19 Dec 2026 17:41:33 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy\nComments URL: https://news.ycombinator.com/item?id=50967788\nPoints: 36\n# Comments: 3",
+      "guid": "https://news.ycombinator.com/item?id=50967788"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "link": "https://github.com/the-shop/mitnc",
+      "pubDate": "Sat, 19 Dec 2026 16:14:51 +0000",
+      "date": "Sat, 19 Dec 2026 16:14:51 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 1231\n# Comments: 336",
+      "guid": "https://news.ycombinator.com/item?id=50966598"
+    },
+    {
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "link": "https://www.qbitai.com/2026/12/518011.html",
+      "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
+      "date": "Sat, 19 Dec 2026 15:59:08 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "想成为死前发财的游戏界梵高。",
+      "guid": "https://www.qbitai.com/?p=518011"
+    },
+    {
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
+      "date": "Sat, 19 Dec 2026 15:56:44 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "没拍到的东西，也能被AI猜出来了！",
+      "guid": "https://www.qbitai.com/?p=518009"
     },
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -99,41 +220,19 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://twitter.com/mark_k/status/2134189805395120497\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 358\n# Comments: 121",
+      "contentSnippet": "https://twitter.com/ylecun/status/2134295429923676256\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 1405\n# Comments: 558",
       "guid": "https://news.ycombinator.com/item?id=50965083"
     },
     {
-      "title": "Show HN: Omalauncher 2.0 – Open-source voice screen control for Android",
-      "link": "https://github.com/SimonSchubert/omalauncher",
-      "pubDate": "Sat, 19 Dec 2026 13:44:59 +0000",
-      "date": "Sat, 19 Dec 2026 13:44:59 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/SimonSchubert/omalauncher\nComments URL: https://news.ycombinator.com/item?id=50964894\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50964894"
-    },
-    {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "pubDate": "Sat, 19 Dec 2026 13:39:22 +0000",
-      "date": "Sat, 19 Dec 2026 13:39:22 +0000",
-      "source": "Hacker News · Front Page",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "link": "https://www.qbitai.com/2026/12/517999.html",
+      "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
+      "date": "Sat, 19 Dec 2026 07:39:59 +0000",
+      "source": "量子位",
       "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\nComments URL: https://news.ycombinator.com/item?id=50964854\nPoints: 113\n# Comments: 99",
-      "guid": "https://news.ycombinator.com/item?id=50964854"
-    },
-    {
-      "title": "Ask HN: How can one help improve open models?",
-      "link": "https://news.ycombinator.com/item?id=50960937",
-      "pubDate": "Sat, 19 Dec 2026 03:07:18 +0000",
-      "date": "Sat, 19 Dec 2026 03:07:18 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 350\n# Comments: 123",
-      "guid": "https://news.ycombinator.com/item?id=50960937"
+      "icon": "🗞️",
+      "contentSnippet": "",
+      "guid": "https://www.qbitai.com/?p=517999"
     },
     {
       "title": "Expanding our safeguards on AI research",
@@ -143,8 +242,30 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 628\n# Comments: 666",
+      "contentSnippet": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 697\n# Comments: 733",
       "guid": "https://news.ycombinator.com/item?id=50960304"
+    },
+    {
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/517993.html",
+      "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
+      "date": "Sat, 19 Dec 2026 00:48:24 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "从预测结构到设计功能，生命科学迎来关键跃迁",
+      "guid": "https://www.qbitai.com/?p=517993"
+    },
+    {
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "link": "https://www.qbitai.com/2026/12/517995.html",
+      "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
+      "date": "Sat, 19 Dec 2026 00:44:48 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "未来数学论文的价值更多体现在叙事上",
+      "guid": "https://www.qbitai.com/?p=517995"
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -156,17 +277,6 @@
       "icon": "📰",
       "contentSnippet": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "guid": "https://techcrunch.com/?p=3201166"
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
-      "date": "Fri, 18 Dec 2026 23:17:24 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 531\n# Comments: 139",
-      "guid": "https://news.ycombinator.com/item?id=50958822"
     },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -189,17 +299,6 @@
       "icon": "📰",
       "contentSnippet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
       "guid": "https://techcrunch.com/?p=3201329"
-    },
-    {
-      "title": "Gemini Helium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000",
-      "date": "Fri, 18 Dec 2026 16:33:12 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 770\n# Comments: 627",
-      "guid": "https://news.ycombinator.com/item?id=50953587"
     }
   ]
 }
