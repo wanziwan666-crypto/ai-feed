@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T11:15:40.166Z",
+  "generatedAt": "2026-12-19T16:17:49.455Z",
   "lookbackHours": 24,
-  "totalItems": 25,
+  "totalItems": 18,
   "items": [
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-19T11:15:39.486Z",
-      "date": "2026-12-19T11:15:39.486Z",
+      "pubDate": "2026-12-19T16:17:48.788Z",
+      "date": "2026-12-19T16:17:48.788Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-19T11:15:39.486Z",
-      "date": "2026-12-19T11:15:39.486Z",
+      "pubDate": "2026-12-19T16:17:48.788Z",
+      "date": "2026-12-19T16:17:48.788Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "unitycatalog/unitycatalog",
       "link": "https://github.com/unitycatalog/unitycatalog",
-      "pubDate": "2026-12-19T11:15:39.486Z",
-      "date": "2026-12-19T11:15:39.486Z",
+      "pubDate": "2026-12-19T16:17:48.788Z",
+      "date": "2026-12-19T16:17:48.788Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-19T11:15:39.486Z",
-      "date": "2026-12-19T11:15:39.486Z",
+      "pubDate": "2026-12-19T16:17:48.788Z",
+      "date": "2026-12-19T16:17:48.788Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "NVIDIA/physicsnemo",
       "link": "https://github.com/NVIDIA/physicsnemo",
-      "pubDate": "2026-12-19T11:15:39.486Z",
-      "date": "2026-12-19T11:15:39.486Z",
+      "pubDate": "2026-12-19T16:17:48.788Z",
+      "date": "2026-12-19T16:17:48.788Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,92 +59,70 @@
       "guid": "https://github.com/NVIDIA/physicsnemo"
     },
     {
-      "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
-      "link": "https://github.com/elreco/opendive",
-      "pubDate": "Sat, 19 Dec 2026 10:23:48 +0000",
-      "date": "Sat, 19 Dec 2026 10:23:48 +0000",
+      "title": "Show HN: AgentDeck – E2EE Mobile Remote for Claude Code, Codex, and ACP Agents",
+      "link": "https://github.com/mantou132/AgentDeck",
+      "pubDate": "Sat, 19 Dec 2026 16:03:17 +0000",
+      "date": "Sat, 19 Dec 2026 16:03:17 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/elreco/opendive\nComments URL: https://news.ycombinator.com/item?id=50963623\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50963623"
+      "contentSnippet": "Article URL: https://github.com/mantou132/AgentDeck\nComments URL: https://news.ycombinator.com/item?id=50966416\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50966416"
     },
     {
-      "title": "Show HN: Breach – a social media platform for humpback whales",
-      "link": "https://breach.blue",
-      "pubDate": "Sat, 19 Dec 2026 10:13:27 +0000",
-      "date": "Sat, 19 Dec 2026 10:13:27 +0000",
+      "title": "Show HN: First Person Tales – a roleplay with LLM app",
+      "link": "https://github.com/ElunGR/first-person-tales",
+      "pubDate": "Sat, 19 Dec 2026 16:02:17 +0000",
+      "date": "Sat, 19 Dec 2026 16:02:17 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Breach turns real humpback sightings into a mock Strava called https://risa.breach.blue, mock Polarsteps called https://wake.breach.blue and real Bluesky posts https://bsky.app/profile/breach.blue/feed/whales\nThe idea came to me when I heard about https://happywhale.com, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open ",
-      "guid": "https://news.ycombinator.com/item?id=50963575"
+      "contentSnippet": "I got into roleplay with LLM lately, yet platforms that I have tried felt limited. So I made a small app with simplest design that works fine. You create your character and describe world (optional) and then just play, there are enough of utility tools such as image generation, translation and so on.\nMaybe someone will like the idea and use it for inspiration for a proper project. I'm not a programmer myself so the app mostly shows the idea, and was not intended for mass distribution, code was w",
+      "guid": "https://news.ycombinator.com/item?id=50966398"
     },
     {
-      "title": "Show HN: Synapse-1 - 28B LLM in 96MB flat O(1) working memory",
-      "link": "https://huggingface.co/SYEDSHAAZ/Synapse-1-28B",
-      "pubDate": "Sat, 19 Dec 2026 09:55:35 +0000",
-      "date": "Sat, 19 Dec 2026 09:55:35 +0000",
+      "title": "Show HN: Open source security rules for Opengrep, tested on real CVEs",
+      "link": "https://github.com/CybeDefend/cybedefend-scanners",
+      "pubDate": "Sat, 19 Dec 2026 14:44:49 +0000",
+      "date": "Sat, 19 Dec 2026 14:44:49 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://huggingface.co/SYEDSHAAZ/Synapse-1-28B\nComments URL: https://news.ycombinator.com/item?id=50963481\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50963481"
+      "contentSnippet": "CybeDefend wrote 602 security rules optimised for Opengrep 2.2. \nThey follow user input across functions and files and we tested them on 394 public CVEs before and after the fix. They find 91% of the vulnerable cases of the OWASP Benchmark for Java.\nHope it's helpful, it's open source\nComments URL: https://news.ycombinator.com/item?id=50965449\nPoints: 1\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=50965449"
     },
     {
-      "title": "Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it",
-      "link": "https://ctrlwhy.web.app",
-      "pubDate": "Sat, 19 Dec 2026 09:54:56 +0000",
-      "date": "Sat, 19 Dec 2026 09:54:56 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://ctrlwhy.web.app\nComments URL: https://news.ycombinator.com/item?id=50963479\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50963479"
-    },
-    {
-      "title": "Show HN: Control AI agents on your Mac with iPhone",
-      "link": "https://www.macremote.io",
-      "pubDate": "Sat, 19 Dec 2026 08:27:15 +0000",
-      "date": "Sat, 19 Dec 2026 08:27:15 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I had enough of waiting for agents to finish running on my laptop before I head out with my laptop. Got myself a Mac mini and built this to control it with both my Macbook and iPhone on the go.\nStarted initially with screen sharing, then added terminals, the now 2-way audio sync to command Skydive when I'm out.\nData transfer is encrypted two ways and on local network only. Use tailscale to connect it from anywhere.\nLmk what you think!\nComments URL: https://news.ycombinator.com/item?id=50962952\nP",
-      "guid": "https://news.ycombinator.com/item?id=50962952"
-    },
-    {
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "link": "https://mlnews.fyi/",
-      "pubDate": "Sat, 19 Dec 2026 07:25:36 +0000",
-      "date": "Sat, 19 Dec 2026 07:25:36 +0000",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
+      "date": "Sat, 19 Dec 2026 14:06:24 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).\nML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.\nIt also has:\n* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. https://mlnews.fyi/?eval=ve",
-      "guid": "https://news.ycombinator.com/item?id=50962553"
+      "contentSnippet": "Article URL: https://twitter.com/mark_k/status/2134189805395120497\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 358\n# Comments: 121",
+      "guid": "https://news.ycombinator.com/item?id=50965083"
     },
     {
-      "title": "Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs",
-      "link": "https://cdxengine.com/fold_en",
-      "pubDate": "Sat, 19 Dec 2026 06:57:03 +0000",
-      "date": "Sat, 19 Dec 2026 06:57:03 +0000",
+      "title": "Show HN: Omalauncher 2.0 – Open-source voice screen control for Android",
+      "link": "https://github.com/SimonSchubert/omalauncher",
+      "pubDate": "Sat, 19 Dec 2026 13:44:59 +0000",
+      "date": "Sat, 19 Dec 2026 13:44:59 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://cdxengine.com/fold_en\nComments URL: https://news.ycombinator.com/item?id=50962365\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50962365"
+      "contentSnippet": "Article URL: https://github.com/SimonSchubert/omalauncher\nComments URL: https://news.ycombinator.com/item?id=50964894\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50964894"
     },
     {
-      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-      "link": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
-      "pubDate": "Sat, 19 Dec 2026 05:22:59 +0000",
-      "date": "Sat, 19 Dec 2026 05:22:59 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.\nSo you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over /dev/shm/ (fronted by Switchyard), which saves good latency.\nCurrently built it for 4 full models end-to-end, including Page",
-      "guid": "https://news.ycombinator.com/item?id=50961785"
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "pubDate": "Sat, 19 Dec 2026 13:39:22 +0000",
+      "date": "Sat, 19 Dec 2026 13:39:22 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\nComments URL: https://news.ycombinator.com/item?id=50964854\nPoints: 113\n# Comments: 99",
+      "guid": "https://news.ycombinator.com/item?id=50964854"
     },
     {
       "title": "Ask HN: How can one help improve open models?",
@@ -154,7 +132,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 257\n# Comments: 82",
+      "contentSnippet": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 350\n# Comments: 123",
       "guid": "https://news.ycombinator.com/item?id=50960937"
     },
     {
@@ -165,7 +143,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 540\n# Comments: 566",
+      "contentSnippet": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 628\n# Comments: 666",
       "guid": "https://news.ycombinator.com/item?id=50960304"
     },
     {
@@ -187,7 +165,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 479\n# Comments: 116",
+      "contentSnippet": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 531\n# Comments: 139",
       "guid": "https://news.ycombinator.com/item?id=50958822"
     },
     {
@@ -220,63 +198,8 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 715\n# Comments: 582",
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 770\n# Comments: 627",
       "guid": "https://news.ycombinator.com/item?id=50953587"
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "link": "https://github.com/anthropics/rattle",
-      "pubDate": "Fri, 18 Dec 2026 16:15:01 +0000",
-      "date": "Fri, 18 Dec 2026 16:15:01 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 681\n# Comments: 394",
-      "guid": "https://news.ycombinator.com/item?id=50953345"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "guid": "https://techcrunch.com/?p=3201021"
-    },
-    {
-      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-      "link": "https://www.qbitai.com/2026/12/517984.html",
-      "pubDate": "Fri, 18 Dec 2026 14:40:25 +0000",
-      "date": "Fri, 18 Dec 2026 14:40:25 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-      "guid": "https://www.qbitai.com/?p=517984"
-    },
-    {
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "link": "https://www.qbitai.com/2026/12/517972.html",
-      "pubDate": "Fri, 18 Dec 2026 13:33:17 +0000",
-      "date": "Fri, 18 Dec 2026 13:33:17 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "大Bench理论是对的",
-      "guid": "https://www.qbitai.com/?p=517972"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
-      "date": "Fri, 18 Dec 2026 11:30:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "guid": "https://openai.com/index/human-oversight-of-ai-research"
     }
   ]
 }
