@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T16:33:42.242Z",
+  "generatedAt": "2026-12-20T20:56:20.685Z",
   "lookbackHours": 24,
-  "totalItems": 15,
+  "totalItems": 22,
   "items": [
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-20T16:33:41.934Z",
-      "date": "2026-12-20T16:33:41.934Z",
+      "pubDate": "2026-12-20T20:56:20.171Z",
+      "date": "2026-12-20T20:56:20.171Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "HiveForensics-AI/knolo-core",
       "link": "https://github.com/HiveForensics-AI/knolo-core",
-      "pubDate": "2026-12-20T16:33:41.934Z",
-      "date": "2026-12-20T16:33:41.934Z",
+      "pubDate": "2026-12-20T20:56:20.171Z",
+      "date": "2026-12-20T20:56:20.171Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-20T16:33:41.934Z",
-      "date": "2026-12-20T16:33:41.934Z",
+      "pubDate": "2026-12-20T20:56:20.171Z",
+      "date": "2026-12-20T20:56:20.171Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "NVIDIA/physicsnemo",
       "link": "https://github.com/NVIDIA/physicsnemo",
-      "pubDate": "2026-12-20T16:33:41.934Z",
-      "date": "2026-12-20T16:33:41.934Z",
+      "pubDate": "2026-12-20T20:56:20.171Z",
+      "date": "2026-12-20T20:56:20.171Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,13 +50,112 @@
     {
       "title": "0x4m4/hexstrike-ai",
       "link": "https://github.com/0x4m4/hexstrike-ai",
-      "pubDate": "2026-12-20T16:33:41.934Z",
-      "date": "2026-12-20T16:33:41.934Z",
+      "pubDate": "2026-12-20T20:56:20.171Z",
+      "date": "2026-12-20T20:56:20.171Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.\nhttps://www.hexstrike.com/\n\n \n  \n \nHexStrike AI MCP Agents v6.0\n \n \nAI-Powered MCP Cybersecurity Automation Platform\n \n \n       \n \n \nAdvanced AI-powered penetration testing MCP framework wit",
       "guid": "https://github.com/0x4m4/hexstrike-ai"
+    },
+    {
+      "title": "Show HN: Two browser games designed by a 3-year-old and a 5-year-old",
+      "link": "https://claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi",
+      "pubDate": "Sun, 20 Dec 2026 19:55:02 +0000",
+      "date": "Sun, 20 Dec 2026 19:55:02 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "My 5-year-old has been mentioning video games for a few weeks. We're not getting a console, so I asked if he'd like to make his own game instead.\nWhat we did: \nHe wrote down how it should work on paper (admittedly, I was sneaking in some writing practice), then dictated his instructions to Claude. My 3-year-old did the same, minus the writing.\nThe results:\n- Save the Baubles: Elves steal baubles from a Christmas tree. You tap the elves and Santa zooms out of the tree to stop them.\n- Kick 'Em Mon",
+      "guid": "https://news.ycombinator.com/item?id=50980895"
+    },
+    {
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
+      "date": "Sun, 20 Dec 2026 19:52:05 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 45\n# Comments: 6",
+      "guid": "https://news.ycombinator.com/item?id=50980867"
+    },
+    {
+      "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+      "link": "https://motionscript.dev",
+      "pubDate": "Sun, 20 Dec 2026 19:30:58 +0000",
+      "date": "Sun, 20 Dec 2026 19:30:58 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Motionscript is an open source engine for building powerful 2D and 3D motion graphics while providing a visual editor for humans and agents alike to work on it.\nComments URL: https://news.ycombinator.com/item?id=50980645\nPoints: 5\n# Comments: 5",
+      "guid": "https://news.ycombinator.com/item?id=50980645"
+    },
+    {
+      "title": "Show HN: Aleph – A free, open-source outliner",
+      "link": "https://macedotavares.github.io/aleph/",
+      "pubDate": "Sun, 20 Dec 2026 19:23:58 +0000",
+      "date": "Sun, 20 Dec 2026 19:23:58 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi everyone. I've been working on this for roughly 9 months now. Aleph is streamlined like Workflowy, local-first and text-based like Obsidian, and has a very special tagging system like Tana. I've been using it myself and I'm quite happy. Also, excited about its future. I'd love to hear from anyone who tries it. Cheers!\nComments URL: https://news.ycombinator.com/item?id=50980567\nPoints: 4\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50980567"
+    },
+    {
+      "title": "Show HN: a plain text presentation/design/animation/simulation app",
+      "link": "https://github.com/Shabang-Systems/elucidate",
+      "pubDate": "Sun, 20 Dec 2026 19:16:55 +0000",
+      "date": "Sun, 20 Dec 2026 19:16:55 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hey HN!\nI irresponsibly spent much of NeurIPS and after making Elucidate, a presentation app, after being done with Apple Keynote.\nInstead of making sequential \"slides\", you make Figma style frames than you connect together.\nTo quickly make animations, a dedicated \"animation mode\" uses Skeuomorphic \"onion peels\" like an old-school Disney animator, so you can click and drag and the system will interpolate.\nYou can morph anything-into-anything, like Manim. HTML elements are also supported, with Fr",
+      "guid": "https://news.ycombinator.com/item?id=50980501"
+    },
+    {
+      "title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
+      "link": "https://github.com/pavelloca/taptrace",
+      "pubDate": "Sun, 20 Dec 2026 18:45:10 +0000",
+      "date": "Sun, 20 Dec 2026 18:45:10 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/pavelloca/taptrace\nComments URL: https://news.ycombinator.com/item?id=50980155\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50980155"
+    },
+    {
+      "title": "Show HN: Learn a language with comics and visual flashcards built from them",
+      "link": "https://typingg.app/",
+      "pubDate": "Sun, 20 Dec 2026 18:24:53 +0000",
+      "date": "Sun, 20 Dec 2026 18:24:53 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN,\nI started this with the thought that it's surprising big language apps don't use images that much to help you learn, and wanted to see if showing pictures would help here. Also, I wasn't able to force myself to do Anki, so this is my attempt to make it work :)\nHappy to hear any feedback!\nComments URL: https://news.ycombinator.com/item?id=50979925\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50979925"
+    },
+    {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "link": "https://luxir.org/",
+      "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
+      "date": "Sun, 20 Dec 2026 17:54:24 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://luxir.org/\nComments URL: https://news.ycombinator.com/item?id=50979538\nPoints: 47\n# Comments: 6",
+      "guid": "https://news.ycombinator.com/item?id=50979538"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "pubDate": "Sun, 20 Dec 2026 17:26:34 +0000",
+      "date": "Sun, 20 Dec 2026 17:26:34 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "guid": "https://techcrunch.com/?p=3201781"
     },
     {
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -70,37 +169,48 @@
       "guid": "https://techcrunch.com/?p=3201327"
     },
     {
-      "title": "Show HN: Playing Mozart with Claude",
-      "link": "https://kennygrant.github.io/mozart/index.html",
-      "pubDate": "Sun, 20 Dec 2026 15:45:01 +0000",
-      "date": "Sun, 20 Dec 2026 15:45:01 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Here are the results of trying to persuade Claude to transcribe a simple set of pieces by Mozart and play it with a bit of feeling. I chose 12 variations as it's a simple beginner set of variations which can still be played in interesting ways.\nThis page documents the process, along with a go app and/or python scripts for playing and annotating music with style directions. All the source content, musicxml, PDF scores, and generated style settings mp3 and midi performances are in the repo.  So tr",
-      "guid": "https://news.ycombinator.com/item?id=50978073"
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/518200.html",
+      "pubDate": "Sun, 20 Dec 2026 13:21:15 +0000",
+      "date": "Sun, 20 Dec 2026 13:21:15 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "模型与硬件的协同边界，正在被重新定义",
+      "guid": "https://www.qbitai.com/?p=518200"
     },
     {
-      "title": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
-      "link": "https://lilt.work",
-      "pubDate": "Sun, 20 Dec 2026 15:12:17 +0000",
-      "date": "Sun, 20 Dec 2026 15:12:17 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I've been building a self-hostable AI workspace with an internal app builder, agents, MCP/webhook support, and controls to address the Lethal Trifecta.\nhttps://lilt.work\nI've helped many friends and past colleagues use AI for their businesses. Nearly all of them have expressed concerns about security and privacy. So, I gave them a tool they could self-host.\nSelf-hosting, however, doesn't prevent agents from prompt injection. Lilt addresses this by deterministically requiring human approval for t",
-      "guid": "https://news.ycombinator.com/item?id=50977707"
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "link": "https://www.qbitai.com/2026/12/518186.html",
+      "pubDate": "Sun, 20 Dec 2026 13:10:09 +0000",
+      "date": "Sun, 20 Dec 2026 13:10:09 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "从算得更少转向硬件代价最小",
+      "guid": "https://www.qbitai.com/?p=518186"
     },
     {
-      "title": "Show HN: Supreme Lead – a starter pack for AI agents",
-      "link": "https://github.com/Techcatchers/Supreme-Lead",
-      "pubDate": "Sun, 20 Dec 2026 14:07:50 +0000",
-      "date": "Sun, 20 Dec 2026 14:07:50 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I've been coding over 1.5 decades now, and I've seen that every new project I've picked up, I have to either start from scratch or through some cookie cutter, which were outdated packages, inclusive of some security vulnerabilities introduced already. One package or one framework broke a lot of the pieces that were there in the cookie cutter.\nA lot of practices would change over time because the framework would have a newer version and newer way to do things better, and because of that the cooki",
-      "guid": "https://news.ycombinator.com/item?id=50977093"
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "link": "https://www.qbitai.com/2026/12/518072.html",
+      "pubDate": "Sun, 20 Dec 2026 12:53:41 +0000",
+      "date": "Sun, 20 Dec 2026 12:53:41 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "俄罗斯方块专治顶级AI",
+      "guid": "https://www.qbitai.com/?p=518072"
+    },
+    {
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "link": "https://www.qbitai.com/2026/12/518024.html",
+      "pubDate": "Sun, 20 Dec 2026 12:47:42 +0000",
+      "date": "Sun, 20 Dec 2026 12:47:42 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "guid": "https://www.qbitai.com/?p=518024"
     },
     {
       "title": "Block Anthropic traffic from your websites",
@@ -110,8 +220,19 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/LEXUGE/robotic\nComments URL: https://news.ycombinator.com/item?id=50976255\nPoints: 817\n# Comments: 363",
+      "contentSnippet": "Article URL: https://github.com/LEXUGE/robotic\nComments URL: https://news.ycombinator.com/item?id=50976255\nPoints: 1256\n# Comments: 531",
       "guid": "https://news.ycombinator.com/item?id=50976255"
+    },
+    {
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "link": "https://www.qbitai.com/2026/12/518027.html",
+      "pubDate": "Sun, 20 Dec 2026 09:23:58 +0000",
+      "date": "Sun, 20 Dec 2026 09:23:58 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "科学大模型正在突破人类感知极限",
+      "guid": "https://www.qbitai.com/?p=518027"
     },
     {
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
@@ -121,52 +242,8 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 336\n# Comments: 259",
+      "contentSnippet": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 366\n# Comments: 274",
       "guid": "https://news.ycombinator.com/item?id=50972208"
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
-      "date": "Sat, 19 Dec 2026 22:47:07 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 906\n# Comments: 407",
-      "guid": "https://news.ycombinator.com/item?id=50971112"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
-      "date": "Sat, 19 Dec 2026 20:43:28 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "guid": "https://techcrunch.com/?p=3201744"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "date": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "guid": "https://techcrunch.com/?p=3201736"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "link": "https://news.ycombinator.com/item?id=50968353",
-      "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
-      "date": "Sat, 19 Dec 2026 18:29:30 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\nI've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\nThe quality deteri",
-      "guid": "https://news.ycombinator.com/item?id=50968353"
     }
   ]
 }
