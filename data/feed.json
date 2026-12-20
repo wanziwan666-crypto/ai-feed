@@ -1,13 +1,35 @@
 {
-  "generatedAt": "2026-12-20T03:00:58.043Z",
+  "generatedAt": "2026-12-20T11:25:16.640Z",
   "lookbackHours": 24,
-  "totalItems": 13,
+  "totalItems": 18,
   "items": [
+    {
+      "title": "sickn33/agentic-awesome-skills",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "pubDate": "2026-12-20T11:25:16.129Z",
+      "date": "2026-12-20T11:25:16.129Z",
+      "source": "GitHub Trending · Daily",
+      "category": "projects",
+      "icon": "⭐",
+      "contentSnippet": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\nhttps://aaskills.tech/\n\nAgentic Awesome Skills | AI Skills & AAS Core\n \n\n  \n \n    \n    \n    \n  \n \n  \n \n    \n    \n    \n  \n\n \n     \n  \n\n \nAgentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull requ",
+      "guid": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "title": "HiveForensics-AI/knolo-core",
+      "link": "https://github.com/HiveForensics-AI/knolo-core",
+      "pubDate": "2026-12-20T11:25:16.129Z",
+      "date": "2026-12-20T11:25:16.129Z",
+      "source": "GitHub Trending · Daily",
+      "category": "projects",
+      "icon": "⭐",
+      "contentSnippet": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.\nhttps://knolo.org\n\nKnolo\n \n\n \nKnolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used.\n \nOne agent packs knowledge into a fil",
+      "guid": "https://github.com/HiveForensics-AI/knolo-core"
+    },
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-20T03:00:54.350Z",
-      "date": "2026-12-20T03:00:54.350Z",
+      "pubDate": "2026-12-20T11:25:16.129Z",
+      "date": "2026-12-20T11:25:16.129Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -15,43 +37,10 @@
       "guid": "https://github.com/mattpocock/skills"
     },
     {
-      "title": "shanraisshan/claude-code-best-practice",
-      "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-20T03:00:54.350Z",
-      "date": "2026-12-20T03:00:54.350Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "from vibe coding to agentic engineering - practice makes claude perfect\nhttps://linkedin.com/in/shanraisshan\n\nclaude-code-best-practice\n \nfrom vibe coding to agentic engineering - practice makes claude perfect\n \n \n \n      \n  = Agents ·  = Commands ·  = Skills\n \n \n  \n \n      \n \n \n Boris Cherny on X (tweet 1 · tweet 2 · tweet 3) \n \n\n \n\n  Tip\nVisit the How to Use section to take full advantage of this repo.\n \n \n🧠 CONCEPTS\n \n \n  \n  \n \n   Feature \n   Location \n   Description \n  \n \n  \n  \n  \n \n    Sub",
-      "guid": "https://github.com/shanraisshan/claude-code-best-practice"
-    },
-    {
-      "title": "unitycatalog/unitycatalog",
-      "link": "https://github.com/unitycatalog/unitycatalog",
-      "pubDate": "2026-12-20T03:00:54.350Z",
-      "date": "2026-12-20T03:00:54.350Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "Open, Multi-modal Catalog for Data & AI\nhttps://unitycatalog.io/\n \nUnity Catalog: Open, Multimodal Catalog for Data, AI & Context\n \nUnity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents.\n \n \n \nUnified catalog for data and AI - Govern, audit and secure tabular data, unstructured assets, agents, MCPs and AI assets with a single interface.\n \n \nUnity Ontology (prototype, coming in 1.0) - An open, governed context layer for AI agents and people—combi",
-      "guid": "https://github.com/unitycatalog/unitycatalog"
-    },
-    {
-      "title": "aquasecurity/trivy",
-      "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-20T03:00:54.350Z",
-      "date": "2026-12-20T03:00:54.350Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more\nhttps://trivy.dev\n\n \n  \n \n     \n \n \n📖 Documentation\n \n \nTrivy (pronunciation) is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues.\n \nTargets (what Trivy can scan):\n \n \n \nContainer Image\n \n \nFilesystem\n \n \nGit Repository (remote)\n \n \nVirtual Machine Image\n \n \nKubernetes\n \n \nScanners (what T",
-      "guid": "https://github.com/aquasecurity/trivy"
-    },
-    {
       "title": "NVIDIA/physicsnemo",
       "link": "https://github.com/NVIDIA/physicsnemo",
-      "pubDate": "2026-12-20T03:00:54.350Z",
-      "date": "2026-12-20T03:00:54.350Z",
+      "pubDate": "2026-12-20T11:25:16.129Z",
+      "date": "2026-12-20T11:25:16.129Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,37 +48,81 @@
       "guid": "https://github.com/NVIDIA/physicsnemo"
     },
     {
-      "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
-      "link": "https://github.com/odtboun/app-harness",
-      "pubDate": "Sun, 20 Dec 2026 00:07:45 +0000",
-      "date": "Sun, 20 Dec 2026 00:07:45 +0000",
-      "source": "Hacker News · Show HN",
+      "title": "0x4m4/hexstrike-ai",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "pubDate": "2026-12-20T11:25:16.129Z",
+      "date": "2026-12-20T11:25:16.129Z",
+      "source": "GitHub Trending · Daily",
       "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN!\nCoding agents already have a harness. I believe consumer AI apps are heading for a similar shape (Muse, Instinct, Grokbot, whatever the next one is), but they can't borrow a coding harness. They have different priorities, so I think mobile consumer apps need their own agents and harnesses.\nSo this is a harness for building agents and AI features for mobile apps.\nThis is a v1, so any feedback and recommendations are welcome. Please give it a go if you're building mobile apps and tell me wh",
-      "guid": "https://news.ycombinator.com/item?id=50971829"
+      "icon": "⭐",
+      "contentSnippet": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.\nhttps://www.hexstrike.com/\n\n \n  \n \nHexStrike AI MCP Agents v6.0\n \n \nAI-Powered MCP Cybersecurity Automation Platform\n \n \n       \n \n \nAdvanced AI-powered penetration testing MCP framework wit",
+      "guid": "https://github.com/0x4m4/hexstrike-ai"
     },
     {
-      "title": "Show HN: I asked 8 LLMs to draw the world one coordinate at a time",
-      "link": "https://douwe.com/projects/llm_mapping",
-      "pubDate": "Sat, 19 Dec 2026 23:54:19 +0000",
-      "date": "Sat, 19 Dec 2026 23:54:19 +0000",
+      "title": "Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)",
+      "link": "https://aimiracle.lushha21.workers.dev",
+      "pubDate": "Sun, 20 Dec 2026 08:43:45 +0000",
+      "date": "Sun, 20 Dec 2026 08:43:45 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://douwe.com/projects/llm_mapping\nComments URL: https://news.ycombinator.com/item?id=50971709\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50971709"
+      "contentSnippet": "Article URL: https://aimiracle.lushha21.workers.dev\nComments URL: https://news.ycombinator.com/item?id=50974743\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50974743"
     },
     {
-      "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
-      "link": "https://aiplandiff.com/",
-      "pubDate": "Sat, 19 Dec 2026 23:19:34 +0000",
-      "date": "Sat, 19 Dec 2026 23:19:34 +0000",
+      "title": "Show HN: MailClean – Open-source inbox cleaner that runs locally over IMAP",
+      "link": "https://www.mailclean.app",
+      "pubDate": "Sun, 20 Dec 2026 08:27:45 +0000",
+      "date": "Sun, 20 Dec 2026 08:27:45 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "AI Plan Diff compares ChatGPT, Claude and Gemini plans by monthly price, usage limits and included features. It also includes a token calculator to explore costs before upgrading.\nComments URL: https://news.ycombinator.com/item?id=50971364\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50971364"
+      "contentSnippet": "Article URL: https://www.mailclean.app\nComments URL: https://news.ycombinator.com/item?id=50974659\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50974659"
+    },
+    {
+      "title": "Show HN: Priority and source tagging for long-running LLM agents",
+      "link": "https://github.com/Rob-Rogers/priority-source-tagging",
+      "pubDate": "Sun, 20 Dec 2026 08:23:49 +0000",
+      "date": "Sun, 20 Dec 2026 08:23:49 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/Rob-Rogers/priority-source-tagging\nComments URL: https://news.ycombinator.com/item?id=50974631\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50974631"
+    },
+    {
+      "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
+      "link": "https://github.com/xibe-ai/xibe",
+      "pubDate": "Sun, 20 Dec 2026 06:11:45 +0000",
+      "date": "Sun, 20 Dec 2026 06:11:45 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN! Xibe is an open-source coding agent written in C++.\nIt focuses on speed and minimal resource usage: 47ms startup, 21MB idle RAM and a 23MB disk footprint in our benchmarks.\nIt supports multiple model providers, tools, subagents, planning, code editing, persistent memory, MCP and sandboxing.\nWebsite: https://xibe.ai\nGitHub: https://github.com/xibe-ai/xibe\nBenchmarks: https://xibe.ai/benchmarks/\nFeedback is welcome!\nComments URL: https://news.ycombinator.com/item?id=50973935\nPoints: 1\n# Com",
+      "guid": "https://news.ycombinator.com/item?id=50973935"
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "pubDate": "Sun, 20 Dec 2026 00:59:15 +0000",
+      "date": "Sun, 20 Dec 2026 00:59:15 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 273\n# Comments: 222",
+      "guid": "https://news.ycombinator.com/item?id=50972208"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
+      "date": "Sat, 19 Dec 2026 22:47:07 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 798\n# Comments: 368",
+      "guid": "https://news.ycombinator.com/item?id=50971112"
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -114,6 +147,28 @@
       "guid": "https://techcrunch.com/?p=3201736"
     },
     {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "link": "https://news.ycombinator.com/item?id=50968353",
+      "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
+      "date": "Sat, 19 Dec 2026 18:29:30 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\nI've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\nThe quality deteri",
+      "guid": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "link": "https://github.com/the-shop/mitnc",
+      "pubDate": "Sat, 19 Dec 2026 16:14:51 +0000",
+      "date": "Sat, 19 Dec 2026 16:14:51 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 1936\n# Comments: 450",
+      "guid": "https://news.ycombinator.com/item?id=50966598"
+    },
+    {
       "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
       "link": "https://www.qbitai.com/2026/12/518011.html",
       "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
@@ -136,15 +191,15 @@
       "guid": "https://www.qbitai.com/?p=518009"
     },
     {
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "link": "https://www.qbitai.com/2026/12/517999.html",
-      "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
-      "date": "Sat, 19 Dec 2026 07:39:59 +0000",
-      "source": "量子位",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
+      "date": "Sat, 19 Dec 2026 14:06:24 +0000",
+      "source": "Hacker News · Front Page",
       "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "",
-      "guid": "https://www.qbitai.com/?p=517999"
+      "icon": "🧵",
+      "contentSnippet": "See also https://twitter.com/ylecun/status/2134295429923676256\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 2489\n# Comments: 843",
+      "guid": "https://news.ycombinator.com/item?id=50965083"
     }
   ]
 }
