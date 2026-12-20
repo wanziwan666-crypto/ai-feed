@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T11:25:16.640Z",
+  "generatedAt": "2026-12-20T16:33:42.242Z",
   "lookbackHours": 24,
-  "totalItems": 18,
+  "totalItems": 15,
   "items": [
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-20T11:25:16.129Z",
-      "date": "2026-12-20T11:25:16.129Z",
+      "pubDate": "2026-12-20T16:33:41.934Z",
+      "date": "2026-12-20T16:33:41.934Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "HiveForensics-AI/knolo-core",
       "link": "https://github.com/HiveForensics-AI/knolo-core",
-      "pubDate": "2026-12-20T11:25:16.129Z",
-      "date": "2026-12-20T11:25:16.129Z",
+      "pubDate": "2026-12-20T16:33:41.934Z",
+      "date": "2026-12-20T16:33:41.934Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-20T11:25:16.129Z",
-      "date": "2026-12-20T11:25:16.129Z",
+      "pubDate": "2026-12-20T16:33:41.934Z",
+      "date": "2026-12-20T16:33:41.934Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "NVIDIA/physicsnemo",
       "link": "https://github.com/NVIDIA/physicsnemo",
-      "pubDate": "2026-12-20T11:25:16.129Z",
-      "date": "2026-12-20T11:25:16.129Z",
+      "pubDate": "2026-12-20T16:33:41.934Z",
+      "date": "2026-12-20T16:33:41.934Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "0x4m4/hexstrike-ai",
       "link": "https://github.com/0x4m4/hexstrike-ai",
-      "pubDate": "2026-12-20T11:25:16.129Z",
-      "date": "2026-12-20T11:25:16.129Z",
+      "pubDate": "2026-12-20T16:33:41.934Z",
+      "date": "2026-12-20T16:33:41.934Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,48 +59,59 @@
       "guid": "https://github.com/0x4m4/hexstrike-ai"
     },
     {
-      "title": "Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)",
-      "link": "https://aimiracle.lushha21.workers.dev",
-      "pubDate": "Sun, 20 Dec 2026 08:43:45 +0000",
-      "date": "Sun, 20 Dec 2026 08:43:45 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://aimiracle.lushha21.workers.dev\nComments URL: https://news.ycombinator.com/item?id=50974743\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50974743"
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
+      "date": "Sun, 20 Dec 2026 16:10:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "guid": "https://techcrunch.com/?p=3201327"
     },
     {
-      "title": "Show HN: MailClean – Open-source inbox cleaner that runs locally over IMAP",
-      "link": "https://www.mailclean.app",
-      "pubDate": "Sun, 20 Dec 2026 08:27:45 +0000",
-      "date": "Sun, 20 Dec 2026 08:27:45 +0000",
+      "title": "Show HN: Playing Mozart with Claude",
+      "link": "https://kennygrant.github.io/mozart/index.html",
+      "pubDate": "Sun, 20 Dec 2026 15:45:01 +0000",
+      "date": "Sun, 20 Dec 2026 15:45:01 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://www.mailclean.app\nComments URL: https://news.ycombinator.com/item?id=50974659\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50974659"
+      "contentSnippet": "Here are the results of trying to persuade Claude to transcribe a simple set of pieces by Mozart and play it with a bit of feeling. I chose 12 variations as it's a simple beginner set of variations which can still be played in interesting ways.\nThis page documents the process, along with a go app and/or python scripts for playing and annotating music with style directions. All the source content, musicxml, PDF scores, and generated style settings mp3 and midi performances are in the repo.  So tr",
+      "guid": "https://news.ycombinator.com/item?id=50978073"
     },
     {
-      "title": "Show HN: Priority and source tagging for long-running LLM agents",
-      "link": "https://github.com/Rob-Rogers/priority-source-tagging",
-      "pubDate": "Sun, 20 Dec 2026 08:23:49 +0000",
-      "date": "Sun, 20 Dec 2026 08:23:49 +0000",
+      "title": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
+      "link": "https://lilt.work",
+      "pubDate": "Sun, 20 Dec 2026 15:12:17 +0000",
+      "date": "Sun, 20 Dec 2026 15:12:17 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Rob-Rogers/priority-source-tagging\nComments URL: https://news.ycombinator.com/item?id=50974631\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50974631"
+      "contentSnippet": "I've been building a self-hostable AI workspace with an internal app builder, agents, MCP/webhook support, and controls to address the Lethal Trifecta.\nhttps://lilt.work\nI've helped many friends and past colleagues use AI for their businesses. Nearly all of them have expressed concerns about security and privacy. So, I gave them a tool they could self-host.\nSelf-hosting, however, doesn't prevent agents from prompt injection. Lilt addresses this by deterministically requiring human approval for t",
+      "guid": "https://news.ycombinator.com/item?id=50977707"
     },
     {
-      "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
-      "link": "https://github.com/xibe-ai/xibe",
-      "pubDate": "Sun, 20 Dec 2026 06:11:45 +0000",
-      "date": "Sun, 20 Dec 2026 06:11:45 +0000",
+      "title": "Show HN: Supreme Lead – a starter pack for AI agents",
+      "link": "https://github.com/Techcatchers/Supreme-Lead",
+      "pubDate": "Sun, 20 Dec 2026 14:07:50 +0000",
+      "date": "Sun, 20 Dec 2026 14:07:50 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Hi HN! Xibe is an open-source coding agent written in C++.\nIt focuses on speed and minimal resource usage: 47ms startup, 21MB idle RAM and a 23MB disk footprint in our benchmarks.\nIt supports multiple model providers, tools, subagents, planning, code editing, persistent memory, MCP and sandboxing.\nWebsite: https://xibe.ai\nGitHub: https://github.com/xibe-ai/xibe\nBenchmarks: https://xibe.ai/benchmarks/\nFeedback is welcome!\nComments URL: https://news.ycombinator.com/item?id=50973935\nPoints: 1\n# Com",
-      "guid": "https://news.ycombinator.com/item?id=50973935"
+      "contentSnippet": "I've been coding over 1.5 decades now, and I've seen that every new project I've picked up, I have to either start from scratch or through some cookie cutter, which were outdated packages, inclusive of some security vulnerabilities introduced already. One package or one framework broke a lot of the pieces that were there in the cookie cutter.\nA lot of practices would change over time because the framework would have a newer version and newer way to do things better, and because of that the cooki",
+      "guid": "https://news.ycombinator.com/item?id=50977093"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic",
+      "pubDate": "Sun, 20 Dec 2026 12:37:23 +0000",
+      "date": "Sun, 20 Dec 2026 12:37:23 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/LEXUGE/robotic\nComments URL: https://news.ycombinator.com/item?id=50976255\nPoints: 817\n# Comments: 363",
+      "guid": "https://news.ycombinator.com/item?id=50976255"
     },
     {
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
@@ -110,7 +121,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 273\n# Comments: 222",
+      "contentSnippet": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 336\n# Comments: 259",
       "guid": "https://news.ycombinator.com/item?id=50972208"
     },
     {
@@ -121,7 +132,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 798\n# Comments: 368",
+      "contentSnippet": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 906\n# Comments: 407",
       "guid": "https://news.ycombinator.com/item?id=50971112"
     },
     {
@@ -156,50 +167,6 @@
       "icon": "🧵",
       "contentSnippet": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\nI've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\nThe quality deteri",
       "guid": "https://news.ycombinator.com/item?id=50968353"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "link": "https://github.com/the-shop/mitnc",
-      "pubDate": "Sat, 19 Dec 2026 16:14:51 +0000",
-      "date": "Sat, 19 Dec 2026 16:14:51 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 1936\n# Comments: 450",
-      "guid": "https://news.ycombinator.com/item?id=50966598"
-    },
-    {
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "link": "https://www.qbitai.com/2026/12/518011.html",
-      "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
-      "date": "Sat, 19 Dec 2026 15:59:08 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "想成为死前发财的游戏界梵高。",
-      "guid": "https://www.qbitai.com/?p=518011"
-    },
-    {
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "link": "https://www.qbitai.com/2026/12/518009.html",
-      "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
-      "date": "Sat, 19 Dec 2026 15:56:44 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "没拍到的东西，也能被AI猜出来了！",
-      "guid": "https://www.qbitai.com/?p=518009"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
-      "date": "Sat, 19 Dec 2026 14:06:24 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "See also https://twitter.com/ylecun/status/2134295429923676256\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 2489\n# Comments: 843",
-      "guid": "https://news.ycombinator.com/item?id=50965083"
     }
   ]
 }
