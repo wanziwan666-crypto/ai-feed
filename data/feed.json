@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T02:56:49.562Z",
+  "generatedAt": "2026-12-20T03:00:58.043Z",
   "lookbackHours": 24,
-  "totalItems": 20,
+  "totalItems": 13,
   "items": [
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-20T02:56:49.279Z",
-      "date": "2026-12-20T02:56:49.279Z",
+      "pubDate": "2026-12-20T03:00:54.350Z",
+      "date": "2026-12-20T03:00:54.350Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pubDate": "2026-12-20T02:56:49.279Z",
-      "date": "2026-12-20T02:56:49.279Z",
+      "pubDate": "2026-12-20T03:00:54.350Z",
+      "date": "2026-12-20T03:00:54.350Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "unitycatalog/unitycatalog",
       "link": "https://github.com/unitycatalog/unitycatalog",
-      "pubDate": "2026-12-20T02:56:49.279Z",
-      "date": "2026-12-20T02:56:49.279Z",
+      "pubDate": "2026-12-20T03:00:54.350Z",
+      "date": "2026-12-20T03:00:54.350Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
-      "pubDate": "2026-12-20T02:56:49.279Z",
-      "date": "2026-12-20T02:56:49.279Z",
+      "pubDate": "2026-12-20T03:00:54.350Z",
+      "date": "2026-12-20T03:00:54.350Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,24 +50,13 @@
     {
       "title": "NVIDIA/physicsnemo",
       "link": "https://github.com/NVIDIA/physicsnemo",
-      "pubDate": "2026-12-20T02:56:49.279Z",
-      "date": "2026-12-20T02:56:49.279Z",
+      "pubDate": "2026-12-20T03:00:54.350Z",
+      "date": "2026-12-20T03:00:54.350Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models\nhttps://developer.nvidia.com/physicsnemo\n\nNVIDIA PhysicsNeMo\n \n Build, train, and scale physics AI models with PyTorch. \n \n \n  \n  \n  \n  \n  \n  \n \n Documentation · Examples · Models · Blog · Discussions · Contributing \n \n \nNVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for sci",
       "guid": "https://github.com/NVIDIA/physicsnemo"
-    },
-    {
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-      "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "pubDate": "Sun, 20 Dec 2026 01:22:26 +0000",
-      "date": "Sun, 20 Dec 2026 01:22:26 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\nComments URL: https://news.ycombinator.com/item?id=50972351\nPoints: 69\n# Comments: 18",
-      "guid": "https://news.ycombinator.com/item?id=50972351"
     },
     {
       "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
@@ -103,17 +92,6 @@
       "guid": "https://news.ycombinator.com/item?id=50971364"
     },
     {
-      "title": "Don't pay Claude API rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
-      "date": "Sat, 19 Dec 2026 22:47:07 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 473\n# Comments: 224",
-      "guid": "https://news.ycombinator.com/item?id=50971112"
-    },
-    {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
@@ -136,50 +114,6 @@
       "guid": "https://techcrunch.com/?p=3201736"
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "link": "https://news.ycombinator.com/item?id=50968353",
-      "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
-      "date": "Sat, 19 Dec 2026 18:29:30 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\nI've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\nThe quality deteri",
-      "guid": "https://news.ycombinator.com/item?id=50968353"
-    },
-    {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "pubDate": "Sat, 19 Dec 2026 17:41:33 +0000",
-      "date": "Sat, 19 Dec 2026 17:41:33 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy\nComments URL: https://news.ycombinator.com/item?id=50967788\nPoints: 71\n# Comments: 8",
-      "guid": "https://news.ycombinator.com/item?id=50967788"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "link": "https://github.com/the-shop/mitnc",
-      "pubDate": "Sat, 19 Dec 2026 16:14:51 +0000",
-      "date": "Sat, 19 Dec 2026 16:14:51 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 1715\n# Comments: 411",
-      "guid": "https://news.ycombinator.com/item?id=50966598"
-    },
-    {
-      "title": "Linux in the Land of LLMs [video]",
-      "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "pubDate": "Sat, 19 Dec 2026 16:08:32 +0000",
-      "date": "Sat, 19 Dec 2026 16:08:32 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c\nComments URL: https://news.ycombinator.com/item?id=50966500\nPoints: 70\n# Comments: 8",
-      "guid": "https://news.ycombinator.com/item?id=50966500"
-    },
-    {
       "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
       "link": "https://www.qbitai.com/2026/12/518011.html",
       "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
@@ -200,17 +134,6 @@
       "icon": "🗞️",
       "contentSnippet": "没拍到的东西，也能被AI猜出来了！",
       "guid": "https://www.qbitai.com/?p=518009"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
-      "date": "Sat, 19 Dec 2026 14:06:24 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "https://twitter.com/ylecun/status/2134295429923676256\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 2091\n# Comments: 731",
-      "guid": "https://news.ycombinator.com/item?id=50965083"
     },
     {
       "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
