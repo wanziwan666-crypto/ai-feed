@@ -1,24 +1,13 @@
 {
-  "generatedAt": "2026-12-21T03:59:20.420Z",
+  "generatedAt": "2026-12-21T13:52:40.437Z",
   "lookbackHours": 24,
-  "totalItems": 25,
+  "totalItems": 23,
   "items": [
-    {
-      "title": "sickn33/agentic-awesome-skills",
-      "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-21T03:43:28.627Z",
-      "date": "2026-12-21T03:43:28.627Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\nhttps://aaskills.tech/\n\nAgentic Awesome Skills | AI Skills & AAS Core\n \n\n  \n \n    \n    \n    \n  \n \n  \n \n    \n    \n    \n  \n\n \n     \n  \n\n \nAgentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull requ",
-      "guid": "https://github.com/sickn33/agentic-awesome-skills"
-    },
     {
       "title": "HiveForensics-AI/knolo-core",
       "link": "https://github.com/HiveForensics-AI/knolo-core",
-      "pubDate": "2026-12-21T03:43:28.627Z",
-      "date": "2026-12-21T03:43:28.627Z",
+      "pubDate": "2026-12-21T13:52:40.027Z",
+      "date": "2026-12-21T13:52:40.027Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -26,81 +15,125 @@
       "guid": "https://github.com/HiveForensics-AI/knolo-core"
     },
     {
-      "title": "mattpocock/skills",
-      "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-21T03:43:28.627Z",
-      "date": "2026-12-21T03:43:28.627Z",
+      "title": "sickn33/agentic-awesome-skills",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "pubDate": "2026-12-21T13:52:40.027Z",
+      "date": "2026-12-21T13:52:40.027Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
-      "contentSnippet": "Skills for Real Engineers. Straight from my .agents directory.\nhttps://aihero.dev/skills\n\n  \n  \n \n    \n    \n    \n  \n  \n \nSkills For Real Engineers\n \n\n \nMy agent skills that I use every day to do real engineering - not vibe coding.\n \nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n \nThese skills are designed to be small, easy to adapt, and ",
-      "guid": "https://github.com/mattpocock/skills"
+      "contentSnippet": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\nhttps://aaskills.tech/\n\nAgentic Awesome Skills | AI Skills & AAS Core\n \n\n  \n \n  \n \n  \n\n \n  \n \n  \n \n  \n\n \n     \n  \n\n \nAgentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a d",
+      "guid": "https://github.com/sickn33/agentic-awesome-skills"
     },
     {
-      "title": "NVIDIA/physicsnemo",
-      "link": "https://github.com/NVIDIA/physicsnemo",
-      "pubDate": "2026-12-21T03:43:28.627Z",
-      "date": "2026-12-21T03:43:28.627Z",
+      "title": "google-research/harness2",
+      "link": "https://github.com/google-research/harness2",
+      "pubDate": "2026-12-21T13:52:40.027Z",
+      "date": "2026-12-21T13:52:40.027Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
-      "contentSnippet": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models\nhttps://developer.nvidia.com/physicsnemo\n\nNVIDIA PhysicsNeMo\n \n Build, train, and scale physics AI models with PyTorch. \n \n \n  \n  \n  \n  \n  \n  \n \n Documentation · Examples · Models · Blog · Discussions · Contributing \n \n \nNVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for sci",
-      "guid": "https://github.com/NVIDIA/physicsnemo"
+      "contentSnippet": "Recursive Agent Harnessing for an Open World \n \n     \n \n    \n \nA harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.\n \nHarness² is a plug-and-play framework for recursive agent harnessing in an open world, where agents encounter tasks unseen during harness design. It connects two levels of recursion while keeping model weights fixed:\n \n \n \nTask-level recursion refine",
+      "guid": "https://github.com/google-research/harness2"
     },
     {
-      "title": "0x4m4/hexstrike-ai",
-      "link": "https://github.com/0x4m4/hexstrike-ai",
-      "pubDate": "2026-12-21T03:43:28.627Z",
-      "date": "2026-12-21T03:43:28.627Z",
+      "title": "SnailSploit/Claude-Red",
+      "link": "https://github.com/SnailSploit/Claude-Red",
+      "pubDate": "2026-12-21T13:52:40.027Z",
+      "date": "2026-12-21T13:52:40.027Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
-      "contentSnippet": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.\nhttps://www.hexstrike.com/\n\n \n  \n \nHexStrike AI MCP Agents v6.0\n \n \nAI-Powered MCP Cybersecurity Automation Platform\n \n \n       \n \n \nAdvanced AI-powered penetration testing MCP framework wit",
-      "guid": "https://github.com/0x4m4/hexstrike-ai"
+      "contentSnippet": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.\n\n\n \n \n \nclaude-red\n \n \nOffensive security skills for Claude — drop-in SKILL.md files that turn Claude into a context-aware red team operator.\n \n \n     \n \n \nOverview • Quickstart • Categories • Skill Index • Roadmap • C",
+      "guid": "https://github.com/SnailSploit/Claude-Red"
     },
     {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "pubDate": "Mon, 21 Dec 2026 01:58:31 +0000",
-      "date": "Mon, 21 Dec 2026 01:58:31 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nComments URL: https://news.ycombinator.com/item?id=50984235\nPoints: 10\n# Comments: 3",
-      "guid": "https://news.ycombinator.com/item?id=50984235"
+      "title": "debpalash/VoiceStudio",
+      "link": "https://github.com/debpalash/VoiceStudio",
+      "pubDate": "2026-12-21T13:52:40.027Z",
+      "date": "2026-12-21T13:52:40.027Z",
+      "source": "GitHub Trending · Daily",
+      "category": "projects",
+      "icon": "⭐",
+      "contentSnippet": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.\nhttps://voicestudio.sh\n\n \n \n VoiceStudio\n \n \n  \n \n \nAI voice studio. On your device.\n \n \nClone, design, dub, dictate, transcribe and narrate in 646 languages.\n \n \nRuns on your laptop, desktop, servers, phone, tablets and more\n \n \n Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud \n \n  \n  \n \n 🇬",
+      "guid": "https://github.com/debpalash/VoiceStudio"
     },
     {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "pubDate": "Mon, 21 Dec 2026 01:45:19 +0000",
-      "date": "Mon, 21 Dec 2026 01:45:19 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\nComments URL: https://news.ycombinator.com/item?id=50984133\nPoints: 54\n# Comments: 14",
-      "guid": "https://news.ycombinator.com/item?id=50984133"
-    },
-    {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "pubDate": "Mon, 21 Dec 2026 01:30:52 +0000",
-      "date": "Mon, 21 Dec 2026 01:30:52 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\nComments URL: https://news.ycombinator.com/item?id=50984048\nPoints: 88\n# Comments: 16",
-      "guid": "https://news.ycombinator.com/item?id=50984048"
-    },
-    {
-      "title": "Show HN: Garmin Wireless Music Sync (a.k.a. 'MinAmp)",
-      "link": "https://github.com/jdechko/gwms",
-      "pubDate": "Mon, 21 Dec 2026 01:03:00 +0000",
-      "date": "Mon, 21 Dec 2026 01:03:00 +0000",
+      "title": "Show HN: Test vectors for one-time, action-bound approval of AI agent actions",
+      "link": "https://github.com/nimadflow/agent-control-kit",
+      "pubDate": "Mon, 21 Dec 2026 13:16:37 +0000",
+      "date": "Mon, 21 Dec 2026 13:16:37 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Garmin Wireless Music Sync (aka ‘MinAmp) is something I created to address a gap in my computing setup. I’m an Apple Music subscriber, and I would always have to jump through a bunch of hoops to get my music onto my watch, which doesn’t support Apple Music natively. I fired up Claude with a small exploratory prompt and over about a day, we developed it into ‘MinAmp.\nNOTE: This application does NOT remove DRM from any of your Apple Music files, but if you have regular mp3 or m4a files, it will wo",
-      "guid": "https://news.ycombinator.com/item?id=50983836"
+      "contentSnippet": "Article URL: https://github.com/nimadflow/agent-control-kit\nComments URL: https://news.ycombinator.com/item?id=50990165\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50990165"
+    },
+    {
+      "title": "Show HN: Shelf – Lend and borrow physical books with friends (open source)",
+      "link": "https://github.com/shimondotcom/shelf",
+      "pubDate": "Mon, 21 Dec 2026 12:53:40 +0000",
+      "date": "Mon, 21 Dec 2026 12:53:40 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/shimondotcom/shelf\nComments URL: https://news.ycombinator.com/item?id=50989932\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50989932"
+    },
+    {
+      "title": "Show HN: Artificial Deficiency",
+      "link": "https://www.artificialdeficiency.com/en",
+      "pubDate": "Mon, 21 Dec 2026 12:34:23 +0000",
+      "date": "Mon, 21 Dec 2026 12:34:23 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I built a satirical news site about AI that runs with no humans in the loop, written and published entirely by an agentic editorial staff.\nTwice a day it collects the AI news, picks the top stories and builds a factual brief for each one, with quotes checked against the original sources.\nThen one of two personas writes the article in seven languages: SKYNET, a cynic who reads every story as a threat assessment for humanity, or WOPR, a hyperactive gamer who has already simulated every stor",
+      "guid": "https://news.ycombinator.com/item?id=50989724"
+    },
+    {
+      "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+      "link": "https://github.com/NoyceDev/noyce",
+      "pubDate": "Mon, 21 Dec 2026 12:26:22 +0000",
+      "date": "Mon, 21 Dec 2026 12:26:22 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, Noyce is an open-source Apache-2.0 app for Windows, macOS and Linux that allows you to consolidate your multiple agents under one roof so they can continue each other's chat, including automatic switch once a limit is reached and the best part is that it needs no account to start.\nBuilt it by directing coding agents because once I got my hands on 3 different providers all I wanted was one app to use them with all their features like browser control and remote sessions, especially since An",
+      "guid": "https://news.ycombinator.com/item?id=50989640"
+    },
+    {
+      "title": "Show HN: Open-source RTS game Beyond All Reason running in the browser",
+      "link": "https://bar.snowtarn.dev/replays",
+      "pubDate": "Mon, 21 Dec 2026 12:12:38 +0000",
+      "date": "Mon, 21 Dec 2026 12:12:38 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I have the open source RTS game Beyond All Reason running in the browser via WebAssembly (https://www.beyondallreason.info, I am not affiliated with the project).\nMy initial goal was just to have the game run on Mac, but now it also runs on phones. On fast WiFi the game can be played in ~30 seconds from page load.\nAs a bonus, replays can be simulated ahead of time to get interactive replays with a timeline slider. This is much less resource intensive than running the full game, so phones can spe",
+      "guid": "https://news.ycombinator.com/item?id=50989471"
+    },
+    {
+      "title": "Show HN: Bench Ghost – Tracking which benchmarks LLM launches leave out",
+      "link": "https://bench-ghost.yonkshi.com/",
+      "pubDate": "Mon, 21 Dec 2026 11:16:04 +0000",
+      "date": "Mon, 21 Dec 2026 11:16:04 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://bench-ghost.yonkshi.com/\nComments URL: https://news.ycombinator.com/item?id=50988989\nPoints: 4\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=50988989"
+    },
+    {
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "pubDate": "Mon, 21 Dec 2026 09:32:34 +0000",
+      "date": "Mon, 21 Dec 2026 09:32:34 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739\nComments URL: https://news.ycombinator.com/item?id=50988103\nPoints: 645\n# Comments: 259",
+      "guid": "https://news.ycombinator.com/item?id=50988103"
     },
     {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -114,37 +147,15 @@
       "guid": "https://techcrunch.com/?p=3201732"
     },
     {
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "pubDate": "Mon, 21 Dec 2026 00:50:08 +0000",
-      "date": "Mon, 21 Dec 2026 00:50:08 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667\nComments URL: https://news.ycombinator.com/item?id=50983734\nPoints: 180\n# Comments: 112",
-      "guid": "https://news.ycombinator.com/item?id=50983734"
-    },
-    {
-      "title": "Show HN: I built an HTML tool that decodes HN comment history",
-      "link": "https://abixb.github.io/hindsight/",
-      "pubDate": "Mon, 21 Dec 2026 00:43:56 +0000",
-      "date": "Mon, 21 Dec 2026 00:43:56 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hello HN,\nThis place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0].\nAnyway, I finally put together a project that I've been ideating for a long time, and it's called \"Hindsight: Everything you've said on Hacker News.\" This tool pulls all your comments, and then builds a prompt that you",
-      "guid": "https://news.ycombinator.com/item?id=50983680"
-    },
-    {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "pubDate": "Mon, 21 Dec 2026 00:41:17 +0000",
-      "date": "Mon, 21 Dec 2026 00:41:17 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails\nComments URL: https://news.ycombinator.com/item?id=50983657\nPoints: 112\n# Comments: 28",
-      "guid": "https://news.ycombinator.com/item?id=50983657"
+      "title": "I Never Sent Students to the Office. Now, I Am the Office.",
+      "link": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office",
+      "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "source": "EdSurge · Education Tech",
+      "category": "ai-education",
+      "icon": "📚",
+      "contentSnippet": "Assistant principals can provide crucial connection, not just correction, for students with disruptive behavior.",
+      "guid": "post-guid-5a55abA5"
     },
     {
       "title": "Goodbye, Anthropic",
@@ -154,8 +165,30 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 228\n# Comments: 111",
+      "contentSnippet": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 1563\n# Comments: 787",
       "guid": "https://news.ycombinator.com/item?id=50983207"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "pubDate": "Sun, 20 Dec 2026 23:00:07 +0000",
+      "date": "Sun, 20 Dec 2026 23:00:07 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "https://www.reuters.com/business/openai-halts-ai-experiment-...\nComments URL: https://news.ycombinator.com/item?id=50982847\nPoints: 438\n# Comments: 452",
+      "guid": "https://news.ycombinator.com/item?id=50982847"
+    },
+    {
+      "title": "When AI Feels Human",
+      "link": "https://www.teachthought.com/technology/teach-students-when-ai-feels-human/",
+      "pubDate": "Sun, 20 Dec 2026 21:49:30 +0000",
+      "date": "Sun, 20 Dec 2026 21:49:30 +0000",
+      "source": "TeachThought",
+      "category": "ai-education",
+      "icon": "🧭",
+      "contentSnippet": "Before students can understand anthropomorphism in AI, they first need to recognize it in the world around them.",
+      "guid": "https://www.teachthought.com/?p=109644"
     },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -187,19 +220,8 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 529\n# Comments: 162",
+      "contentSnippet": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 815\n# Comments: 217",
       "guid": "https://news.ycombinator.com/item?id=50980867"
-    },
-    {
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "link": "https://luxir.org/",
-      "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
-      "date": "Sun, 20 Dec 2026 17:54:24 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://luxir.org/\nComments URL: https://news.ycombinator.com/item?id=50979538\nPoints: 119\n# Comments: 19",
-      "guid": "https://news.ycombinator.com/item?id=50979538"
     },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -224,59 +246,15 @@
       "guid": "https://techcrunch.com/?p=3201327"
     },
     {
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/518200.html",
-      "pubDate": "Sun, 20 Dec 2026 13:21:15 +0000",
-      "date": "Sun, 20 Dec 2026 13:21:15 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "模型与硬件的协同边界，正在被重新定义",
-      "guid": "https://www.qbitai.com/?p=518200"
-    },
-    {
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "link": "https://www.qbitai.com/2026/12/518186.html",
-      "pubDate": "Sun, 20 Dec 2026 13:10:09 +0000",
-      "date": "Sun, 20 Dec 2026 13:10:09 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "从算得更少转向硬件代价最小",
-      "guid": "https://www.qbitai.com/?p=518186"
-    },
-    {
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-      "link": "https://www.qbitai.com/2026/12/518072.html",
-      "pubDate": "Sun, 20 Dec 2026 12:53:41 +0000",
-      "date": "Sun, 20 Dec 2026 12:53:41 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "俄罗斯方块专治顶级AI",
-      "guid": "https://www.qbitai.com/?p=518072"
-    },
-    {
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "link": "https://www.qbitai.com/2026/12/518024.html",
-      "pubDate": "Sun, 20 Dec 2026 12:47:42 +0000",
-      "date": "Sun, 20 Dec 2026 12:47:42 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-      "guid": "https://www.qbitai.com/?p=518024"
-    },
-    {
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "link": "https://www.qbitai.com/2026/12/518027.html",
-      "pubDate": "Sun, 20 Dec 2026 09:23:58 +0000",
-      "date": "Sun, 20 Dec 2026 09:23:58 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "科学大模型正在突破人类感知极限",
-      "guid": "https://www.qbitai.com/?p=518027"
+      "title": "SEO MCP by Screpy",
+      "link": "https://www.producthunt.com/products/screpy",
+      "pubDate": "2026-12-20T14:19:48.000Z",
+      "date": "2026-12-20T14:19:48.000Z",
+      "source": "Product Hunt · AI",
+      "category": "new-tools",
+      "icon": "🆕",
+      "contentSnippet": "Discussion\n            |\n            Link",
+      "guid": "https://www.producthunt.com/products/screpy"
     }
   ]
 }
