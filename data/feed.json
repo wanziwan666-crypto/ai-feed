@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T03:16:31.888Z",
+  "generatedAt": "2026-12-21T03:59:20.420Z",
   "lookbackHours": 24,
   "totalItems": 25,
   "items": [
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-21T03:16:31.628Z",
-      "date": "2026-12-21T03:16:31.628Z",
+      "pubDate": "2026-12-21T03:43:28.627Z",
+      "date": "2026-12-21T03:43:28.627Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "HiveForensics-AI/knolo-core",
       "link": "https://github.com/HiveForensics-AI/knolo-core",
-      "pubDate": "2026-12-21T03:16:31.628Z",
-      "date": "2026-12-21T03:16:31.628Z",
+      "pubDate": "2026-12-21T03:43:28.627Z",
+      "date": "2026-12-21T03:43:28.627Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-21T03:16:31.628Z",
-      "date": "2026-12-21T03:16:31.628Z",
+      "pubDate": "2026-12-21T03:43:28.627Z",
+      "date": "2026-12-21T03:43:28.627Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "NVIDIA/physicsnemo",
       "link": "https://github.com/NVIDIA/physicsnemo",
-      "pubDate": "2026-12-21T03:16:31.628Z",
-      "date": "2026-12-21T03:16:31.628Z",
+      "pubDate": "2026-12-21T03:43:28.627Z",
+      "date": "2026-12-21T03:43:28.627Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "0x4m4/hexstrike-ai",
       "link": "https://github.com/0x4m4/hexstrike-ai",
-      "pubDate": "2026-12-21T03:16:31.628Z",
-      "date": "2026-12-21T03:16:31.628Z",
+      "pubDate": "2026-12-21T03:43:28.627Z",
+      "date": "2026-12-21T03:43:28.627Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -66,7 +66,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nComments URL: https://news.ycombinator.com/item?id=50984235\nPoints: 24\n# Comments: 9",
+      "contentSnippet": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nComments URL: https://news.ycombinator.com/item?id=50984235\nPoints: 10\n# Comments: 3",
       "guid": "https://news.ycombinator.com/item?id=50984235"
     },
     {
@@ -77,7 +77,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\nComments URL: https://news.ycombinator.com/item?id=50984133\nPoints: 60\n# Comments: 15",
+      "contentSnippet": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\nComments URL: https://news.ycombinator.com/item?id=50984133\nPoints: 54\n# Comments: 14",
       "guid": "https://news.ycombinator.com/item?id=50984133"
     },
     {
@@ -88,7 +88,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\nComments URL: https://news.ycombinator.com/item?id=50984048\nPoints: 110\n# Comments: 20",
+      "contentSnippet": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\nComments URL: https://news.ycombinator.com/item?id=50984048\nPoints: 88\n# Comments: 16",
       "guid": "https://news.ycombinator.com/item?id=50984048"
     },
     {
@@ -121,7 +121,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667\nComments URL: https://news.ycombinator.com/item?id=50983734\nPoints: 201\n# Comments: 126",
+      "contentSnippet": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667\nComments URL: https://news.ycombinator.com/item?id=50983734\nPoints: 180\n# Comments: 112",
       "guid": "https://news.ycombinator.com/item?id=50983734"
     },
     {
@@ -143,7 +143,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails\nComments URL: https://news.ycombinator.com/item?id=50983657\nPoints: 144\n# Comments: 35",
+      "contentSnippet": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails\nComments URL: https://news.ycombinator.com/item?id=50983657\nPoints: 112\n# Comments: 28",
       "guid": "https://news.ycombinator.com/item?id=50983657"
     },
     {
@@ -154,7 +154,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 300\n# Comments: 164",
+      "contentSnippet": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 228\n# Comments: 111",
       "guid": "https://news.ycombinator.com/item?id=50983207"
     },
     {
@@ -187,7 +187,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 535\n# Comments: 165",
+      "contentSnippet": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 529\n# Comments: 162",
       "guid": "https://news.ycombinator.com/item?id=50980867"
     },
     {
