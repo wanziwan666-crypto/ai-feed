@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T20:56:20.685Z",
+  "generatedAt": "2026-12-21T03:16:31.888Z",
   "lookbackHours": 24,
-  "totalItems": 22,
+  "totalItems": 25,
   "items": [
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-20T20:56:20.171Z",
-      "date": "2026-12-20T20:56:20.171Z",
+      "pubDate": "2026-12-21T03:16:31.628Z",
+      "date": "2026-12-21T03:16:31.628Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "HiveForensics-AI/knolo-core",
       "link": "https://github.com/HiveForensics-AI/knolo-core",
-      "pubDate": "2026-12-20T20:56:20.171Z",
-      "date": "2026-12-20T20:56:20.171Z",
+      "pubDate": "2026-12-21T03:16:31.628Z",
+      "date": "2026-12-21T03:16:31.628Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-20T20:56:20.171Z",
-      "date": "2026-12-20T20:56:20.171Z",
+      "pubDate": "2026-12-21T03:16:31.628Z",
+      "date": "2026-12-21T03:16:31.628Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "NVIDIA/physicsnemo",
       "link": "https://github.com/NVIDIA/physicsnemo",
-      "pubDate": "2026-12-20T20:56:20.171Z",
-      "date": "2026-12-20T20:56:20.171Z",
+      "pubDate": "2026-12-21T03:16:31.628Z",
+      "date": "2026-12-21T03:16:31.628Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "0x4m4/hexstrike-ai",
       "link": "https://github.com/0x4m4/hexstrike-ai",
-      "pubDate": "2026-12-20T20:56:20.171Z",
-      "date": "2026-12-20T20:56:20.171Z",
+      "pubDate": "2026-12-21T03:16:31.628Z",
+      "date": "2026-12-21T03:16:31.628Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,81 +59,136 @@
       "guid": "https://github.com/0x4m4/hexstrike-ai"
     },
     {
-      "title": "Show HN: Two browser games designed by a 3-year-old and a 5-year-old",
-      "link": "https://claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi",
-      "pubDate": "Sun, 20 Dec 2026 19:55:02 +0000",
-      "date": "Sun, 20 Dec 2026 19:55:02 +0000",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "pubDate": "Mon, 21 Dec 2026 01:58:31 +0000",
+      "date": "Mon, 21 Dec 2026 01:58:31 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nComments URL: https://news.ycombinator.com/item?id=50984235\nPoints: 24\n# Comments: 9",
+      "guid": "https://news.ycombinator.com/item?id=50984235"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "pubDate": "Mon, 21 Dec 2026 01:45:19 +0000",
+      "date": "Mon, 21 Dec 2026 01:45:19 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\nComments URL: https://news.ycombinator.com/item?id=50984133\nPoints: 60\n# Comments: 15",
+      "guid": "https://news.ycombinator.com/item?id=50984133"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "pubDate": "Mon, 21 Dec 2026 01:30:52 +0000",
+      "date": "Mon, 21 Dec 2026 01:30:52 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\nComments URL: https://news.ycombinator.com/item?id=50984048\nPoints: 110\n# Comments: 20",
+      "guid": "https://news.ycombinator.com/item?id=50984048"
+    },
+    {
+      "title": "Show HN: Garmin Wireless Music Sync (a.k.a. 'MinAmp)",
+      "link": "https://github.com/jdechko/gwms",
+      "pubDate": "Mon, 21 Dec 2026 01:03:00 +0000",
+      "date": "Mon, 21 Dec 2026 01:03:00 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "My 5-year-old has been mentioning video games for a few weeks. We're not getting a console, so I asked if he'd like to make his own game instead.\nWhat we did: \nHe wrote down how it should work on paper (admittedly, I was sneaking in some writing practice), then dictated his instructions to Claude. My 3-year-old did the same, minus the writing.\nThe results:\n- Save the Baubles: Elves steal baubles from a Christmas tree. You tap the elves and Santa zooms out of the tree to stop them.\n- Kick 'Em Mon",
-      "guid": "https://news.ycombinator.com/item?id=50980895"
+      "contentSnippet": "Garmin Wireless Music Sync (aka ‘MinAmp) is something I created to address a gap in my computing setup. I’m an Apple Music subscriber, and I would always have to jump through a bunch of hoops to get my music onto my watch, which doesn’t support Apple Music natively. I fired up Claude with a small exploratory prompt and over about a day, we developed it into ‘MinAmp.\nNOTE: This application does NOT remove DRM from any of your Apple Music files, but if you have regular mp3 or m4a files, it will wo",
+      "guid": "https://news.ycombinator.com/item?id=50983836"
     },
     {
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "pubDate": "Mon, 21 Dec 2026 01:00:00 +0000",
+      "date": "Mon, 21 Dec 2026 01:00:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "guid": "https://techcrunch.com/?p=3201732"
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "pubDate": "Mon, 21 Dec 2026 00:50:08 +0000",
+      "date": "Mon, 21 Dec 2026 00:50:08 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667\nComments URL: https://news.ycombinator.com/item?id=50983734\nPoints: 201\n# Comments: 126",
+      "guid": "https://news.ycombinator.com/item?id=50983734"
+    },
+    {
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "link": "https://abixb.github.io/hindsight/",
+      "pubDate": "Mon, 21 Dec 2026 00:43:56 +0000",
+      "date": "Mon, 21 Dec 2026 00:43:56 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hello HN,\nThis place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0].\nAnyway, I finally put together a project that I've been ideating for a long time, and it's called \"Hindsight: Everything you've said on Hacker News.\" This tool pulls all your comments, and then builds a prompt that you",
+      "guid": "https://news.ycombinator.com/item?id=50983680"
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "pubDate": "Mon, 21 Dec 2026 00:41:17 +0000",
+      "date": "Mon, 21 Dec 2026 00:41:17 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails\nComments URL: https://news.ycombinator.com/item?id=50983657\nPoints: 144\n# Comments: 35",
+      "guid": "https://news.ycombinator.com/item?id=50983657"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "link": "https://verne.sh/goodbye-anthropic/",
+      "pubDate": "Sun, 20 Dec 2026 23:50:36 +0000",
+      "date": "Sun, 20 Dec 2026 23:50:36 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://verne.sh/goodbye-anthropic/\nComments URL: https://news.ycombinator.com/item?id=50983207\nPoints: 300\n# Comments: 164",
+      "guid": "https://news.ycombinator.com/item?id=50983207"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "pubDate": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "date": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "\"If it replaces human creativity, then there's a problem.\"",
+      "guid": "https://techcrunch.com/?p=3201818"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "pubDate": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "date": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "The House could take up the bill on Monday.",
+      "guid": "https://techcrunch.com/?p=3201807"
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
       "date": "Sun, 20 Dec 2026 19:52:05 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 45\n# Comments: 6",
+      "contentSnippet": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles\nComments URL: https://news.ycombinator.com/item?id=50980867\nPoints: 535\n# Comments: 165",
       "guid": "https://news.ycombinator.com/item?id=50980867"
-    },
-    {
-      "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
-      "link": "https://motionscript.dev",
-      "pubDate": "Sun, 20 Dec 2026 19:30:58 +0000",
-      "date": "Sun, 20 Dec 2026 19:30:58 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Motionscript is an open source engine for building powerful 2D and 3D motion graphics while providing a visual editor for humans and agents alike to work on it.\nComments URL: https://news.ycombinator.com/item?id=50980645\nPoints: 5\n# Comments: 5",
-      "guid": "https://news.ycombinator.com/item?id=50980645"
-    },
-    {
-      "title": "Show HN: Aleph – A free, open-source outliner",
-      "link": "https://macedotavares.github.io/aleph/",
-      "pubDate": "Sun, 20 Dec 2026 19:23:58 +0000",
-      "date": "Sun, 20 Dec 2026 19:23:58 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi everyone. I've been working on this for roughly 9 months now. Aleph is streamlined like Workflowy, local-first and text-based like Obsidian, and has a very special tagging system like Tana. I've been using it myself and I'm quite happy. Also, excited about its future. I'd love to hear from anyone who tries it. Cheers!\nComments URL: https://news.ycombinator.com/item?id=50980567\nPoints: 4\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50980567"
-    },
-    {
-      "title": "Show HN: a plain text presentation/design/animation/simulation app",
-      "link": "https://github.com/Shabang-Systems/elucidate",
-      "pubDate": "Sun, 20 Dec 2026 19:16:55 +0000",
-      "date": "Sun, 20 Dec 2026 19:16:55 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey HN!\nI irresponsibly spent much of NeurIPS and after making Elucidate, a presentation app, after being done with Apple Keynote.\nInstead of making sequential \"slides\", you make Figma style frames than you connect together.\nTo quickly make animations, a dedicated \"animation mode\" uses Skeuomorphic \"onion peels\" like an old-school Disney animator, so you can click and drag and the system will interpolate.\nYou can morph anything-into-anything, like Manim. HTML elements are also supported, with Fr",
-      "guid": "https://news.ycombinator.com/item?id=50980501"
-    },
-    {
-      "title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
-      "link": "https://github.com/pavelloca/taptrace",
-      "pubDate": "Sun, 20 Dec 2026 18:45:10 +0000",
-      "date": "Sun, 20 Dec 2026 18:45:10 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/pavelloca/taptrace\nComments URL: https://news.ycombinator.com/item?id=50980155\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50980155"
-    },
-    {
-      "title": "Show HN: Learn a language with comics and visual flashcards built from them",
-      "link": "https://typingg.app/",
-      "pubDate": "Sun, 20 Dec 2026 18:24:53 +0000",
-      "date": "Sun, 20 Dec 2026 18:24:53 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN,\nI started this with the thought that it's surprising big language apps don't use images that much to help you learn, and wanted to see if showing pictures would help here. Also, I wasn't able to force myself to do Anki, so this is my attempt to make it work :)\nHappy to hear any feedback!\nComments URL: https://news.ycombinator.com/item?id=50979925\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50979925"
     },
     {
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
@@ -143,7 +198,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://luxir.org/\nComments URL: https://news.ycombinator.com/item?id=50979538\nPoints: 47\n# Comments: 6",
+      "contentSnippet": "Article URL: https://luxir.org/\nComments URL: https://news.ycombinator.com/item?id=50979538\nPoints: 119\n# Comments: 19",
       "guid": "https://news.ycombinator.com/item?id=50979538"
     },
     {
@@ -213,17 +268,6 @@
       "guid": "https://www.qbitai.com/?p=518024"
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic",
-      "pubDate": "Sun, 20 Dec 2026 12:37:23 +0000",
-      "date": "Sun, 20 Dec 2026 12:37:23 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/LEXUGE/robotic\nComments URL: https://news.ycombinator.com/item?id=50976255\nPoints: 1256\n# Comments: 531",
-      "guid": "https://news.ycombinator.com/item?id=50976255"
-    },
-    {
       "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
       "link": "https://www.qbitai.com/2026/12/518027.html",
       "pubDate": "Sun, 20 Dec 2026 09:23:58 +0000",
@@ -233,17 +277,6 @@
       "icon": "🗞️",
       "contentSnippet": "科学大模型正在突破人类感知极限",
       "guid": "https://www.qbitai.com/?p=518027"
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "pubDate": "Sun, 20 Dec 2026 00:59:15 +0000",
-      "date": "Sun, 20 Dec 2026 00:59:15 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "https://github.com/openai/math/tree/82134501e62799757b9ca899...\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 366\n# Comments: 274",
-      "guid": "https://news.ycombinator.com/item?id=50972208"
     }
   ]
 }
