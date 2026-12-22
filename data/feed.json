@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T23:55:46.582Z",
+  "generatedAt": "2026-12-22T03:11:07.947Z",
   "lookbackHours": 24,
-  "totalItems": 36,
+  "totalItems": 35,
   "items": [
     {
       "title": "HiveForensics-AI/knolo-core",
       "link": "https://github.com/HiveForensics-AI/knolo-core",
-      "pubDate": "2026-12-21T23:55:46.131Z",
-      "date": "2026-12-21T23:55:46.131Z",
+      "pubDate": "2026-12-22T03:11:04.393Z",
+      "date": "2026-12-22T03:11:04.393Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-21T23:55:46.131Z",
-      "date": "2026-12-21T23:55:46.131Z",
+      "pubDate": "2026-12-22T03:11:04.393Z",
+      "date": "2026-12-22T03:11:04.393Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "google-research/harness2",
       "link": "https://github.com/google-research/harness2",
-      "pubDate": "2026-12-21T23:55:46.131Z",
-      "date": "2026-12-21T23:55:46.131Z",
+      "pubDate": "2026-12-22T03:11:04.393Z",
+      "date": "2026-12-22T03:11:04.393Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "SnailSploit/Claude-Red",
       "link": "https://github.com/SnailSploit/Claude-Red",
-      "pubDate": "2026-12-21T23:55:46.131Z",
-      "date": "2026-12-21T23:55:46.131Z",
+      "pubDate": "2026-12-22T03:11:04.393Z",
+      "date": "2026-12-22T03:11:04.393Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,13 +50,123 @@
     {
       "title": "debpalash/VoiceStudio",
       "link": "https://github.com/debpalash/VoiceStudio",
-      "pubDate": "2026-12-21T23:55:46.131Z",
-      "date": "2026-12-21T23:55:46.131Z",
+      "pubDate": "2026-12-22T03:11:04.393Z",
+      "date": "2026-12-22T03:11:04.393Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.\nhttps://voicestudio.sh\n\n \n \n VoiceStudio\n \n \n  \n \n \nAI voice studio. On your device.\n \n \nClone, design, dub, dictate, transcribe and narrate in 646 languages.\n \n \nRuns on your laptop, desktop, servers, phone, tablets and more\n \n \n Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud \n \n  \n  \n \n 🇬",
       "guid": "https://github.com/debpalash/VoiceStudio"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "pubDate": "Tue, 22 Dec 2026 02:18:16 +0000",
+      "date": "Tue, 22 Dec 2026 02:18:16 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/\nComments URL: https://news.ycombinator.com/item?id=51000839\nPoints: 37\n# Comments: 9",
+      "guid": "https://news.ycombinator.com/item?id=51000839"
+    },
+    {
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "link": "https://www.qbitai.com/2026/12/518584.html",
+      "pubDate": "Tue, 22 Dec 2026 01:43:14 +0000",
+      "date": "Tue, 22 Dec 2026 01:43:14 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+      "guid": "https://www.qbitai.com/?p=518584"
+    },
+    {
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "link": "https://www.qbitai.com/2026/12/518576.html",
+      "pubDate": "Tue, 22 Dec 2026 01:33:20 +0000",
+      "date": "Tue, 22 Dec 2026 01:33:20 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "座舱和辅助驾驶，各配一套VLA",
+      "guid": "https://www.qbitai.com/?p=518576"
+    },
+    {
+      "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+      "link": "https://ai-arena.dev",
+      "pubDate": "Tue, 22 Dec 2026 00:41:18 +0000",
+      "date": "Tue, 22 Dec 2026 00:41:18 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://ai-arena.dev\nComments URL: https://news.ycombinator.com/item?id=50999939\nPoints: 4\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50999939"
+    },
+    {
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "link": "https://www.qbitai.com/2026/12/518477.html",
+      "pubDate": "Tue, 22 Dec 2026 00:34:48 +0000",
+      "date": "Tue, 22 Dec 2026 00:34:48 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "圣诞额度最高翻倍",
+      "guid": "https://www.qbitai.com/?p=518477"
+    },
+    {
+      "title": "Show HN: The Last Token (GPT-6.3 Astra Ultra) [video]",
+      "link": "https://www.youtube.com/watch?v=2ErFHrJO0-c",
+      "pubDate": "Tue, 22 Dec 2026 00:16:33 +0000",
+      "date": "Tue, 22 Dec 2026 00:16:33 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://www.youtube.com/watch?v=2ErFHrJO0-c\nComments URL: https://news.ycombinator.com/item?id=50999705\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50999705"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "pubDate": "Tue, 22 Dec 2026 00:09:39 +0000",
+      "date": "Tue, 22 Dec 2026 00:09:39 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/\nComments URL: https://news.ycombinator.com/item?id=50999634\nPoints: 125\n# Comments: 29",
+      "guid": "https://news.ycombinator.com/item?id=50999634"
+    },
+    {
+      "title": "Show HN: A Pokemon Gameplay Simulator",
+      "link": "https://eskibars.github.io/visualizations/retro/pokemon.html",
+      "pubDate": "Tue, 22 Dec 2026 00:02:46 +0000",
+      "date": "Tue, 22 Dec 2026 00:02:46 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I've been very much into making something like new creations of \"screensavers.\"  They have no real purpose except to leave on a screen. They're all single-page and mostly vibe coded, but I've enjoyed leaving them up on the family TV. We have an elf on the shelf that's doing mischievous things, and I vibe coded this one for the kids to see the elf \"playing\" Pokemon. Thought others may get a kick out of it.\nhttps://eskibars.github.io/visualizations/?list is a list of others\nComments URL: https://n",
+      "guid": "https://news.ycombinator.com/item?id=50999548"
+    },
+    {
+      "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+      "link": "https://github.com/lordamdal/davinci3d",
+      "pubDate": "Mon, 21 Dec 2026 23:49:54 +0000",
+      "date": "Mon, 21 Dec 2026 23:49:54 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/lordamdal/davinci3d\nComments URL: https://news.ycombinator.com/item?id=50999395\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=50999395"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "pubDate": "2026-12-21T23:47:39.000Z",
+      "date": "2026-12-21T23:47:39.000Z",
+      "source": "Simon Willison",
+      "category": "builders",
+      "icon": "🛠️",
+      "contentSnippet": "",
+      "guid": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     {
       "title": "Opus 5.6 can't write a tokenizer",
@@ -66,7 +176,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\nComments URL: https://news.ycombinator.com/item?id=50999227\nPoints: 35\n# Comments: 2",
+      "contentSnippet": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\nComments URL: https://news.ycombinator.com/item?id=50999227\nPoints: 954\n# Comments: 311",
       "guid": "https://news.ycombinator.com/item?id=50999227"
     },
     {
@@ -103,28 +213,6 @@
       "guid": "https://news.ycombinator.com/item?id=50998757"
     },
     {
-      "title": "Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool",
-      "link": "https://github.com/reshaped/kodachi",
-      "pubDate": "Mon, 21 Dec 2026 22:03:34 +0000",
-      "date": "Mon, 21 Dec 2026 22:03:34 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN!\nThe majority of Dreamcast games were built with Hitachi's SuperH compiler. These 1990s-era binaries are terrible to work with and always have been a black box. Now we can read their source code and run them natively on macOS and Linux.\nI used this repo last night to decompile Shenmue into 100% byte-matching C with a single Astra 6.3 agent in 16 or so hours. No fleet, no thousands of dollars in API calls. Just one brave little Codex running on Ultra.\nI previously created the first matching",
-      "guid": "https://news.ycombinator.com/item?id=50998181"
-    },
-    {
-      "title": "Show HN: See the first self emerging alife gliders in the Flow lenia fam MaCe",
-      "link": "https://nftech.github.io/Atelier-primordial/joueur/",
-      "pubDate": "Mon, 21 Dec 2026 22:00:34 +0000",
-      "date": "Mon, 21 Dec 2026 22:00:34 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I built, now in browser, what is to me an intriguing artificial life model,  3d gliders in the flow Lenia family, but like nothing seen before. It is simply a ball of not organized white matter that becomes a moving body without any script.\nI am sitting on the shoulder of Bert Chan, who first discovered gliders in 2d for the Lenia model 15 years ago. And many models are presented in the atelier, from other researchers (ex: Plantec and al) Mine are for now the only ones that are robust to refinem",
-      "guid": "https://news.ycombinator.com/item?id=50998127"
-    },
-    {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
@@ -134,28 +222,6 @@
       "icon": "📰",
       "contentSnippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "guid": "https://techcrunch.com/?p=3201977"
-    },
-    {
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "pubDate": "Mon, 21 Dec 2026 21:46:34 +0000",
-      "date": "Mon, 21 Dec 2026 21:46:34 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/\nComments URL: https://news.ycombinator.com/item?id=50997945\nPoints: 41\n# Comments: 5",
-      "guid": "https://news.ycombinator.com/item?id=50997945"
-    },
-    {
-      "title": "Show HN: Browser4Agent – Userscripts for AI agents in your real browser",
-      "link": "https://github.com/mantou132/browser4agent",
-      "pubDate": "Mon, 21 Dec 2026 21:45:53 +0000",
-      "date": "Mon, 21 Dec 2026 21:45:53 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/mantou132/browser4agent\nComments URL: https://news.ycombinator.com/item?id=50997935\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=50997935"
     },
     {
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -169,28 +235,6 @@
       "guid": "https://techcrunch.com/?p=3202086"
     },
     {
-      "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
-      "link": "https://github.com/theogravity/white-whale",
-      "pubDate": "Mon, 21 Dec 2026 21:33:10 +0000",
-      "date": "Mon, 21 Dec 2026 21:33:10 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I have been working on a custom inference engine for the past month called White Whale.\nIt targets the same Diffbot EXL3 3bpw checkpoint of DeepSeek V4.1 Flash as my tuned vLLM stack (https://github.com/theogravity/deepseek-flash-v4.1-dual-rtx-...), with the goal of outperforming it, and it is now ready for production use.\nhttps://github.com/theogravity/white-whale\nIt is built from scratch in Rust and the latest CUDA, and it has a custom dashboard that reports an absurd amount of metrics so you ",
-      "guid": "https://news.ycombinator.com/item?id=50997745"
-    },
-    {
-      "title": "Show HN: Moonshi – A Model Trained for Writing",
-      "link": "https://moonshi.ink/",
-      "pubDate": "Mon, 21 Dec 2026 21:10:41 +0000",
-      "date": "Mon, 21 Dec 2026 21:10:41 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "This project started as a side project to learn more about fine-tuning / training / custom reward models and understand what works and what doesn't in changing the way a model thinks and works.\nChose to solve for AI slop because was getting frustrated seeing the same kind of robotic writing pattern in all emails, posts, replies etc.\nMoonshi is trained to help with everyday writing. Blog posts / comments / replies / emails etc. It passes most AI detectors, but that's not the real goal. The goal i",
-      "guid": "https://news.ycombinator.com/item?id=50997454"
-    },
-    {
       "title": "Don't cancel your subscriptions, open-source your traces",
       "link": "https://www.jonat.li/writing/share-your-traces",
       "pubDate": "Mon, 21 Dec 2026 20:45:25 +0000",
@@ -198,7 +242,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.jonat.li/writing/share-your-traces\nComments URL: https://news.ycombinator.com/item?id=50997088\nPoints: 453\n# Comments: 118",
+      "contentSnippet": "Article URL: https://www.jonat.li/writing/share-your-traces\nComments URL: https://news.ycombinator.com/item?id=50997088\nPoints: 690\n# Comments: 147",
       "guid": "https://news.ycombinator.com/item?id=50997088"
     },
     {
@@ -209,7 +253,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://google.github.io/GNM/\nComments URL: https://news.ycombinator.com/item?id=50997015\nPoints: 39\n# Comments: 8",
+      "contentSnippet": "Article URL: https://google.github.io/GNM/\nComments URL: https://news.ycombinator.com/item?id=50997015\nPoints: 74\n# Comments: 13",
       "guid": "https://news.ycombinator.com/item?id=50997015"
     },
     {
@@ -231,7 +275,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://commontraces.org/\nComments URL: https://news.ycombinator.com/item?id=50996047\nPoints: 273\n# Comments: 35",
+      "contentSnippet": "Article URL: https://commontraces.org/\nComments URL: https://news.ycombinator.com/item?id=50996047\nPoints: 490\n# Comments: 53",
       "guid": "https://news.ycombinator.com/item?id=50996047"
     },
     {
@@ -253,7 +297,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...\nComments URL: https://news.ycombinator.com/item?id=50995718\nPoints: 873\n# Comments: 1007",
+      "contentSnippet": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...\nComments URL: https://news.ycombinator.com/item?id=50995718\nPoints: 1017\n# Comments: 1179",
       "guid": "https://news.ycombinator.com/item?id=50995718"
     },
     {
@@ -323,39 +367,6 @@
       "guid": "https://openai.com/index/voyager"
     },
     {
-      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
-      "link": "https://www.qbitai.com/2026/12/518369.html",
-      "pubDate": "Mon, 21 Dec 2026 10:55:33 +0000",
-      "date": "Mon, 21 Dec 2026 10:55:33 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
-      "guid": "https://www.qbitai.com/?p=518369"
-    },
-    {
-      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-      "link": "https://www.qbitai.com/2026/12/518337.html",
-      "pubDate": "Mon, 21 Dec 2026 10:35:36 +0000",
-      "date": "Mon, 21 Dec 2026 10:35:36 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "一场实操、六场分享，全景透视大模型高性能推理",
-      "guid": "https://www.qbitai.com/?p=518337"
-    },
-    {
-      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
-      "link": "https://www.qbitai.com/2026/12/518311.html",
-      "pubDate": "Mon, 21 Dec 2026 08:34:59 +0000",
-      "date": "Mon, 21 Dec 2026 08:34:59 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "行业首个RUA实时动态操作评测基准",
-      "guid": "https://www.qbitai.com/?p=518311"
-    },
-    {
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "link": "https://openai.com/index/gpt-ada-physics",
       "pubDate": "Mon, 21 Dec 2026 06:00:00 GMT",
@@ -376,28 +387,6 @@
       "icon": "📡",
       "contentSnippet": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "guid": "https://openai.com/index/next-generation-game-development"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "guid": "https://openai.com/index/introducing-gpt-6-2-cyber"
-    },
-    {
-      "title": "I Never Sent Students to the Office. Now, I Am the Office.",
-      "link": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office",
-      "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "Assistant principals can provide crucial connection, not just correction, for students with disruptive behavior.",
-      "guid": "post-guid-5a55abA5"
     }
   ]
 }
