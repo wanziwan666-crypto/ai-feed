@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T13:13:42.305Z",
+  "generatedAt": "2026-12-22T22:39:07.258Z",
   "lookbackHours": 24,
-  "totalItems": 35,
+  "totalItems": 39,
   "items": [
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-22T13:13:41.959Z",
-      "date": "2026-12-22T13:13:41.959Z",
+      "pubDate": "2026-12-22T22:39:07.014Z",
+      "date": "2026-12-22T22:39:07.014Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "debpalash/VoiceStudio",
       "link": "https://github.com/debpalash/VoiceStudio",
-      "pubDate": "2026-12-22T13:13:41.959Z",
-      "date": "2026-12-22T13:13:41.959Z",
+      "pubDate": "2026-12-22T22:39:07.014Z",
+      "date": "2026-12-22T22:39:07.014Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "HKUDS/Vibe-Trading",
       "link": "https://github.com/HKUDS/Vibe-Trading",
-      "pubDate": "2026-12-22T13:13:41.959Z",
-      "date": "2026-12-22T13:13:41.959Z",
+      "pubDate": "2026-12-22T22:39:07.014Z",
+      "date": "2026-12-22T22:39:07.014Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "NVIDIA/garak",
       "link": "https://github.com/NVIDIA/garak",
-      "pubDate": "2026-12-22T13:13:41.959Z",
-      "date": "2026-12-22T13:13:41.959Z",
+      "pubDate": "2026-12-22T22:39:07.014Z",
+      "date": "2026-12-22T22:39:07.014Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,13 +50,288 @@
     {
       "title": "scenario-labs/skills",
       "link": "https://github.com/scenario-labs/skills",
-      "pubDate": "2026-12-22T13:13:41.959Z",
-      "date": "2026-12-22T13:13:41.959Z",
+      "pubDate": "2026-12-22T22:39:07.014Z",
+      "date": "2026-12-22T22:39:07.014Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.\nhttps://www.skills.sh/scenario-labs/skills\n\n    \n  \n \n \n Scenario Agent Skills \n \n    \n    \n    \n    \n    \n    \n    \n    \n    \n \n \n \n \n \nAgent Skills that teach AI coding agents (Claude Code, Cursor, Codex, Copilot, and 70+ others) how",
       "guid": "https://github.com/scenario-labs/skills"
+    },
+    {
+      "title": "Show HN: Scam Shield – a Chrome scam detector running on built-in Gemini Nano",
+      "link": "https://scamshieldapp.ai/",
+      "pubDate": "Tue, 22 Dec 2026 21:50:47 +0000",
+      "date": "Tue, 22 Dec 2026 21:50:47 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hey all!\nBeen working on this side project and wanted to share.\nIt's a Chrome extension that warns you when a page looks like a scam, specifically looking for social engineering that hards to catch and easy to do nowadays with AI. It runs entirely on your local machine with Chrome's built-in Gemini Nano so everything is kept private.\nHere's the Chrome web store link: https://chromewebstore.google.com/detail/scam-shield/pphnldl...\nAnd built a practice site if you wanted to download it and test it",
+      "guid": "https://news.ycombinator.com/item?id=51014305"
+    },
+    {
+      "title": "Show HN: Truediff – give your AI agent the full diff of a dependency update",
+      "link": "https://truediff.onetothousand.com",
+      "pubDate": "Tue, 22 Dec 2026 21:40:07 +0000",
+      "date": "Tue, 22 Dec 2026 21:40:07 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I'm Medad. I built truediff because a dependency bump looks small and isn't. Spring Boot 3.0.8 to 3.0.9 is a one-line change in a pom.xml. Behind that line are 29 packages and 6,672 changed lines. Nobody reads those, but your agent can. It can tell you whether there is a breaking change you need to deal with, and whether anything malicious is in it.\nOpen a pull request and truediff gets the full diff of every package that changed. You point your coding agent at it, and it works out what t",
+      "guid": "https://news.ycombinator.com/item?id=51014124"
+    },
+    {
+      "title": "The NSF wants to fast-track PhDs",
+      "link": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
+      "pubDate": "Tue, 22 Dec 2026 21:34:35 +0000",
+      "date": "Tue, 22 Dec 2026 21:34:35 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12\nComments URL: https://news.ycombinator.com/item?id=51014014\nPoints: 25\n# Comments: 2",
+      "guid": "https://news.ycombinator.com/item?id=51014014"
+    },
+    {
+      "title": "Show HN: Recreation of 1992 the Games: Summer Challenge",
+      "link": "https://summer.janjongboom.com/",
+      "pubDate": "Tue, 22 Dec 2026 21:31:02 +0000",
+      "date": "Tue, 22 Dec 2026 21:31:02 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "A year or so ago I read https://mrwint.github.io/winter/ - which both rekindled my love for Mindspan's / Accolade's Winter/Summer Challenge; as well as prompted some questions of my own. Mainly: can you clear 250cm in the high jump. I had failed to do that in 30 years of playing...\nA few months ago I threw Ghidra & Codex at that problem - and no, you cannot. 249cm is the absolute max (which is also my experience after 30 years of playing this game). Pole vault on the other hand has a theoretical",
+      "guid": "https://news.ycombinator.com/item?id=51013957"
+    },
+    {
+      "title": "Show HN: macOS screensaver: 4 Java sparrows wander around a Japanese garden",
+      "link": "https://github.com/guanting112/buncho-garden-screensaver",
+      "pubDate": "Tue, 22 Dec 2026 21:21:02 +0000",
+      "date": "Tue, 22 Dec 2026 21:21:02 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I like Java Sparrows, but my family and friends don't think I should keep pets, so I made this application, to keep birds, I used Claude Opus 5.6 to write the code.\nComments URL: https://news.ycombinator.com/item?id=51013800\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51013800"
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "pubDate": "Tue, 22 Dec 2026 21:13:30 +0000",
+      "date": "Tue, 22 Dec 2026 21:13:30 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "guid": "https://techcrunch.com/?p=3202787"
+    },
+    {
+      "title": "AI is worse for the climate than previously known",
+      "link": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "pubDate": "Tue, 22 Dec 2026 21:02:33 +0000",
+      "date": "Tue, 22 Dec 2026 21:02:33 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html\nComments URL: https://news.ycombinator.com/item?id=51013474\nPoints: 123\n# Comments: 59",
+      "guid": "https://news.ycombinator.com/item?id=51013474"
+    },
+    {
+      "title": "Show HN: SkillRabbit – know what startup ideas to kill this Xmas",
+      "link": "https://skillrabbit.ai/",
+      "pubDate": "Tue, 22 Dec 2026 20:58:26 +0000",
+      "date": "Tue, 22 Dec 2026 20:58:26 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN, I'm Jenna. I co-founded Shipamax (YC W17). We sold the company Nov 22 and I left my job in July and have been trying out different business ideas since around Sept.\nAs I’ve been ideating, I wanted a framework to help me cut through some of my own bias. It’s really easy to get carried away building - especially nowadays.\nI started building skills for myself as I went along and have now published them on an MCP server.\nSkillRabbit connects to Claude and currently has 17 skills, covering eve",
+      "guid": "https://news.ycombinator.com/item?id=51013390"
+    },
+    {
+      "title": "Show HN: A year in review for Claude Code, built from your local logs",
+      "link": "https://www.ampup.ai/blog/claude-code-wrapped",
+      "pubDate": "Tue, 22 Dec 2026 20:48:29 +0000",
+      "date": "Tue, 22 Dec 2026 20:48:29 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://www.ampup.ai/blog/claude-code-wrapped\nComments URL: https://news.ycombinator.com/item?id=51013202\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51013202"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
+      "date": "Tue, 22 Dec 2026 20:43:51 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "guid": "https://techcrunch.com/?p=3202768"
+    },
+    {
+      "title": "Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard",
+      "link": "https://blog.khanacademy.org/innovating-without-cutting-corners-when-new-kinds-of-assessment-still-have-to-meet-the-standard/",
+      "pubDate": "Tue, 22 Dec 2026 20:34:47 +0000",
+      "date": "Tue, 22 Dec 2026 20:34:47 +0000",
+      "source": "Khan Academy · Blog",
+      "category": "ai-education",
+      "icon": "🎓",
+      "contentSnippet": "Author: Kristen DiCerbo, Khan Academy Chief Learning Officer We need new ideas in assessment, new kinds of assessment ... Read more\nThe post Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard appeared first on Khan Academy Blog.",
+      "guid": "https://blog.khanacademy.org/?p=22861"
+    },
+    {
+      "title": "Show HN: How safe is AI for kids?",
+      "link": "https://github.com/yaotsakpo/barth",
+      "pubDate": "Tue, 22 Dec 2026 20:34:39 +0000",
+      "date": "Tue, 22 Dec 2026 20:34:39 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I've been experimenting with AI safety for kids and kept wondering about how to make it safe for them. Barth is an open-source AI that let's parents approve what their kid can discuss with LLM\nComments URL: https://news.ycombinator.com/item?id=51012970\nPoints: 2\n# Comments: 2",
+      "guid": "https://news.ycombinator.com/item?id=51012970"
+    },
+    {
+      "title": "Show HN: omina: A Hosting service for selfhosted apps",
+      "link": "https://omina.sh",
+      "pubDate": "Tue, 22 Dec 2026 20:16:02 +0000",
+      "date": "Tue, 22 Dec 2026 20:16:02 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hello everyone, I've created omina, a project which I'm working on since quite a while because I was busy with other things as well. \nWhat triggered me to build it was the shut down of pocket where I needed to find a replacement and found Linkding.\nI've hosted it on my Kubernetes Cluster but couldn't get the thought out of my head that others would need something like that as well so I build omina, a prepaid hoster for open source, selfhosted apps.\nOnce you register you will get a 7 day trial wi",
+      "guid": "https://news.ycombinator.com/item?id=51012662"
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "link": "https://github.com/anthropics/crypto-notes",
+      "pubDate": "Tue, 22 Dec 2026 19:56:29 +0000",
+      "date": "Tue, 22 Dec 2026 19:56:29 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/anthropics/crypto-notes\nComments URL: https://news.ycombinator.com/item?id=51012335\nPoints: 92\n# Comments: 40",
+      "guid": "https://news.ycombinator.com/item?id=51012335"
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "pubDate": "Tue, 22 Dec 2026 19:47:35 +0000",
+      "date": "Tue, 22 Dec 2026 19:47:35 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/\nComments URL: https://news.ycombinator.com/item?id=51012173\nPoints: 109\n# Comments: 33",
+      "guid": "https://news.ycombinator.com/item?id=51012173"
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "pubDate": "Tue, 22 Dec 2026 19:28:08 +0000",
+      "date": "Tue, 22 Dec 2026 19:28:08 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/\nComments URL: https://news.ycombinator.com/item?id=51011848\nPoints: 100\n# Comments: 11",
+      "guid": "https://news.ycombinator.com/item?id=51011848"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "source": "OpenAI · News",
+      "category": "news",
+      "icon": "📡",
+      "contentSnippet": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "guid": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "link": "https://news.ycombinator.com/item?id=51010557",
+      "pubDate": "Tue, 22 Dec 2026 18:00:00 +0000",
+      "date": "Tue, 22 Dec 2026 18:00:00 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.\n“Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) they’ve been dominating. While there were some grumblers when the guardrails first came out, the security a",
+      "guid": "https://news.ycombinator.com/item?id=51010557"
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "pubDate": "Tue, 22 Dec 2026 17:21:32 +0000",
+      "date": "Tue, 22 Dec 2026 17:21:32 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention\nComments URL: https://news.ycombinator.com/item?id=51009951\nPoints: 584\n# Comments: 254",
+      "guid": "https://news.ycombinator.com/item?id=51009951"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
+      "date": "Tue, 22 Dec 2026 16:41:50 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "guid": "https://techcrunch.com/?p=3202558"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "pubDate": "Tue, 22 Dec 2026 15:45:15 +0000",
+      "date": "Tue, 22 Dec 2026 15:45:15 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "guid": "https://techcrunch.com/?p=3202534"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "date": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "guid": "https://techcrunch.com/?p=3197330"
+    },
+    {
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "link": "https://www.qbitai.com/2026/12/518871.html",
+      "pubDate": "Tue, 22 Dec 2026 14:06:26 +0000",
+      "date": "Tue, 22 Dec 2026 14:06:26 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "允悲！",
+      "guid": "https://www.qbitai.com/?p=518871"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "pubDate": "Tue, 22 Dec 2026 14:02:46 +0000",
+      "date": "Tue, 22 Dec 2026 14:02:46 +0000",
+      "source": "Google DeepMind · Blog",
+      "category": "news",
+      "icon": "🧠",
+      "contentSnippet": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "guid": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "pubDate": "Tue, 22 Dec 2026 13:33:18 +0000",
+      "date": "Tue, 22 Dec 2026 13:33:18 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "guid": "https://techcrunch.com/?p=3202466"
     },
     {
       "title": "How to say “Cheers!” in 25 languages",
@@ -70,26 +345,26 @@
       "guid": "6b1948a4a728020001e641fc"
     },
     {
-      "title": "Show HN:Local-first chat archive viewer for Telegram, ChatGPT, Claude and Gemini",
-      "link": "https://github.com/w1w1-wq/archive-viewer",
-      "pubDate": "Tue, 22 Dec 2026 12:26:46 +0000",
-      "date": "Tue, 22 Dec 2026 12:26:46 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/w1w1-wq/archive-viewer\nComments URL: https://news.ycombinator.com/item?id=51005686\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51005686"
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "link": "https://www.qbitai.com/2026/12/518852.html",
+      "pubDate": "Tue, 22 Dec 2026 12:54:47 +0000",
+      "date": "Tue, 22 Dec 2026 12:54:47 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "",
+      "guid": "https://www.qbitai.com/?p=518852"
     },
     {
-      "title": "Show HN: LightsOff – from GitHub issue to a PR for review",
-      "link": "https://daneb.github.io/lightsOff/",
-      "pubDate": "Tue, 22 Dec 2026 12:14:00 +0000",
-      "date": "Tue, 22 Dec 2026 12:14:00 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "How it works?\n1. Separate agents - spec, test, developer, architect, reviewer, security and auditor. Each has pre-defined policies on what they can and can't do. CEDAR to come.\n2. TDD - tests fail first, then work is driven to completion\n3. Strict controls - there are gates at each agent, and work changes are capped at 200 lines. If work exceeds budget, it's automatically split\n4. Sandbox - tests get no network, and agent can only access their AI provider. Immediate support is in Mac and Linux. ",
-      "guid": "https://news.ycombinator.com/item?id=51005555"
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "pubDate": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "date": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "source": "OpenAI · News",
+      "category": "news",
+      "icon": "📡",
+      "contentSnippet": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "guid": "https://openai.com/index/openai-safety-cases-update"
     },
     {
       "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -103,28 +378,6 @@
       "guid": "https://www.qbitai.com/?p=518834"
     },
     {
-      "title": "Show HN: A deterministic anomaly detector for nondeterministic AI agents",
-      "link": "https://kyde.com/demo/",
-      "pubDate": "Tue, 22 Dec 2026 10:12:17 +0000",
-      "date": "Tue, 22 Dec 2026 10:12:17 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://kyde.com/demo/\nComments URL: https://news.ycombinator.com/item?id=51004379\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51004379"
-    },
-    {
-      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
-      "link": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-      "pubDate": "Tue, 22 Dec 2026 10:00:52 +0000",
-      "date": "Tue, 22 Dec 2026 10:00:52 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code\nComments URL: https://news.ycombinator.com/item?id=51004292\nPoints: 19\n# Comments: 17",
-      "guid": "https://news.ycombinator.com/item?id=51004292"
-    },
-    {
       "title": "腾势Z9S预售，迪迪虾也要上车了",
       "link": "https://www.qbitai.com/2026/12/518830.html",
       "pubDate": "Tue, 22 Dec 2026 09:50:34 +0000",
@@ -134,50 +387,6 @@
       "icon": "🗞️",
       "contentSnippet": "纯电续航1100km",
       "guid": "https://www.qbitai.com/?p=518830"
-    },
-    {
-      "title": "Astra Refuses to Write Code",
-      "link": "https://news.ycombinator.com/item?id=51004152",
-      "pubDate": "Tue, 22 Dec 2026 09:46:26 +0000",
-      "date": "Tue, 22 Dec 2026 09:46:26 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver.\nIt refused.\nAfter four months of working together, this is where we are today.\nComments URL: https://news.ycombinator.com/item?id=51004152\nPoints:",
-      "guid": "https://news.ycombinator.com/item?id=51004152"
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
-      "pubDate": "Tue, 22 Dec 2026 09:36:14 +0000",
-      "date": "Tue, 22 Dec 2026 09:36:14 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.\nComments URL: https://news.ycombinator.com/item?id=51004044\nPoints: 467\n# Comments: 197",
-      "guid": "https://news.ycombinator.com/item?id=51004044"
-    },
-    {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "link": "https://news.ycombinator.com/item?id=51002983",
-      "pubDate": "Tue, 22 Dec 2026 07:34:38 +0000",
-      "date": "Tue, 22 Dec 2026 07:34:38 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.\nComments URL: https://news.ycombinator.com/item?id=51002983\nPoints: 599\n# Comments: 158",
-      "guid": "https://news.ycombinator.com/item?id=51002983"
-    },
-    {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "link": "https://news.ycombinator.com/item?id=51002896",
-      "pubDate": "Tue, 22 Dec 2026 07:21:28 +0000",
-      "date": "Tue, 22 Dec 2026 07:21:28 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.\nWith the recent guardrails changes, I no longer trust the model to write secure code.\nWhere did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?\nThanks!\nComments URL: https://news.ycombinator.com/item?id=51002896\nPoints: 543\n# Comments: 271",
-      "guid": "https://news.ycombinator.com/item?id=51002896"
     },
     {
       "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -191,59 +400,15 @@
       "guid": "https://www.qbitai.com/?p=518786"
     },
     {
-      "title": "5系报价跌破23万？！宝马降价降出热搜了",
-      "link": "https://www.qbitai.com/2026/12/518770.html",
-      "pubDate": "Tue, 22 Dec 2026 06:18:37 +0000",
-      "date": "Tue, 22 Dec 2026 06:18:37 +0000",
-      "source": "量子位",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "date": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI · News",
       "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "宝马紧急回应",
-      "guid": "https://www.qbitai.com/?p=518770"
-    },
-    {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "pubDate": "Tue, 22 Dec 2026 06:05:14 +0000",
-      "date": "Tue, 22 Dec 2026 06:05:14 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\nComments URL: https://news.ycombinator.com/item?id=51002442\nPoints: 913\n# Comments: 246",
-      "guid": "https://news.ycombinator.com/item?id=51002442"
-    },
-    {
-      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
-      "link": "https://www.qbitai.com/2026/12/518764.html",
-      "pubDate": "Tue, 22 Dec 2026 05:49:31 +0000",
-      "date": "Tue, 22 Dec 2026 05:49:31 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "Token 用得起，也用得放心",
-      "guid": "https://www.qbitai.com/?p=518764"
-    },
-    {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "link": "https://github.com/day50-dev/unrefuse",
-      "pubDate": "Tue, 22 Dec 2026 03:39:25 +0000",
-      "date": "Tue, 22 Dec 2026 03:39:25 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/day50-dev/unrefuse\nComments URL: https://news.ycombinator.com/item?id=51001491\nPoints: 99\n# Comments: 9",
-      "guid": "https://news.ycombinator.com/item?id=51001491"
-    },
-    {
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "link": "https://news.ycombinator.com/item?id=51000903",
-      "pubDate": "Tue, 22 Dec 2026 02:25:42 +0000",
-      "date": "Tue, 22 Dec 2026 02:25:42 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\n\"Opus 5.6's safeguards stopped the response above\"\nComments URL: https://news.ycombinator.com/item?id=51000903\nPoints: 574\n# Comments: 89",
-      "guid": "https://news.ycombinator.com/item?id=51000903"
+      "icon": "📡",
+      "contentSnippet": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "guid": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     {
       "title": "What’s Ahead for Education and Edtech in 2027",
@@ -266,127 +431,6 @@
       "icon": "🛠️",
       "contentSnippet": "",
       "guid": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
-      "date": "Mon, 21 Dec 2026 21:55:48 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "guid": "https://techcrunch.com/?p=3201977"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
-      "date": "Mon, 21 Dec 2026 21:35:40 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "guid": "https://techcrunch.com/?p=3202086"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
-      "date": "Mon, 21 Dec 2026 20:14:47 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "guid": "https://techcrunch.com/?p=3202041"
-    },
-    {
-      "title": "Claude Opus 5.6",
-      "link": "https://www.producthunt.com/products/claude-opus-5-6",
-      "pubDate": "2026-12-21T20:08:49.000Z",
-      "date": "2026-12-21T20:08:49.000Z",
-      "source": "Product Hunt · AI",
-      "category": "new-tools",
-      "icon": "🆕",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/claude-opus-5-6"
-    },
-    {
-      "title": "Claude Opus 5.6 and Sonnet 5.6",
-      "link": "https://www.producthunt.com/products/claude",
-      "pubDate": "2026-12-21T19:39:42.000Z",
-      "date": "2026-12-21T19:39:42.000Z",
-      "source": "Product Hunt · AI",
-      "category": "new-tools",
-      "icon": "🆕",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/claude"
-    },
-    {
-      "title": "Machines I Built in My Sleep",
-      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "pubDate": "Mon, 21 Dec 2026 19:38:51 GMT",
-      "date": "Mon, 21 Dec 2026 19:38:51 GMT",
-      "source": "Ethan Mollick · One Useful Thing",
-      "category": "voices",
-      "icon": "💡",
-      "contentSnippet": "Led by Opus 5.6, things are changing fast",
-      "guid": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "date": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Pricing will remain the same for both models.",
-      "guid": "https://techcrunch.com/?p=3201963"
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "pubDate": "Mon, 21 Dec 2026 18:13:37 +0000",
-      "date": "Mon, 21 Dec 2026 18:13:37 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "guid": "https://techcrunch.com/?p=3202001"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "pubDate": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "date": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "guid": "https://techcrunch.com/?p=3201974"
-    },
-    {
-      "title": "GPT-Ada",
-      "link": "https://www.producthunt.com/products/gpt-ada",
-      "pubDate": "2026-12-21T14:55:25.000Z",
-      "date": "2026-12-21T14:55:25.000Z",
-      "source": "Product Hunt · AI",
-      "category": "new-tools",
-      "icon": "🆕",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/gpt-ada"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "link": "https://openai.com/index/voyager",
-      "pubDate": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "date": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "guid": "https://openai.com/index/voyager"
     }
   ]
 }
