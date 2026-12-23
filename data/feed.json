@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T12:54:41.309Z",
+  "generatedAt": "2026-12-23T22:26:33.340Z",
   "lookbackHours": 24,
-  "totalItems": 30,
+  "totalItems": 23,
   "items": [
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-23T12:54:40.883Z",
-      "date": "2026-12-23T12:54:40.883Z",
+      "pubDate": "2026-12-23T22:26:33.104Z",
+      "date": "2026-12-23T22:26:33.104Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "HKUDS/Vibe-Trading",
       "link": "https://github.com/HKUDS/Vibe-Trading",
-      "pubDate": "2026-12-23T12:54:40.883Z",
-      "date": "2026-12-23T12:54:40.883Z",
+      "pubDate": "2026-12-23T22:26:33.104Z",
+      "date": "2026-12-23T22:26:33.104Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "NVIDIA/garak",
       "link": "https://github.com/NVIDIA/garak",
-      "pubDate": "2026-12-23T12:54:40.883Z",
-      "date": "2026-12-23T12:54:40.883Z",
+      "pubDate": "2026-12-23T22:26:33.104Z",
+      "date": "2026-12-23T22:26:33.104Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "google-research/harness2",
       "link": "https://github.com/google-research/harness2",
-      "pubDate": "2026-12-23T12:54:40.883Z",
-      "date": "2026-12-23T12:54:40.883Z",
+      "pubDate": "2026-12-23T22:26:33.104Z",
+      "date": "2026-12-23T22:26:33.104Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "MengTo/Skills",
       "link": "https://github.com/MengTo/Skills",
-      "pubDate": "2026-12-23T12:54:40.883Z",
-      "date": "2026-12-23T12:54:40.883Z",
+      "pubDate": "2026-12-23T22:26:33.104Z",
+      "date": "2026-12-23T22:26:33.104Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,48 +59,114 @@
       "guid": "https://github.com/MengTo/Skills"
     },
     {
-      "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
-      "link": "https://github.com/ianchitdas/Jade",
-      "pubDate": "Wed, 23 Dec 2026 12:25:59 +0000",
-      "date": "Wed, 23 Dec 2026 12:25:59 +0000",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "date": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "guid": "https://techcrunch.com/?p=3203388"
+    },
+    {
+      "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
+      "link": "https://github.com/Scalerize/InfiniteGpu",
+      "pubDate": "Wed, 23 Dec 2026 22:03:31 +0000",
+      "date": "Wed, 23 Dec 2026 22:03:31 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/ianchitdas/Jade\nComments URL: https://news.ycombinator.com/item?id=51022099\nPoints: 4\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51022099"
+      "contentSnippet": "Article URL: https://github.com/Scalerize/InfiniteGpu\nComments URL: https://news.ycombinator.com/item?id=51029558\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51029558"
     },
     {
-      "title": "Show HN: VideoShell – turn your terminal session into an MP4 video",
-      "link": "https://github.com/ParzivalHack/VideoShell",
-      "pubDate": "Wed, 23 Dec 2026 12:00:13 +0000",
-      "date": "Wed, 23 Dec 2026 12:00:13 +0000",
+      "title": "Show HN: Zero WebGL optical engine for the web",
+      "link": "https://glascii.dev/",
+      "pubDate": "Wed, 23 Dec 2026 22:00:02 +0000",
+      "date": "Wed, 23 Dec 2026 22:00:02 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Hey HN, today i wanted to share a tool i made, called VideoShell.\nEver reproduced a bug for a colleague, or recorded a PoC video for a vulnerability report, and after ten tries you realized you weren't even recording your screen? Or you messed up the last command you typed, and had to restart the whole video from the beginning? Yeah lol...\nThat's why i created VideoShell, an open source Python CLI tool (and library), that records your terminal session (locally, of course) while you work, and the",
-      "guid": "https://news.ycombinator.com/item?id=51021839"
+      "contentSnippet": "Hey HN and fellow engineers!\nThere isn’t a truly lightweight way to do real glass refraction in the browser, so I built this zero webgl optical engine and open sourced it.\n- real light refraction over live, selectable HTML (plain SVG & CSS)\n- ~25KB gzip, zero dependencies\n- Cross browser support (Chrome, Safari, Firefox)\n- Display p3 immune\nWould love to know what you think!\nComments URL: https://news.ycombinator.com/item?id=51029514\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51029514"
     },
     {
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "link": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "pubDate": "Wed, 23 Dec 2026 11:41:05 +0000",
-      "date": "Wed, 23 Dec 2026 11:41:05 +0000",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "pubDate": "Wed, 23 Dec 2026 20:58:30 +0000",
+      "date": "Wed, 23 Dec 2026 20:58:30 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace\nComments URL: https://news.ycombinator.com/item?id=51021662\nPoints: 16\n# Comments: 10",
-      "guid": "https://news.ycombinator.com/item?id=51021662"
+      "contentSnippet": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/\nComments URL: https://news.ycombinator.com/item?id=51028795\nPoints: 44\n# Comments: 22",
+      "guid": "https://news.ycombinator.com/item?id=51028795"
     },
     {
-      "title": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
-      "link": "https://github.com/Scalerize/InfiniteGpu",
-      "pubDate": "Wed, 23 Dec 2026 11:31:35 +0000",
-      "date": "Wed, 23 Dec 2026 11:31:35 +0000",
+      "title": "Show HN: Gron Rewritten in Blood",
+      "link": "https://github.com/vzkn/bgron",
+      "pubDate": "Wed, 23 Dec 2026 20:40:47 +0000",
+      "date": "Wed, 23 Dec 2026 20:40:47 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Scalerize/InfiniteGpu\nComments URL: https://news.ycombinator.com/item?id=51021560\nPoints: 3\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51021560"
+      "contentSnippet": "Hey people! I wanted to try blood, so I had claude rewrite gron(transforms JSON into discrete assignments to make it easier to grep) in it.\nIt ended up about 27x faster lol\nIt's just a fun project, but I'd love to hear what you think.\nComments URL: https://news.ycombinator.com/item?id=51028604\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51028604"
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "pubDate": "Wed, 23 Dec 2026 19:56:25 +0000",
+      "date": "Wed, 23 Dec 2026 19:56:25 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\nComments URL: https://news.ycombinator.com/item?id=51028083\nPoints: 71\n# Comments: 37",
+      "guid": "https://news.ycombinator.com/item?id=51028083"
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "link": "https://news.ycombinator.com/item?id=51027707",
+      "pubDate": "Wed, 23 Dec 2026 19:26:21 +0000",
+      "date": "Wed, 23 Dec 2026 19:26:21 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/\nSeparately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.\nEven with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6\nTo test it further I pointed it at the binary for challenge 3, wh",
+      "guid": "https://news.ycombinator.com/item?id=51027707"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "date": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "guid": "https://techcrunch.com/?p=3203045"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "pubDate": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "date": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "guid": "https://techcrunch.com/?p=3203042"
+    },
+    {
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "link": "https://www.qbitai.com/2026/12/519073.html",
+      "pubDate": "Wed, 23 Dec 2026 14:10:35 +0000",
+      "date": "Wed, 23 Dec 2026 14:10:35 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "从数据基座到统一训练，让具身模型更快跑起来",
+      "guid": "https://www.qbitai.com/?p=519073"
     },
     {
       "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
@@ -112,28 +178,6 @@
       "icon": "🗞️",
       "contentSnippet": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
       "guid": "https://www.qbitai.com/?p=519067"
-    },
-    {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "link": "https://news.ycombinator.com/item?id=51020354",
-      "pubDate": "Wed, 23 Dec 2026 08:57:45 +0000",
-      "date": "Wed, 23 Dec 2026 08:57:45 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.\nAI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side.  It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messag",
-      "guid": "https://news.ycombinator.com/item?id=51020354"
-    },
-    {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "link": "https://news.ycombinator.com/item?id=51019938",
-      "pubDate": "Wed, 23 Dec 2026 08:07:08 +0000",
-      "date": "Wed, 23 Dec 2026 08:07:08 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.\nI have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.\nThere's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frus",
-      "guid": "https://news.ycombinator.com/item?id=51019938"
     },
     {
       "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -169,37 +213,26 @@
       "guid": "https://www.qbitai.com/?p=518985"
     },
     {
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "link": "https://www.qbitai.com/2026/12/518952.html",
-      "pubDate": "Wed, 23 Dec 2026 05:21:23 +0000",
-      "date": "Wed, 23 Dec 2026 05:21:23 +0000",
-      "source": "量子位",
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "source": "OpenAI · News",
       "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "guid": "https://www.qbitai.com/?p=518952"
+      "icon": "📡",
+      "contentSnippet": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "guid": "https://openai.com/index/animating-worlds"
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "pubDate": "Wed, 23 Dec 2026 00:28:03 +0000",
-      "date": "Wed, 23 Dec 2026 00:28:03 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "On December 8, the page said:\n> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.\nhttps://web.archive.org/web/20261208220914/https://www.cloud...\nBy December 15 (the next archive.org snapshot), that sentence had been removed.\nhttps://web.archive.org/web/20261215162727/https://www.cloud...\nDoes anyone know what LLMs they're now training on customers' data?\nComments URL: https://news.ycombinator.com",
-      "guid": "https://news.ycombinator.com/item?id=51016411"
-    },
-    {
-      "title": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
-      "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
+      "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
+      "link": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
       "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "source": "EdSurge · Education Tech",
       "category": "ai-education",
       "icon": "📚",
-      "contentSnippet": "In a year dominated by AI, teachers, researchers and executives say they valued people most — and the hard questions technology forced them to ask.",
-      "guid": "post-guid-67b8436d"
+      "contentSnippet": "Listening to the year’s best episodes, educators discussed checking AI graders, honoring home languages, supporting new teachers, and more.",
+      "guid": "post-guid-dF8Ba7"
     },
     {
       "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
@@ -213,125 +246,15 @@
       "guid": "post-guid-72fb51cB"
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "pubDate": "Tue, 22 Dec 2026 21:13:30 +0000",
-      "date": "Tue, 22 Dec 2026 21:13:30 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "guid": "https://techcrunch.com/?p=3202787"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
-      "date": "Tue, 22 Dec 2026 20:43:51 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "guid": "https://techcrunch.com/?p=3202768"
-    },
-    {
-      "title": "Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard",
-      "link": "https://blog.khanacademy.org/innovating-without-cutting-corners-when-new-kinds-of-assessment-still-have-to-meet-the-standard/",
-      "pubDate": "Tue, 22 Dec 2026 20:34:47 +0000",
-      "date": "Tue, 22 Dec 2026 20:34:47 +0000",
-      "source": "Khan Academy · Blog",
+      "title": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
+      "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "source": "EdSurge · Education Tech",
       "category": "ai-education",
-      "icon": "🎓",
-      "contentSnippet": "Author: Kristen DiCerbo, Khan Academy Chief Learning Officer We need new ideas in assessment, new kinds of assessment ... Read more\nThe post Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard appeared first on Khan Academy Blog.",
-      "guid": "https://blog.khanacademy.org/?p=22861"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "date": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "guid": "https://openai.com/index/chatgpt-financial-services-updates"
-    },
-    {
-      "title": "Things MCP",
-      "link": "https://www.producthunt.com/products/things",
-      "pubDate": "2026-12-22T18:59:34.000Z",
-      "date": "2026-12-22T18:59:34.000Z",
-      "source": "Product Hunt · AI",
-      "category": "new-tools",
-      "icon": "🆕",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/things"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
-      "date": "Tue, 22 Dec 2026 16:41:50 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "guid": "https://techcrunch.com/?p=3202558"
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "pubDate": "Tue, 22 Dec 2026 15:45:15 +0000",
-      "date": "Tue, 22 Dec 2026 15:45:15 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "guid": "https://techcrunch.com/?p=3202534"
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
-      "date": "Tue, 22 Dec 2026 15:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "guid": "https://techcrunch.com/?p=3197330"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "pubDate": "Tue, 22 Dec 2026 14:02:46 +0000",
-      "date": "Tue, 22 Dec 2026 14:02:46 +0000",
-      "source": "Google DeepMind · Blog",
-      "category": "news",
-      "icon": "🧠",
-      "contentSnippet": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "guid": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-    },
-    {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "pubDate": "Tue, 22 Dec 2026 13:33:18 +0000",
-      "date": "Tue, 22 Dec 2026 13:33:18 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "guid": "https://techcrunch.com/?p=3202466"
-    },
-    {
-      "title": "How to say “Cheers!” in 25 languages",
-      "link": "https://blog.duolingo.com/cheers-in-different-languages/",
-      "pubDate": "Tue, 22 Dec 2026 13:00:00 GMT",
-      "date": "Tue, 22 Dec 2026 13:00:00 GMT",
-      "source": "Duolingo · Blog",
-      "category": "ai-education",
-      "icon": "🦉",
-      "contentSnippet": "Raise a glass to language learning!",
-      "guid": "6b1948a4a728020001e641fc"
+      "icon": "📚",
+      "contentSnippet": "In a year dominated by AI, teachers, researchers and executives say they valued people most — and the hard questions technology forced them to ask.",
+      "guid": "post-guid-67b8436d"
     }
   ]
 }
