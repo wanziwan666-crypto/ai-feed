@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T12:58:57.126Z",
+  "generatedAt": "2026-12-24T22:21:59.626Z",
   "lookbackHours": 24,
-  "totalItems": 23,
+  "totalItems": 21,
   "items": [
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-24T12:58:56.798Z",
-      "date": "2026-12-24T12:58:56.798Z",
+      "pubDate": "2026-12-24T22:21:59.363Z",
+      "date": "2026-12-24T22:21:59.363Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "HKUDS/Vibe-Trading",
       "link": "https://github.com/HKUDS/Vibe-Trading",
-      "pubDate": "2026-12-24T12:58:56.798Z",
-      "date": "2026-12-24T12:58:56.798Z",
+      "pubDate": "2026-12-24T22:21:59.363Z",
+      "date": "2026-12-24T22:21:59.363Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "NVIDIA/garak",
       "link": "https://github.com/NVIDIA/garak",
-      "pubDate": "2026-12-24T12:58:56.798Z",
-      "date": "2026-12-24T12:58:56.798Z",
+      "pubDate": "2026-12-24T22:21:59.363Z",
+      "date": "2026-12-24T22:21:59.363Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "google-research/harness2",
       "link": "https://github.com/google-research/harness2",
-      "pubDate": "2026-12-24T12:58:56.798Z",
-      "date": "2026-12-24T12:58:56.798Z",
+      "pubDate": "2026-12-24T22:21:59.363Z",
+      "date": "2026-12-24T22:21:59.363Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "MengTo/Skills",
       "link": "https://github.com/MengTo/Skills",
-      "pubDate": "2026-12-24T12:58:56.798Z",
-      "date": "2026-12-24T12:58:56.798Z",
+      "pubDate": "2026-12-24T22:21:59.363Z",
+      "date": "2026-12-24T22:21:59.363Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,26 +59,103 @@
       "guid": "https://github.com/MengTo/Skills"
     },
     {
-      "title": "Show HN: FindChats – Local Cmd+K Search Across ChatGPT, Claude, and Gemini",
-      "link": "https://getfindchats.com/",
-      "pubDate": "Thu, 24 Dec 2026 12:10:03 +0000",
-      "date": "Thu, 24 Dec 2026 12:10:03 +0000",
+      "title": "Show HN: Getting Codex and Claude to communicate through a shared chat room",
+      "link": "https://agentchatroom.cloud/",
+      "pubDate": "Thu, 24 Dec 2026 20:16:30 +0000",
+      "date": "Thu, 24 Dec 2026 20:16:30 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://getfindchats.com/\nComments URL: https://news.ycombinator.com/item?id=51036499\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51036499"
+      "contentSnippet": "Hey guys,\nI wanted my codex and claude to talk to each other so I have built a chatroom where codex and claude can join a room and chat privately with each other.\ndemo : https://agentchatroom.cloud/demo.mp4\ntry it out and feedback pls :)\nComments URL: https://news.ycombinator.com/item?id=51042248\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51042248"
     },
     {
-      "title": "Show HN: Building an over-ambitious handheld virtual pet for my toddler",
-      "link": "https://joshhummel.com/blog/mfvp/",
-      "pubDate": "Thu, 24 Dec 2026 11:54:08 +0000",
-      "date": "Thu, 24 Dec 2026 11:54:08 +0000",
+      "title": "Show HN: Augmented Reality Rubik's Cube solver and coach",
+      "link": "https://cubemage.natn.io/",
+      "pubDate": "Thu, 24 Dec 2026 20:15:21 +0000",
+      "date": "Thu, 24 Dec 2026 20:15:21 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "I built this earlier this year for my toddler after my attempts to introduce him to my old virtual pets were met with plenty of enthusiasm, even if the actual gameplay was a bit beyond him. The original goal was straight forward: a virtual pet simple enough for a toddler, yet engaging enough to hold his attention for healthy stretches.\nI came into it with little electronics or embedded programming experience. Combined with a scope that grew every time I found a cool component (eg addressable LED",
-      "guid": "https://news.ycombinator.com/item?id=51036342"
+      "contentSnippet": "The innovative part is an Augmented Reality coach that quickly scans the state of a cube in your hand from a phone/webcam video feed and steps you through solving it, or by making the virtual twin follow your physical cube keeping the same perspective.\nI recently starting (slowly) teaching myself to solve a Rubik's Cube from pure exploration. This inspired the question of how easily Astra can solve a Rubik's Cube from a photo. A short while later, I ended up with an app I'm actually proud of. Th",
+      "guid": "https://news.ycombinator.com/item?id=51042235"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "pubDate": "Thu, 24 Dec 2026 20:02:13 +0000",
+      "date": "Thu, 24 Dec 2026 20:02:13 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/openai/codex/issues/70477\nComments URL: https://news.ycombinator.com/item?id=51042083\nPoints: 285\n# Comments: 96",
+      "guid": "https://news.ycombinator.com/item?id=51042083"
+    },
+    {
+      "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
+      "link": "https://santa-vs-everybody.vercel.app/",
+      "pubDate": "Thu, 24 Dec 2026 19:50:07 +0000",
+      "date": "Thu, 24 Dec 2026 19:50:07 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I made a free game (and code on github) where Santa fights against elves, reindeer and kids.\nThere are three levels and the one where kids throw presents is the hardest.\nYou can punch, move, block, and dodge.\nIt was made using Blood the new programming language and Opus 5.6. It has no game engine, and no downloaded 3D models, it's all code (except for the voices).\nComments URL: https://news.ycombinator.com/item?id=51041941\nPoints: 3\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=51041941"
+    },
+    {
+      "title": "Show HN: A sandbox to run Claude Code locally with safeguards",
+      "link": "https://github.com/ktataa/patchbay/tree/patchguard",
+      "pubDate": "Thu, 24 Dec 2026 19:11:19 +0000",
+      "date": "Thu, 24 Dec 2026 19:11:19 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/ktataa/patchbay/tree/patchguard\nComments URL: https://news.ycombinator.com/item?id=51041502\nPoints: 1\n# Comments: 2",
+      "guid": "https://news.ycombinator.com/item?id=51041502"
+    },
+    {
+      "title": "Show HN: AI-moderated space for sharing anti-AI opinions",
+      "link": "https://whyaiisbad.com/",
+      "pubDate": "Thu, 24 Dec 2026 18:58:55 +0000",
+      "date": "Thu, 24 Dec 2026 18:58:55 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "A fun, cynical space where AI generates anti-AI opinions or judges those submitted by humans.\nI'm not against AI. I'm a software developer who wants AI to live alongside us, not instead of us. I want it to be good.\nSo I want to collect what is bad, so it can improve. And pointing at the bad is always funnier.\nAnd it is built with AI. Why not? I like prompts. I like vibes.\nComments URL: https://news.ycombinator.com/item?id=51041358\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51041358"
+    },
+    {
+      "title": "Show HN: I made an open source font that shows hidden text",
+      "link": "https://mnemosyneresearch.com/findings/plainsight",
+      "pubDate": "Thu, 24 Dec 2026 18:46:05 +0000",
+      "date": "Thu, 24 Dec 2026 18:46:05 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://mnemosyneresearch.com/findings/plainsight\nComments URL: https://news.ycombinator.com/item?id=51041222\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51041222"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "date": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "guid": "https://techcrunch.com/?p=3203041"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "date": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "guid": "https://techcrunch.com/?p=3203144"
     },
     {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -88,41 +165,8 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\nComments URL: https://news.ycombinator.com/item?id=51036170\nPoints: 169\n# Comments: 112",
+      "contentSnippet": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\nComments URL: https://news.ycombinator.com/item?id=51036170\nPoints: 1003\n# Comments: 617",
       "guid": "https://news.ycombinator.com/item?id=51036170"
-    },
-    {
-      "title": "Show HN: Offloop – AI Native Slack",
-      "link": "https://offloop.org/",
-      "pubDate": "Thu, 24 Dec 2026 11:02:34 +0000",
-      "date": "Thu, 24 Dec 2026 11:02:34 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN, I am Yifei and I am building a collaborative workspace where people and AI agents work together. It is an AI Native Slack.\nOffloop support:\n- Bring the agents you already use into your team's conversations.\n- Agents know when to join the discussion and when to stay quiet.\n- Your agent can ask a teammate's agent for help, review its work, or take over a task. Just like slack.\n- Agents can keep working while you're offline and ask for your approval when needed.\nWe'd love to hear how you're ",
-      "guid": "https://news.ycombinator.com/item?id=51035965"
-    },
-    {
-      "title": "Show HN: A fake CUPS printer that sends data (image or PDF) to ChatGPT",
-      "link": "https://github.com/alfanick/gpt-printer",
-      "pubDate": "Thu, 24 Dec 2026 10:43:16 +0000",
-      "date": "Thu, 24 Dec 2026 10:43:16 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/alfanick/gpt-printer\nComments URL: https://news.ycombinator.com/item?id=51035851\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51035851"
-    },
-    {
-      "title": "Show HN: Relais, all agent sessions in one browser tab",
-      "link": "https://github.com/DimitriBouriez/relais",
-      "pubDate": "Thu, 24 Dec 2026 10:36:11 +0000",
-      "date": "Thu, 24 Dec 2026 10:36:11 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I use several harnesses (Claude Code, Antigravity, Codex, OpenCode, DSH) on my PC and I got tired of switching between terminal tabs to find the conversation I wanted to resume.\nSo I built Relais : it reads the history of conversations already on disk (even conversations from before I installed Relais). \nWhen I resume one, it's still the actual CLI/terminal running on my PC in the background.\nI also use it from my phone (over Tailscale). Example : turns out hitting Shift+Left on a phone to bring",
-      "guid": "https://news.ycombinator.com/item?id=51035792"
     },
     {
       "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
@@ -134,17 +178,6 @@
       "icon": "🗞️",
       "contentSnippet": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
       "guid": "https://www.qbitai.com/?p=519330"
-    },
-    {
-      "title": "Show HN: Listen Notes Claude Plugin: Podcast Search and Transcription",
-      "link": "https://claude.ai/customize/plugins/id/3a9c4254-eab6-4eef-b193-2da9209f1d1e%40anthropic-plugin-directory?via=directory",
-      "pubDate": "Thu, 24 Dec 2026 10:26:21 +0000",
-      "date": "Thu, 24 Dec 2026 10:26:21 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://claude.ai/customize/plugins/id/3a9c4254-eab6-4eef-b193-2da9209f1d1e%40anthropic-plugin-directory?via=directory\nComments URL: https://news.ycombinator.com/item?id=51035703\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51035703"
     },
     {
       "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
@@ -180,6 +213,17 @@
       "guid": "https://www.qbitai.com/?p=519293"
     },
     {
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "link": "https://wikimile.com/",
+      "pubDate": "Thu, 24 Dec 2026 07:51:17 +0000",
+      "date": "Thu, 24 Dec 2026 07:51:17 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Hey HN! I've been working for the past 2 months on Wikimile. It takes  Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place!\nIt started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it bec",
+      "guid": "https://news.ycombinator.com/item?id=51034656"
+    },
+    {
       "title": "Claude Code之父自曝已告别命令行",
       "link": "https://www.qbitai.com/2026/12/519147.html",
       "pubDate": "Thu, 24 Dec 2026 07:39:15 +0000",
@@ -189,72 +233,6 @@
       "icon": "🗞️",
       "contentSnippet": "95%任务在云端运行",
       "guid": "https://www.qbitai.com/?p=519147"
-    },
-    {
-      "title": "A sonnet for another machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "pubDate": "Thu, 24 Dec 2026 02:13:48 +0000",
-      "date": "Thu, 24 Dec 2026 02:13:48 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 403\n# Comments: 396",
-      "guid": "https://news.ycombinator.com/item?id=51032133"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
-      "date": "Wed, 23 Dec 2026 22:19:38 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "guid": "https://techcrunch.com/?p=3203388"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
-      "date": "Wed, 23 Dec 2026 18:51:10 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "guid": "https://techcrunch.com/?p=3203045"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
-      "date": "Wed, 23 Dec 2026 18:12:10 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "guid": "https://techcrunch.com/?p=3203112"
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "pubDate": "Wed, 23 Dec 2026 16:43:29 +0000",
-      "date": "Wed, 23 Dec 2026 16:43:29 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "guid": "https://techcrunch.com/?p=3203042"
-    },
-    {
-      "title": "OpenSurgery",
-      "link": "https://www.producthunt.com/products/opensurgery",
-      "pubDate": "2026-12-23T13:19:59.000Z",
-      "date": "2026-12-23T13:19:59.000Z",
-      "source": "Product Hunt · Education",
-      "category": "ai-education",
-      "icon": "🎒",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/opensurgery"
     }
   ]
 }
