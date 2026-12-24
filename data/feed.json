@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T22:26:33.340Z",
+  "generatedAt": "2026-12-24T04:15:15.406Z",
   "lookbackHours": 24,
-  "totalItems": 23,
+  "totalItems": 25,
   "items": [
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-23T22:26:33.104Z",
-      "date": "2026-12-23T22:26:33.104Z",
+      "pubDate": "2026-12-24T04:15:14.887Z",
+      "date": "2026-12-24T04:15:14.887Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "HKUDS/Vibe-Trading",
       "link": "https://github.com/HKUDS/Vibe-Trading",
-      "pubDate": "2026-12-23T22:26:33.104Z",
-      "date": "2026-12-23T22:26:33.104Z",
+      "pubDate": "2026-12-24T04:15:14.887Z",
+      "date": "2026-12-24T04:15:14.887Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "NVIDIA/garak",
       "link": "https://github.com/NVIDIA/garak",
-      "pubDate": "2026-12-23T22:26:33.104Z",
-      "date": "2026-12-23T22:26:33.104Z",
+      "pubDate": "2026-12-24T04:15:14.887Z",
+      "date": "2026-12-24T04:15:14.887Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "google-research/harness2",
       "link": "https://github.com/google-research/harness2",
-      "pubDate": "2026-12-23T22:26:33.104Z",
-      "date": "2026-12-23T22:26:33.104Z",
+      "pubDate": "2026-12-24T04:15:14.887Z",
+      "date": "2026-12-24T04:15:14.887Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,13 +50,112 @@
     {
       "title": "MengTo/Skills",
       "link": "https://github.com/MengTo/Skills",
-      "pubDate": "2026-12-23T22:26:33.104Z",
-      "date": "2026-12-23T22:26:33.104Z",
+      "pubDate": "2026-12-24T04:15:14.887Z",
+      "date": "2026-12-24T04:15:14.887Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.\nhttps://designcode.io\n\nAgent Skills\n \nThese are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build.\n \nAt DesignCode, I teach courses on using AI tools to build apps and games.\n \n\n \nSkills from the cover\n \n \n  \n  \n \n   ",
       "guid": "https://github.com/MengTo/Skills"
+    },
+    {
+      "title": "Show HN: Kedo – open-source Gantt planner and time tracker",
+      "link": "https://printf.app/kedo/",
+      "pubDate": "Thu, 24 Dec 2026 03:13:37 +0000",
+      "date": "Thu, 24 Dec 2026 03:13:37 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://printf.app/kedo/\nComments URL: https://news.ycombinator.com/item?id=51032620\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51032620"
+    },
+    {
+      "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
+      "link": "https://github.com/duelpointai/duelpoint-bench",
+      "pubDate": "Thu, 24 Dec 2026 03:02:57 +0000",
+      "date": "Thu, 24 Dec 2026 03:02:57 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/duelpointai/duelpoint-bench\nComments URL: https://news.ycombinator.com/item?id=51032534\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51032534"
+    },
+    {
+      "title": "Show HN: Trama – A desktop app to review Claude Code plans as a graph",
+      "link": "https://github.com/marciocadev/trama",
+      "pubDate": "Thu, 24 Dec 2026 02:18:15 +0000",
+      "date": "Thu, 24 Dec 2026 02:18:15 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/marciocadev/trama\nComments URL: https://news.ycombinator.com/item?id=51032168\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51032168"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "pubDate": "Thu, 24 Dec 2026 02:13:48 +0000",
+      "date": "Thu, 24 Dec 2026 02:13:48 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 136\n# Comments: 124",
+      "guid": "https://news.ycombinator.com/item?id=51032133"
+    },
+    {
+      "title": "Show HN: Memro – Stop Claude Code and Codex overwriting each others work",
+      "link": "https://github.com/memrohq/memro",
+      "pubDate": "Thu, 24 Dec 2026 01:38:35 +0000",
+      "date": "Thu, 24 Dec 2026 01:38:35 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/memrohq/memro\nComments URL: https://news.ycombinator.com/item?id=51031813\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51031813"
+    },
+    {
+      "title": "Show HN: Open-source video dubbing and lip-sync",
+      "link": "https://hectorrguez.github.io/libredub/",
+      "pubDate": "Thu, 24 Dec 2026 01:08:46 +0000",
+      "date": "Thu, 24 Dec 2026 01:08:46 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I stitched together an open source alternative to ElevenLabs Dubbing v2.5 + Lipsync.\n- Music and background audio separation: python-audio-separator\n- Face detection, tracking, and speaker identification: RetinaFace-PyTorch, OC-SORT, and Light-ASD\n- Transcription, translation and voice cues: whisper-large-v3-turbo and AGENTS.md\n- Voice cloning and dubbing: OpenVoiceV2 (timbre transfer to avoid accent bleed) and Fish Audio Drama 3\n- Lip-sync: TBDub\nComments URL: https://news.ycombinator.com/item?",
+      "guid": "https://news.ycombinator.com/item?id=51031553"
+    },
+    {
+      "title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
+      "link": "https://github.com/Dayyoung/snshero-ep3/",
+      "pubDate": "Thu, 24 Dec 2026 00:47:33 +0000",
+      "date": "Thu, 24 Dec 2026 00:47:33 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/Dayyoung/snshero-ep3/\nComments URL: https://news.ycombinator.com/item?id=51031362\nPoints: 3\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=51031362"
+    },
+    {
+      "title": "Show HN: Negotiated US health care prices made transparent and open source",
+      "link": "https://benefitpredict.org/",
+      "pubDate": "Thu, 24 Dec 2026 00:33:12 +0000",
+      "date": "Thu, 24 Dec 2026 00:33:12 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hi HN!\nI've been working the last few weeks on benefitpredict.org. \nThis project aims to make all the negotiated healthcare prices and marketplace plan info in the US easy to utilize both for consumers and machines.\nPlease try it out and let me know what you think.\nhttps://github.com/timothycrosley/benefitpredict\nhttps://huggingface.co/datasets/benefitpredict/rates\nhttps://timothycrosley.com/benefitpredict\nComments URL: https://news.ycombinator.com/item?id=51031236\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51031236"
+    },
+    {
+      "title": "Show HN: AI Content Studio – open-source, looking for partners/developers",
+      "link": "https://github.com/naqashafzal/AI-Content-Studio",
+      "pubDate": "Thu, 24 Dec 2026 00:16:02 +0000",
+      "date": "Thu, 24 Dec 2026 00:16:02 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "AI Content Studio has reached 1,076 stars and 271 forks. Looking for contributors, integration partners, and honest feedback from builders and creators.\nComments URL: https://news.ycombinator.com/item?id=51031077\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51031077"
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -70,50 +169,6 @@
       "guid": "https://techcrunch.com/?p=3203388"
     },
     {
-      "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
-      "link": "https://github.com/Scalerize/InfiniteGpu",
-      "pubDate": "Wed, 23 Dec 2026 22:03:31 +0000",
-      "date": "Wed, 23 Dec 2026 22:03:31 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Scalerize/InfiniteGpu\nComments URL: https://news.ycombinator.com/item?id=51029558\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51029558"
-    },
-    {
-      "title": "Show HN: Zero WebGL optical engine for the web",
-      "link": "https://glascii.dev/",
-      "pubDate": "Wed, 23 Dec 2026 22:00:02 +0000",
-      "date": "Wed, 23 Dec 2026 22:00:02 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey HN and fellow engineers!\nThere isn’t a truly lightweight way to do real glass refraction in the browser, so I built this zero webgl optical engine and open sourced it.\n- real light refraction over live, selectable HTML (plain SVG & CSS)\n- ~25KB gzip, zero dependencies\n- Cross browser support (Chrome, Safari, Firefox)\n- Display p3 immune\nWould love to know what you think!\nComments URL: https://news.ycombinator.com/item?id=51029514\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51029514"
-    },
-    {
-      "title": "Anthropic's \"shadow company\" of AI agents",
-      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "pubDate": "Wed, 23 Dec 2026 20:58:30 +0000",
-      "date": "Wed, 23 Dec 2026 20:58:30 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/\nComments URL: https://news.ycombinator.com/item?id=51028795\nPoints: 44\n# Comments: 22",
-      "guid": "https://news.ycombinator.com/item?id=51028795"
-    },
-    {
-      "title": "Show HN: Gron Rewritten in Blood",
-      "link": "https://github.com/vzkn/bgron",
-      "pubDate": "Wed, 23 Dec 2026 20:40:47 +0000",
-      "date": "Wed, 23 Dec 2026 20:40:47 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey people! I wanted to try blood, so I had claude rewrite gron(transforms JSON into discrete assignments to make it easier to grep) in it.\nIt ended up about 27x faster lol\nIt's just a fun project, but I'd love to hear what you think.\nComments URL: https://news.ycombinator.com/item?id=51028604\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51028604"
-    },
-    {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "pubDate": "Wed, 23 Dec 2026 19:56:25 +0000",
@@ -121,7 +176,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\nComments URL: https://news.ycombinator.com/item?id=51028083\nPoints: 71\n# Comments: 37",
+      "contentSnippet": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\nComments URL: https://news.ycombinator.com/item?id=51028083\nPoints: 131\n# Comments: 73",
       "guid": "https://news.ycombinator.com/item?id=51028083"
     },
     {
@@ -145,6 +200,17 @@
       "icon": "📰",
       "contentSnippet": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "guid": "https://techcrunch.com/?p=3203045"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "date": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "guid": "https://techcrunch.com/?p=3203112"
     },
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -211,50 +277,6 @@
       "icon": "🗞️",
       "contentSnippet": "",
       "guid": "https://www.qbitai.com/?p=518985"
-    },
-    {
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "source": "OpenAI · News",
-      "category": "news",
-      "icon": "📡",
-      "contentSnippet": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "guid": "https://openai.com/index/animating-worlds"
-    },
-    {
-      "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
-      "link": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
-      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "Listening to the year’s best episodes, educators discussed checking AI graders, honoring home languages, supporting new teachers, and more.",
-      "guid": "post-guid-dF8Ba7"
-    },
-    {
-      "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
-      "link": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
-      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "",
-      "guid": "post-guid-72fb51cB"
-    },
-    {
-      "title": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
-      "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
-      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "source": "EdSurge · Education Tech",
-      "category": "ai-education",
-      "icon": "📚",
-      "contentSnippet": "In a year dominated by AI, teachers, researchers and executives say they valued people most — and the hard questions technology forced them to ask.",
-      "guid": "post-guid-67b8436d"
     }
   ]
 }
