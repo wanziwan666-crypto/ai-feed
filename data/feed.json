@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T12:51:56.075Z",
+  "generatedAt": "2026-12-25T22:19:29.087Z",
   "lookbackHours": 24,
-  "totalItems": 19,
+  "totalItems": 17,
   "items": [
     {
       "title": "f/prompts.chat",
       "link": "https://github.com/f/prompts.chat",
-      "pubDate": "2026-12-25T12:51:55.642Z",
-      "date": "2026-12-25T12:51:55.642Z",
+      "pubDate": "2026-12-25T22:19:28.607Z",
+      "date": "2026-12-25T22:19:28.607Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "BerriAI/litellm",
       "link": "https://github.com/BerriAI/litellm",
-      "pubDate": "2026-12-25T12:51:55.642Z",
-      "date": "2026-12-25T12:51:55.642Z",
+      "pubDate": "2026-12-25T22:19:28.607Z",
+      "date": "2026-12-25T22:19:28.607Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "anthropics/skills",
       "link": "https://github.com/anthropics/skills",
-      "pubDate": "2026-12-25T12:51:55.642Z",
-      "date": "2026-12-25T12:51:55.642Z",
+      "pubDate": "2026-12-25T22:19:28.607Z",
+      "date": "2026-12-25T22:19:28.607Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "anthropics/sandbox-runtime",
       "link": "https://github.com/anthropics/sandbox-runtime",
-      "pubDate": "2026-12-25T12:51:55.642Z",
-      "date": "2026-12-25T12:51:55.642Z",
+      "pubDate": "2026-12-25T22:19:28.607Z",
+      "date": "2026-12-25T22:19:28.607Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -48,48 +48,81 @@
       "guid": "https://github.com/anthropics/sandbox-runtime"
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
-      "pubDate": "Fri, 25 Dec 2026 11:34:31 +0000",
-      "date": "Fri, 25 Dec 2026 11:34:31 +0000",
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "link": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "pubDate": "Fri, 25 Dec 2026 21:23:34 +0000",
+      "date": "Fri, 25 Dec 2026 21:23:34 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "TL;DR:\n  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n\nHey everyone!\nA few days ago I wondered what the current state of local models for the iPhone is.\nWhile we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.\nThere are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tec",
+      "guid": "https://news.ycombinator.com/item?id=51054102"
+    },
+    {
+      "title": "/visualize (open-source skill to visualize anything)",
+      "link": "https://aaryan1524.github.io/Visualize/",
+      "pubDate": "Fri, 25 Dec 2026 21:11:10 +0000",
+      "date": "Fri, 25 Dec 2026 21:11:10 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.\nThe AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.\nComments URL: https://news.ycombinator.com/item?id=51048456\nPoints: 13\n# Comments: 2",
-      "guid": "https://news.ycombinator.com/item?id=51048456"
+      "contentSnippet": "Article URL: https://aaryan1524.github.io/Visualize/\nComments URL: https://news.ycombinator.com/item?id=51053961\nPoints: 31\n# Comments: 5",
+      "guid": "https://news.ycombinator.com/item?id=51053961"
     },
     {
-      "title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
-      "link": "https://github.com/ZainYoussef/Ephem",
-      "pubDate": "Fri, 25 Dec 2026 11:30:14 +0000",
-      "date": "Fri, 25 Dec 2026 11:30:14 +0000",
+      "title": "Show HN: The story of Christmas, rendered with Three.js in your browser (2 MB)",
+      "link": "https://rejoy.games/stories/the-birth-of-jesus",
+      "pubDate": "Fri, 25 Dec 2026 20:47:17 +0000",
+      "date": "Fri, 25 Dec 2026 20:47:17 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/ZainYoussef/Ephem\nComments URL: https://news.ycombinator.com/item?id=51048426\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=51048426"
+      "contentSnippet": "Show HN: The story of Christmas, rendered with Three.js in your browser (2 MB)\nhttps://rejoy.games/stories/the-birth-of-jesus\nI made a two-and-a-half-minute animated video about the birth of Jesus (Luke 2:6–20). It plays like a video, but every frame is rendered in real time in your browser using Three.js.\nWhy not just use a video?\nThe video itself is about 2.2 MB, including Three.js, models, voices and sound effects, compared to roughly 40–100 MB for a typical 1080p MP4 of the same length.\nAnot",
+      "guid": "https://news.ycombinator.com/item?id=51053731"
     },
     {
-      "title": "Show HN: Orochi – Python 3.15 in pure Go, with a sandbox and an AOT compiler",
-      "link": "https://i2y.github.io/orochi/",
-      "pubDate": "Fri, 25 Dec 2026 11:23:02 +0000",
-      "date": "Fri, 25 Dec 2026 11:23:02 +0000",
+      "title": "Show HN: Snow Simulator",
+      "link": "https://claude.ai/artifact/2952JsybtbdwkHsB2iJmsM",
+      "pubDate": "Fri, 25 Dec 2026 20:45:31 +0000",
+      "date": "Fri, 25 Dec 2026 20:45:31 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "I wanted to run Python inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate Python install.\nOrochi is a Python 3.15 interpreter in Go, largely translated from CPython's C code. The bytecode VM is different: it is register-based, with no JIT. Most of the standard library works. There is also a compiler that turns a Python program into a single executable.\nI built it with AI. The output is compared with real CPython, and most of CPython's own tests pass,",
-      "guid": "https://news.ycombinator.com/item?id=51048380"
+      "contentSnippet": "Article URL: https://claude.ai/artifact/2952JsybtbdwkHsB2iJmsM\nComments URL: https://news.ycombinator.com/item?id=51053707\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51053707"
     },
     {
-      "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
-      "link": "https://ravens.run/",
-      "pubDate": "Fri, 25 Dec 2026 08:06:54 +0000",
-      "date": "Fri, 25 Dec 2026 08:06:54 +0000",
+      "title": "Show HN: Software-factory, a Claude agent line where code decides what is done",
+      "link": "https://github.com/itguruhaseeb/software-factory",
+      "pubDate": "Fri, 25 Dec 2026 20:38:47 +0000",
+      "date": "Fri, 25 Dec 2026 20:38:47 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "I built ravens.run because I kept switching between Claude Code, Codex, Antigravity, and sometimes Muse. It makes it easy for an AI to send information about what you're working on to ravens.run, which can then be picked up by a different AI elsewhere (\"send a raven\", \"run raven 4\").\nYou can also use it without signing in at all by telling an AI something like:\nRead https://ravens.run/try and send a test raven with a quick summary of what we're working on.\nRuns on Cloudflare Workers + D1. Includ",
-      "guid": "https://news.ycombinator.com/item?id=51047293"
+      "contentSnippet": "Article URL: https://github.com/itguruhaseeb/software-factory\nComments URL: https://news.ycombinator.com/item?id=51053628\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51053628"
+    },
+    {
+      "title": "Show HN: Swaydio – a webcam rhythm game, supports local music",
+      "link": "https://swaydio.com/",
+      "pubDate": "Fri, 25 Dec 2026 18:48:48 +0000",
+      "date": "Fri, 25 Dec 2026 18:48:48 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "(Best in Chrome)\nHow it works: MediaPipe for body tracking; three.js for rendering; camera pictures and songs you load are local only and never leave your computer\nSongs are a huge bottleneck, still haven't cracked it yet. Using Claude + Suno; melody and production etc are great, but the lyrics are more miss than hit. Sinking a lot of time into listening to and revising songs. Tried to ask Claude to devise a way to hillclimb overnight, came back to songs that were the worst I'd ever heard, I kno",
+      "guid": "https://news.ycombinator.com/item?id=51052551"
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "pubDate": "Fri, 25 Dec 2026 17:35:19 +0000",
+      "date": "Fri, 25 Dec 2026 17:35:19 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\nComments URL: https://news.ycombinator.com/item?id=51051727\nPoints: 28\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=51051727"
     },
     {
       "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -125,39 +158,6 @@
       "guid": "https://www.qbitai.com/?p=519467"
     },
     {
-      "title": "Show HN: Ytimesy – open-source Devin. Use your existing subscription",
-      "link": "https://github.com/y-times-y/ytimesy",
-      "pubDate": "Fri, 25 Dec 2026 07:23:54 +0000",
-      "date": "Fri, 25 Dec 2026 07:23:54 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN, I created ytimesy to solve my own problem.\nI wanted my agents to keep working and stop my MacBook from heating up so now you can use them in the cloud with your own subscription.\nI was not able to keep up with all my agents so I created Y² (super agent/bot). It is proactive and has allowed me to ship a lot more.\nYtimesY has it's own harness.\nTry it out!\nComments URL: https://news.ycombinator.com/item?id=51047056\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51047056"
-    },
-    {
-      "title": "Show HN: Merry Christmas HN in Browser P2P Homeworld Inspired MMO",
-      "link": "https://comalice.github.io/sector-drift/",
-      "pubDate": "Fri, 25 Dec 2026 07:16:37 +0000",
-      "date": "Fri, 25 Dec 2026 07:16:37 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hello my dear beloved friends.\nI have been on Hacker News for... eight years? I value you all, your plain speech, your integrity, your honesty, and your opinions.\nI've hit a somewhat difficult time personally, and my mind has tried to turn every work I do into some way to make money. Instead of following my fearful instinct, I offer you a game I've always wanted.\nThis is an homage to Homeworld 2 and 3, with mechwarrior style slot systems for ship hull classes, a rather deep tech tree, and 7 race",
-      "guid": "https://news.ycombinator.com/item?id=51047009"
-    },
-    {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "pubDate": "Fri, 25 Dec 2026 07:01:20 +0000",
-      "date": "Fri, 25 Dec 2026 07:01:20 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure\nComments URL: https://news.ycombinator.com/item?id=51046929\nPoints: 0\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51046929"
-    },
-    {
       "title": "罕见，马斯克刚收购了一家德国公司",
       "link": "https://www.qbitai.com/2026/12/519455.html",
       "pubDate": "Fri, 25 Dec 2026 06:46:15 +0000",
@@ -189,28 +189,6 @@
       "icon": "📰",
       "contentSnippet": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "guid": "https://techcrunch.com/?p=3203542"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "date": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "guid": "https://techcrunch.com/?p=3203041"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "date": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "guid": "https://techcrunch.com/?p=3203144"
     }
   ]
 }
