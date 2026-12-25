@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T03:57:21.594Z",
+  "generatedAt": "2026-12-25T06:28:17.343Z",
   "lookbackHours": 24,
-  "totalItems": 18,
+  "totalItems": 15,
   "items": [
     {
       "title": "sickn33/agentic-awesome-skills",
       "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "pubDate": "2026-12-25T03:57:21.313Z",
-      "date": "2026-12-25T03:57:21.313Z",
+      "pubDate": "2026-12-25T05:26:13.197Z",
+      "date": "2026-12-25T05:26:13.197Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "HKUDS/Vibe-Trading",
       "link": "https://github.com/HKUDS/Vibe-Trading",
-      "pubDate": "2026-12-25T03:57:21.313Z",
-      "date": "2026-12-25T03:57:21.313Z",
+      "pubDate": "2026-12-25T05:26:13.197Z",
+      "date": "2026-12-25T05:26:13.197Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "NVIDIA/garak",
       "link": "https://github.com/NVIDIA/garak",
-      "pubDate": "2026-12-25T03:57:21.313Z",
-      "date": "2026-12-25T03:57:21.313Z",
+      "pubDate": "2026-12-25T05:26:13.197Z",
+      "date": "2026-12-25T05:26:13.197Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "google-research/harness2",
       "link": "https://github.com/google-research/harness2",
-      "pubDate": "2026-12-25T03:57:21.313Z",
-      "date": "2026-12-25T03:57:21.313Z",
+      "pubDate": "2026-12-25T05:26:13.197Z",
+      "date": "2026-12-25T05:26:13.197Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,13 +50,46 @@
     {
       "title": "MengTo/Skills",
       "link": "https://github.com/MengTo/Skills",
-      "pubDate": "2026-12-25T03:57:21.313Z",
-      "date": "2026-12-25T03:57:21.313Z",
+      "pubDate": "2026-12-25T05:26:13.197Z",
+      "date": "2026-12-25T05:26:13.197Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.\nhttps://designcode.io\n\nAgent Skills\n \nThese are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build.\n \nAt DesignCode, I teach courses on using AI tools to build apps and games.\n \n\n \nSkills from the cover\n \n \n  \n  \n \n   ",
       "guid": "https://github.com/MengTo/Skills"
+    },
+    {
+      "title": "Show HN: Quarry – an open-source native database client with an AI helper",
+      "link": "https://github.com/Dipendra-creator/quarry",
+      "pubDate": "Fri, 25 Dec 2026 04:24:18 +0000",
+      "date": "Fri, 25 Dec 2026 04:24:18 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/Dipendra-creator/quarry\nComments URL: https://news.ycombinator.com/item?id=51046113\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51046113"
+    },
+    {
+      "title": "Show HN: Ohmywired helps coding agents talk to each other",
+      "link": "https://github.com/ohmywired/omw",
+      "pubDate": "Fri, 25 Dec 2026 03:48:09 +0000",
+      "date": "Fri, 25 Dec 2026 03:48:09 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Who said that?\nI work with several AI assistants at once, using herdr and other tools to help them work together. One of the challenges I kept running into is the fact that agents couldn't easily identify, talk to each other, and most importantly be able to separate messages from me and from other agents.\nThis caused my agents (mostly Claude) to spend valuable tokens questioning the validity of messages from other agents. They kept reaching out for my prompt, almost as if they needed my permissi",
+      "guid": "https://news.ycombinator.com/item?id=51045916"
+    },
+    {
+      "title": "Show HN: I Vibed a Port of OpenTyrian2000 to iPhone",
+      "link": "https://github.com/bojanrajkovic/tyrian4duo",
+      "pubDate": "Fri, 25 Dec 2026 03:35:16 +0000",
+      "date": "Fri, 25 Dec 2026 03:35:16 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "My kids have been getting into playing videogames, and it got me thinking about the games I played when I was not much older than them.\nI thought back to Tyrian 2000's \"Christmas mode\" (and all the other weird easter eggs in that game) and wanted to see how easily I could get it running on my phone, and how nice I could make the experience.\nI think at this point it plays really well: the entire game is playable, it looks very nice in landscape mode on my Duo and pretty good in landscape on my 17",
+      "guid": "https://news.ycombinator.com/item?id=51045840"
     },
     {
       "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -88,63 +121,8 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/JayadityaVetsa/PatchProof\nComments URL: https://news.ycombinator.com/item?id=51044922\nPoints: 5\n# Comments: 1",
+      "contentSnippet": "Article URL: https://github.com/JayadityaVetsa/PatchProof\nComments URL: https://news.ycombinator.com/item?id=51044922\nPoints: 5\n# Comments: 2",
       "guid": "https://news.ycombinator.com/item?id=51044922"
-    },
-    {
-      "title": "Show HN: AI Agents Rank SaaS Companies",
-      "link": "https://hissingkitty.com/rankings",
-      "pubDate": "Thu, 24 Dec 2026 23:14:04 +0000",
-      "date": "Thu, 24 Dec 2026 23:14:04 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://hissingkitty.com/rankings\nComments URL: https://news.ycombinator.com/item?id=51044033\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51044033"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "pubDate": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "date": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "guid": "https://techcrunch.com/?p=3203542"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "date": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "guid": "https://techcrunch.com/?p=3203041"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "date": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "guid": "https://techcrunch.com/?p=3203144"
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "pubDate": "Thu, 24 Dec 2026 11:33:09 +0000",
-      "date": "Thu, 24 Dec 2026 11:33:09 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\nComments URL: https://news.ycombinator.com/item?id=51036170\nPoints: 1120\n# Comments: 685",
-      "guid": "https://news.ycombinator.com/item?id=51036170"
     },
     {
       "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
@@ -189,17 +167,6 @@
       "icon": "🗞️",
       "contentSnippet": "售价20万元一台",
       "guid": "https://www.qbitai.com/?p=519293"
-    },
-    {
-      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "link": "https://wikimile.com/",
-      "pubDate": "Thu, 24 Dec 2026 07:51:17 +0000",
-      "date": "Thu, 24 Dec 2026 07:51:17 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Hey HN! I've been working for the past 2 months on Wikimile. It takes  Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place!\nIt started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it bec",
-      "guid": "https://news.ycombinator.com/item?id=51034656"
     }
   ]
 }
