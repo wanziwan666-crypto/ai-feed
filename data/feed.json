@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T22:19:29.087Z",
+  "generatedAt": "2026-12-26T03:55:24.993Z",
   "lookbackHours": 24,
-  "totalItems": 17,
+  "totalItems": 15,
   "items": [
     {
       "title": "f/prompts.chat",
       "link": "https://github.com/f/prompts.chat",
-      "pubDate": "2026-12-25T22:19:28.607Z",
-      "date": "2026-12-25T22:19:28.607Z",
+      "pubDate": "2026-12-26T03:55:24.527Z",
+      "date": "2026-12-26T03:55:24.527Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "BerriAI/litellm",
       "link": "https://github.com/BerriAI/litellm",
-      "pubDate": "2026-12-25T22:19:28.607Z",
-      "date": "2026-12-25T22:19:28.607Z",
+      "pubDate": "2026-12-26T03:55:24.527Z",
+      "date": "2026-12-26T03:55:24.527Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "anthropics/skills",
       "link": "https://github.com/anthropics/skills",
-      "pubDate": "2026-12-25T22:19:28.607Z",
-      "date": "2026-12-25T22:19:28.607Z",
+      "pubDate": "2026-12-26T03:55:24.527Z",
+      "date": "2026-12-26T03:55:24.527Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "anthropics/sandbox-runtime",
       "link": "https://github.com/anthropics/sandbox-runtime",
-      "pubDate": "2026-12-25T22:19:28.607Z",
-      "date": "2026-12-25T22:19:28.607Z",
+      "pubDate": "2026-12-26T03:55:24.527Z",
+      "date": "2026-12-26T03:55:24.527Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -48,81 +48,103 @@
       "guid": "https://github.com/anthropics/sandbox-runtime"
     },
     {
-      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-      "link": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-      "pubDate": "Fri, 25 Dec 2026 21:23:34 +0000",
-      "date": "Fri, 25 Dec 2026 21:23:34 +0000",
+      "title": "Show HN: MailIsle – Open-source, self-hostable multi-account email client",
+      "link": "https://github.com/answerwisedev/MailIsle",
+      "pubDate": "Sat, 26 Dec 2026 02:33:39 +0000",
+      "date": "Sat, 26 Dec 2026 02:33:39 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "TL;DR:\n  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n\nHey everyone!\nA few days ago I wondered what the current state of local models for the iPhone is.\nWhile we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.\nThere are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tec",
-      "guid": "https://news.ycombinator.com/item?id=51054102"
+      "contentSnippet": "Article URL: https://github.com/answerwisedev/MailIsle\nComments URL: https://news.ycombinator.com/item?id=51056604\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51056604"
     },
     {
-      "title": "/visualize (open-source skill to visualize anything)",
-      "link": "https://aaryan1524.github.io/Visualize/",
-      "pubDate": "Fri, 25 Dec 2026 21:11:10 +0000",
-      "date": "Fri, 25 Dec 2026 21:11:10 +0000",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "pubDate": "Sat, 26 Dec 2026 01:57:19 +0000",
+      "date": "Sat, 26 Dec 2026 01:57:19 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "Claude此前就被质疑故意搞砸AI研究",
+      "guid": "https://www.qbitai.com/?p=519593"
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "pubDate": "Sat, 26 Dec 2026 01:55:21 +0000",
+      "date": "Sat, 26 Dec 2026 01:55:21 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://aaryan1524.github.io/Visualize/\nComments URL: https://news.ycombinator.com/item?id=51053961\nPoints: 31\n# Comments: 5",
-      "guid": "https://news.ycombinator.com/item?id=51053961"
+      "contentSnippet": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 69\n# Comments: 79",
+      "guid": "https://news.ycombinator.com/item?id=51056347"
     },
     {
-      "title": "Show HN: The story of Christmas, rendered with Three.js in your browser (2 MB)",
-      "link": "https://rejoy.games/stories/the-birth-of-jesus",
-      "pubDate": "Fri, 25 Dec 2026 20:47:17 +0000",
-      "date": "Fri, 25 Dec 2026 20:47:17 +0000",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "link": "https://www.qbitai.com/2026/12/519541.html",
+      "pubDate": "Sat, 26 Dec 2026 01:53:26 +0000",
+      "date": "Sat, 26 Dec 2026 01:53:26 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "6.3 Astra薅羊毛，薅了个寂寞",
+      "guid": "https://www.qbitai.com/?p=519541"
+    },
+    {
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/519504.html",
+      "pubDate": "Sat, 26 Dec 2026 01:41:15 +0000",
+      "date": "Sat, 26 Dec 2026 01:41:15 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "产业AI走向去中心化",
+      "guid": "https://www.qbitai.com/?p=519504"
+    },
+    {
+      "title": "Show HN: A map/timeline showing people groups alive at the same time",
+      "link": "https://humantimelineproject.pages.dev/",
+      "pubDate": "Sat, 26 Dec 2026 00:15:13 +0000",
+      "date": "Sat, 26 Dec 2026 00:15:13 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Show HN: The story of Christmas, rendered with Three.js in your browser (2 MB)\nhttps://rejoy.games/stories/the-birth-of-jesus\nI made a two-and-a-half-minute animated video about the birth of Jesus (Luke 2:6–20). It plays like a video, but every frame is rendered in real time in your browser using Three.js.\nWhy not just use a video?\nThe video itself is about 2.2 MB, including Three.js, models, voices and sound effects, compared to roughly 40–100 MB for a typical 1080p MP4 of the same length.\nAnot",
-      "guid": "https://news.ycombinator.com/item?id=51053731"
+      "contentSnippet": "I've always found it fascinating to think about timeline of the history of our species, especially as it relates to our movement on the world map, for example which civilizations existed at the same time, while likely being unaware of each other (in most cases). To help illustrate this, I created a free and open source map/timeline where you can pick any year and see who was living where. No ads, no accounts, no tracking, just for education purposes.\nThe Human Timeline Project is a world map of ",
+      "guid": "https://news.ycombinator.com/item?id=51055504"
     },
     {
-      "title": "Show HN: Snow Simulator",
-      "link": "https://claude.ai/artifact/2952JsybtbdwkHsB2iJmsM",
-      "pubDate": "Fri, 25 Dec 2026 20:45:31 +0000",
-      "date": "Fri, 25 Dec 2026 20:45:31 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://claude.ai/artifact/2952JsybtbdwkHsB2iJmsM\nComments URL: https://news.ycombinator.com/item?id=51053707\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51053707"
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "date": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "guid": "https://techcrunch.com/?p=3203654"
     },
     {
-      "title": "Show HN: Software-factory, a Claude agent line where code decides what is done",
-      "link": "https://github.com/itguruhaseeb/software-factory",
-      "pubDate": "Fri, 25 Dec 2026 20:38:47 +0000",
-      "date": "Fri, 25 Dec 2026 20:38:47 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/itguruhaseeb/software-factory\nComments URL: https://news.ycombinator.com/item?id=51053628\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51053628"
-    },
-    {
-      "title": "Show HN: Swaydio – a webcam rhythm game, supports local music",
-      "link": "https://swaydio.com/",
-      "pubDate": "Fri, 25 Dec 2026 18:48:48 +0000",
-      "date": "Fri, 25 Dec 2026 18:48:48 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "(Best in Chrome)\nHow it works: MediaPipe for body tracking; three.js for rendering; camera pictures and songs you load are local only and never leave your computer\nSongs are a huge bottleneck, still haven't cracked it yet. Using Claude + Suno; melody and production etc are great, but the lyrics are more miss than hit. Sinking a lot of time into listening to and revising songs. Tried to ask Claude to devise a way to hillclimb overnight, came back to songs that were the worst I'd ever heard, I kno",
-      "guid": "https://news.ycombinator.com/item?id=51052551"
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "pubDate": "Fri, 25 Dec 2026 17:35:19 +0000",
-      "date": "Fri, 25 Dec 2026 17:35:19 +0000",
+      "title": "Evil Attractor States in LLMs",
+      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "pubDate": "Fri, 25 Dec 2026 23:17:07 +0000",
+      "date": "Fri, 25 Dec 2026 23:17:07 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\nComments URL: https://news.ycombinator.com/item?id=51051727\nPoints: 28\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=51051727"
+      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 121\n# Comments: 62",
+      "guid": "https://news.ycombinator.com/item?id=51054983"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "pubDate": "Fri, 25 Dec 2026 19:58:31 +0000",
+      "date": "Fri, 25 Dec 2026 19:58:31 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 254\n# Comments: 143",
+      "guid": "https://news.ycombinator.com/item?id=51053188"
     },
     {
       "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -145,50 +167,6 @@
       "icon": "🗞️",
       "contentSnippet": "Adam之父也差点丢饭碗",
       "guid": "https://www.qbitai.com/?p=519486"
-    },
-    {
-      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "link": "https://www.qbitai.com/2026/12/519467.html",
-      "pubDate": "Fri, 25 Dec 2026 07:24:56 +0000",
-      "date": "Fri, 25 Dec 2026 07:24:56 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "脏数据清洗、网页开发一句话搞定",
-      "guid": "https://www.qbitai.com/?p=519467"
-    },
-    {
-      "title": "罕见，马斯克刚收购了一家德国公司",
-      "link": "https://www.qbitai.com/2026/12/519455.html",
-      "pubDate": "Fri, 25 Dec 2026 06:46:15 +0000",
-      "date": "Fri, 25 Dec 2026 06:46:15 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "“需要制造制造机器的机器”",
-      "guid": "https://www.qbitai.com/?p=519455"
-    },
-    {
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "link": "https://www.qbitai.com/2026/12/519436.html",
-      "pubDate": "Fri, 25 Dec 2026 06:04:38 +0000",
-      "date": "Fri, 25 Dec 2026 06:04:38 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "模型、MCP、Agent三大网关合一",
-      "guid": "https://www.qbitai.com/?p=519436"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "pubDate": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "date": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "guid": "https://techcrunch.com/?p=3203542"
     }
   ]
 }
