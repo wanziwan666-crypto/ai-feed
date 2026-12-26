@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T03:55:24.993Z",
+  "generatedAt": "2026-12-26T05:56:44.613Z",
   "lookbackHours": 24,
   "totalItems": 15,
   "items": [
     {
       "title": "f/prompts.chat",
       "link": "https://github.com/f/prompts.chat",
-      "pubDate": "2026-12-26T03:55:24.527Z",
-      "date": "2026-12-26T03:55:24.527Z",
+      "pubDate": "2026-12-26T04:57:13.592Z",
+      "date": "2026-12-26T04:57:13.592Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "BerriAI/litellm",
       "link": "https://github.com/BerriAI/litellm",
-      "pubDate": "2026-12-26T03:55:24.527Z",
-      "date": "2026-12-26T03:55:24.527Z",
+      "pubDate": "2026-12-26T04:57:13.592Z",
+      "date": "2026-12-26T04:57:13.592Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "anthropics/skills",
       "link": "https://github.com/anthropics/skills",
-      "pubDate": "2026-12-26T03:55:24.527Z",
-      "date": "2026-12-26T03:55:24.527Z",
+      "pubDate": "2026-12-26T04:57:13.592Z",
+      "date": "2026-12-26T04:57:13.592Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "anthropics/sandbox-runtime",
       "link": "https://github.com/anthropics/sandbox-runtime",
-      "pubDate": "2026-12-26T03:55:24.527Z",
-      "date": "2026-12-26T03:55:24.527Z",
+      "pubDate": "2026-12-26T04:57:13.592Z",
+      "date": "2026-12-26T04:57:13.592Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -55,7 +55,7 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/answerwisedev/MailIsle\nComments URL: https://news.ycombinator.com/item?id=51056604\nPoints: 1\n# Comments: 0",
+      "contentSnippet": "Article URL: https://github.com/answerwisedev/MailIsle\nComments URL: https://news.ycombinator.com/item?id=51056604\nPoints: 2\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=51056604"
     },
     {
@@ -77,7 +77,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 69\n# Comments: 79",
+      "contentSnippet": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 63\n# Comments: 67",
       "guid": "https://news.ycombinator.com/item?id=51056347"
     },
     {
@@ -114,17 +114,6 @@
       "guid": "https://news.ycombinator.com/item?id=51055504"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "date": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "guid": "https://techcrunch.com/?p=3203654"
-    },
-    {
       "title": "Evil Attractor States in LLMs",
       "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "pubDate": "Fri, 25 Dec 2026 23:17:07 +0000",
@@ -132,7 +121,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 121\n# Comments: 62",
+      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 114\n# Comments: 58",
       "guid": "https://news.ycombinator.com/item?id=51054983"
     },
     {
@@ -143,8 +132,19 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 254\n# Comments: 143",
+      "contentSnippet": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 249\n# Comments: 142",
       "guid": "https://news.ycombinator.com/item?id=51053188"
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "pubDate": "Fri, 25 Dec 2026 17:35:19 +0000",
+      "date": "Fri, 25 Dec 2026 17:35:19 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\nComments URL: https://news.ycombinator.com/item?id=51051727\nPoints: 55\n# Comments: 2",
+      "guid": "https://news.ycombinator.com/item?id=51051727"
     },
     {
       "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
