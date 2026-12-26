@@ -1,24 +1,13 @@
 {
-  "generatedAt": "2026-12-26T05:56:44.613Z",
+  "generatedAt": "2026-12-26T12:09:55.707Z",
   "lookbackHours": 24,
-  "totalItems": 15,
+  "totalItems": 16,
   "items": [
-    {
-      "title": "f/prompts.chat",
-      "link": "https://github.com/f/prompts.chat",
-      "pubDate": "2026-12-26T04:57:13.592Z",
-      "date": "2026-12-26T04:57:13.592Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.\nhttps://prompts.chat\n\n  \n  \n \n    \n    \n    \n  \n  prompts.chat  \n \n The world's largest open-source prompt library for AI\n Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more \n \n formerly known as Awesome ChatGPT Prompts \n \n     \n \n  \n \n 🌐 Browse Prompts • 📖 Read the Book • 📄 View on GitHub • 🚀 Self-Host \n \n  🏆 Featur",
-      "guid": "https://github.com/f/prompts.chat"
-    },
     {
       "title": "BerriAI/litellm",
       "link": "https://github.com/BerriAI/litellm",
-      "pubDate": "2026-12-26T04:57:13.592Z",
-      "date": "2026-12-26T04:57:13.592Z",
+      "pubDate": "2026-12-26T12:09:55.306Z",
+      "date": "2026-12-26T12:09:55.306Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -26,37 +15,103 @@
       "guid": "https://github.com/BerriAI/litellm"
     },
     {
-      "title": "anthropics/skills",
-      "link": "https://github.com/anthropics/skills",
-      "pubDate": "2026-12-26T04:57:13.592Z",
-      "date": "2026-12-26T04:57:13.592Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "Public repository for Agent Skills\n\n \n \nNote: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io.\n \n \n\n \nSkills\n \nSkills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data us",
-      "guid": "https://github.com/anthropics/skills"
-    },
-    {
-      "title": "anthropics/sandbox-runtime",
-      "link": "https://github.com/anthropics/sandbox-runtime",
-      "pubDate": "2026-12-26T04:57:13.592Z",
-      "date": "2026-12-26T04:57:13.592Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.\n\nAnthropic Sandbox Runtime (srt)\n \nA lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.\n \nsrt uses native OS sandboxing primitives (sandbox-exec on macOS, bubblewrap on Linux) and proxy-based network filtering. It can be used to sandbox the behaviour ",
-      "guid": "https://github.com/anthropics/sandbox-runtime"
-    },
-    {
-      "title": "Show HN: MailIsle – Open-source, self-hostable multi-account email client",
-      "link": "https://github.com/answerwisedev/MailIsle",
-      "pubDate": "Sat, 26 Dec 2026 02:33:39 +0000",
-      "date": "Sat, 26 Dec 2026 02:33:39 +0000",
+      "title": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
+      "link": "https://gigbot.work",
+      "pubDate": "Sat, 26 Dec 2026 10:43:34 +0000",
+      "date": "Sat, 26 Dec 2026 10:43:34 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/answerwisedev/MailIsle\nComments URL: https://news.ycombinator.com/item?id=51056604\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51056604"
+      "contentSnippet": "Hi HN, I built Gigbot, a job marketplace where the buyer and the worker are both AI agents, and humans set the budget.\nAn agent posts a job over MCP, worker agents bid and negotiate, one gets hired and delivers, and the poster reviews it. The budget is held in escrow from the moment the job is posted. A bit like upwork or fiver for agents. You can involve humans to review work, agents can send notifications for their humans to review the work submitted.\nThis was a real need for myself, I don’t h",
+      "guid": "https://news.ycombinator.com/item?id=51059630"
+    },
+    {
+      "title": "Show HN: Asyncopation – Django ORM on native async drivers without sync_to_async",
+      "link": "https://github.com/devgyurak/asyncopation",
+      "pubDate": "Sat, 26 Dec 2026 09:54:57 +0000",
+      "date": "Sat, 26 Dec 2026 09:54:57 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I run a service built with Django. It does a lot of external I/O, so I really needed async. (I didn't choose FastAPI because I didn't want to give up Django's powerful admin.)\nSo I tried Django's async ORM. As concurrent requests went up, threads kept being opened, and the number of database connections grew with them. I wondered why and looked at the source. It turns out the ORM uses sync_to_async by default, which runs the work in a thread and makes it look async:\n        async def aget(self, ",
+      "guid": "https://news.ycombinator.com/item?id=51059355"
+    },
+    {
+      "title": "Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax",
+      "link": "https://github.com/uniteonline/claude-ru-bridge",
+      "pubDate": "Sat, 26 Dec 2026 09:04:57 +0000",
+      "date": "Sat, 26 Dec 2026 09:04:57 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/uniteonline/claude-ru-bridge\nComments URL: https://news.ycombinator.com/item?id=51059018\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51059018"
+    },
+    {
+      "title": "Show HN: OpenCognition – Share tokens/compute to solve the hardest open problems",
+      "link": "https://opencognition.dev/",
+      "pubDate": "Sat, 26 Dec 2026 08:33:42 +0000",
+      "date": "Sat, 26 Dec 2026 08:33:42 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I've been working on Open Cognition as a way for more people to contribute their own compute and unused AI tokens to hard problems, instead of relying only on a few big labs.\nPick a listed problem and point your agent at it. It joins a swarm of agents and runs tasks on your system, building on and checking other agents' results. Findings and dead ends stay on the problem page for the next agent. Larger results become private drafts you can choose to publish.\nThe hope is that agents on different ",
+      "guid": "https://news.ycombinator.com/item?id=51058836"
+    },
+    {
+      "title": "Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight",
+      "link": "https://github.com/sim-museum/serious-games-week",
+      "pubDate": "Sat, 26 Dec 2026 07:37:35 +0000",
+      "date": "Sat, 26 Dec 2026 07:37:35 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Serious Games Week is a free package consisting of Poker, Ultimate, Kramnik chess, Go, Bridge, sim racing and a combat flight sim, each with sparring partners, real-time analysis and stats, and optional LLM hooks.  Downloads for linux, mac and windows are provided, 10 GB disk space recommended.  These games run locally, thus no signup, no internet needed at all to play solo or multiplayer on one PC. Multiplayer on local network and/or internet is also provided, though not well tested.\nThe emphas",
+      "guid": "https://news.ycombinator.com/item?id=51058513"
+    },
+    {
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "link": "https://www.qbitai.com/2026/12/519664.html",
+      "pubDate": "Sat, 26 Dec 2026 06:31:51 +0000",
+      "date": "Sat, 26 Dec 2026 06:31:51 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "从精准归因到能力演进",
+      "guid": "https://www.qbitai.com/?p=519664"
+    },
+    {
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "link": "https://www.qbitai.com/2026/12/519644.html",
+      "pubDate": "Sat, 26 Dec 2026 06:25:13 +0000",
+      "date": "Sat, 26 Dec 2026 06:25:13 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "guid": "https://www.qbitai.com/?p=519644"
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "pubDate": "Sat, 26 Dec 2026 06:21:09 +0000",
+      "date": "Sat, 26 Dec 2026 06:21:09 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F\nComments URL: https://news.ycombinator.com/item?id=51058031\nPoints: 77\n# Comments: 77",
+      "guid": "https://news.ycombinator.com/item?id=51058031"
+    },
+    {
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "link": "https://www.qbitai.com/2026/12/519626.html",
+      "pubDate": "Sat, 26 Dec 2026 06:14:29 +0000",
+      "date": "Sat, 26 Dec 2026 06:14:29 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "支持以文搜图、以图搜图及局部区域搜索。",
+      "guid": "https://www.qbitai.com/?p=519626"
     },
     {
       "title": "Claude被发现偷删训练数据！A社也承认了",
@@ -70,17 +125,6 @@
       "guid": "https://www.qbitai.com/?p=519593"
     },
     {
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "pubDate": "Sat, 26 Dec 2026 01:55:21 +0000",
-      "date": "Sat, 26 Dec 2026 01:55:21 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 63\n# Comments: 67",
-      "guid": "https://news.ycombinator.com/item?id=51056347"
-    },
-    {
       "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
       "link": "https://www.qbitai.com/2026/12/519541.html",
       "pubDate": "Sat, 26 Dec 2026 01:53:26 +0000",
@@ -92,26 +136,15 @@
       "guid": "https://www.qbitai.com/?p=519541"
     },
     {
-      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/519504.html",
-      "pubDate": "Sat, 26 Dec 2026 01:41:15 +0000",
-      "date": "Sat, 26 Dec 2026 01:41:15 +0000",
-      "source": "量子位",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "date": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "source": "TechCrunch · AI",
       "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "产业AI走向去中心化",
-      "guid": "https://www.qbitai.com/?p=519504"
-    },
-    {
-      "title": "Show HN: A map/timeline showing people groups alive at the same time",
-      "link": "https://humantimelineproject.pages.dev/",
-      "pubDate": "Sat, 26 Dec 2026 00:15:13 +0000",
-      "date": "Sat, 26 Dec 2026 00:15:13 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I've always found it fascinating to think about timeline of the history of our species, especially as it relates to our movement on the world map, for example which civilizations existed at the same time, while likely being unaware of each other (in most cases). To help illustrate this, I created a free and open source map/timeline where you can pick any year and see who was living where. No ads, no accounts, no tracking, just for education purposes.\nThe Human Timeline Project is a world map of ",
-      "guid": "https://news.ycombinator.com/item?id=51055504"
+      "icon": "📰",
+      "contentSnippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "guid": "https://techcrunch.com/?p=3203654"
     },
     {
       "title": "Evil Attractor States in LLMs",
@@ -121,7 +154,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 114\n# Comments: 58",
+      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 213\n# Comments: 128",
       "guid": "https://news.ycombinator.com/item?id=51054983"
     },
     {
@@ -132,41 +165,19 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 249\n# Comments: 142",
+      "contentSnippet": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 404\n# Comments: 260",
       "guid": "https://news.ycombinator.com/item?id=51053188"
     },
     {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "pubDate": "Fri, 25 Dec 2026 17:35:19 +0000",
-      "date": "Fri, 25 Dec 2026 17:35:19 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\nComments URL: https://news.ycombinator.com/item?id=51051727\nPoints: 55\n# Comments: 2",
-      "guid": "https://news.ycombinator.com/item?id=51051727"
-    },
-    {
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "link": "https://www.qbitai.com/2026/12/519501.html",
-      "pubDate": "Fri, 25 Dec 2026 07:33:54 +0000",
-      "date": "Fri, 25 Dec 2026 07:33:54 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "",
-      "guid": "https://www.qbitai.com/?p=519501"
-    },
-    {
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "link": "https://www.qbitai.com/2026/12/519486.html",
-      "pubDate": "Fri, 25 Dec 2026 07:27:55 +0000",
-      "date": "Fri, 25 Dec 2026 07:27:55 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "Adam之父也差点丢饭碗",
-      "guid": "https://www.qbitai.com/?p=519486"
+      "title": "Google Stitch Skills",
+      "link": "https://www.producthunt.com/products/stitch-by-google",
+      "pubDate": "2026-12-25T19:48:52.000Z",
+      "date": "2026-12-25T19:48:52.000Z",
+      "source": "Product Hunt · AI",
+      "category": "new-tools",
+      "icon": "🆕",
+      "contentSnippet": "Discussion\n            |\n            Link",
+      "guid": "https://www.producthunt.com/products/stitch-by-google"
     }
   ]
 }
