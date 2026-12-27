@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T21:14:26.544Z",
+  "generatedAt": "2026-12-27T03:35:49.561Z",
   "lookbackHours": 24,
-  "totalItems": 14,
+  "totalItems": 10,
   "items": [
     {
       "title": "BerriAI/litellm",
       "link": "https://github.com/BerriAI/litellm",
-      "pubDate": "2026-12-26T21:14:25.964Z",
-      "date": "2026-12-26T21:14:25.964Z",
+      "pubDate": "2026-12-27T03:35:48.998Z",
+      "date": "2026-12-27T03:35:48.998Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -15,37 +15,59 @@
       "guid": "https://github.com/BerriAI/litellm"
     },
     {
-      "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent",
-      "link": "https://github.com/dougcalobrisi/obsbot-tiny2",
-      "pubDate": "Sat, 26 Dec 2026 19:19:30 +0000",
-      "date": "Sat, 26 Dec 2026 19:19:30 +0000",
+      "title": "Show HN: StartScreen – share your vibe coded games",
+      "link": "https://startscreen.gg/",
+      "pubDate": "Sun, 27 Dec 2026 00:07:48 +0000",
+      "date": "Sun, 27 Dec 2026 00:07:48 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "I'm building a game for our cats, which will follow the cats and use cheap projectors to project prey on the floor and lead the cats to an automatic feeder. So, I needed a camera I could control programmatically. The OBSBOT Tiny 2 Lite is relatively inexpensive at the moment, and has a motorized gimbal/PTZ.\nI put this Python library together to aim it from code, CLI, MCP, etc. It's kinda fun to let an agent control it.\nIt doesn't need a driver and doesn't take over the camera, so you can still u",
-      "guid": "https://news.ycombinator.com/item?id=51065374"
+      "contentSnippet": "My friends and I are having a blast building games on the side with the incredible new models (6.3 Astra, Neon, Opus 5.6)\nHowever, none of us are playing each other's games because publishing a game is still too much of a hassle.\nNo more: point your coding agent to StartScreen's llms.txt and it will publish your game for you WITHOUT YOU HAVING TO DO ANYTHING! (client and client + server games! Rust/Golang/Node.js server? With DB? No problem at all!)\nCreators: earn money with your vibe coded game",
+      "guid": "https://news.ycombinator.com/item?id=51068497"
     },
     {
-      "title": "Show HN: Job Scout – An open-source Python toolkit for job discovery",
-      "link": "https://github.com/Saptami191/Job-search",
-      "pubDate": "Sat, 26 Dec 2026 18:34:15 +0000",
-      "date": "Sat, 26 Dec 2026 18:34:15 +0000",
+      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "link": "https://github.com/boristsr/buncha.ai",
+      "pubDate": "Sat, 26 Dec 2026 23:33:23 +0000",
+      "date": "Sat, 26 Dec 2026 23:33:23 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Saptami191/Job-search\nComments URL: https://news.ycombinator.com/item?id=51064758\nPoints: 3\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51064758"
+      "contentSnippet": "Hey all, I have something cool to share back to the community. I'm all in on local AI, and I've been working on an AI router for my brother and friends. It allows us to share our servers and models, assign priorities to tasks, and make better use of our mix of hardware.\nIt’s built for self hosted AI first, which means I’ve tried to solve some of the problems I experience with a local mish-mash of servers. Some of the features are:\n- Any inference engine: llama.cpp, oMLX, Strata, Basalt\n- Up to 6",
+      "guid": "https://news.ycombinator.com/item?id=51068182"
     },
     {
-      "title": "Show HN: Jaywalk – open-source driving sim with the recent agent-built 3D cities",
-      "link": "https://github.com/nuwandavek/jaywalk",
-      "pubDate": "Sat, 26 Dec 2026 18:32:19 +0000",
-      "date": "Sat, 26 Dec 2026 18:32:19 +0000",
+      "title": "Show HN: Hill Raisers, an open-world dirt bike game set in San Francisco",
+      "link": "https://hillraisers.milespember.com/",
+      "pubDate": "Sat, 26 Dec 2026 22:45:14 +0000",
+      "date": "Sat, 26 Dec 2026 22:45:14 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/nuwandavek/jaywalk\nComments URL: https://news.ycombinator.com/item?id=51064730\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51064730"
+      "contentSnippet": "I've always loved driving games and wanted to build a dirt bike game set in San Francisco. I'm not an engineer by training, but I've loved using AI tools to bring my ideas to life. The current generation of models make anything feel possible, which is a heady and sometimes scary feeling.\nI started with Ride Around SF, an open-source repo by @asadbek (https://x.com/asadbek). He used Opus 5.6 to build a 1:1 replica of San Francisco, complete with hills, traffic and working stoplights.\nI used Astra",
+      "guid": "https://news.ycombinator.com/item?id=51067716"
+    },
+    {
+      "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+      "link": "https://github.com/addisonhuddy/kite",
+      "pubDate": "Sat, 26 Dec 2026 21:42:43 +0000",
+      "date": "Sat, 26 Dec 2026 21:42:43 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Kite is an ultra-lightweight Kafka CLI inspired by kcat. Designed for agents and humans. Written in Zig. All in about a 1MB binary, no JVM.\nComments URL: https://news.ycombinator.com/item?id=51067065\nPoints: 5\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51067065"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "pubDate": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "date": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "guid": "https://techcrunch.com/?p=3203707"
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -57,39 +79,6 @@
       "icon": "📰",
       "contentSnippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "guid": "https://techcrunch.com/?p=3203703"
-    },
-    {
-      "title": "Show HN: Pantheon of Mind – $0 continual-learning sleep/memory for local LLMs",
-      "link": "https://github.com/luco-ship-it/pantheon-of-mind",
-      "pubDate": "Sat, 26 Dec 2026 18:13:31 +0000",
-      "date": "Sat, 26 Dec 2026 18:13:31 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/luco-ship-it/pantheon-of-mind\nComments URL: https://news.ycombinator.com/item?id=51064481\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51064481"
-    },
-    {
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "link": "https://news.ycombinator.com/item?id=51063238",
-      "pubDate": "Sat, 26 Dec 2026 16:42:17 +0000",
-      "date": "Sat, 26 Dec 2026 16:42:17 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on.\nThe past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons:\n1 - Reading code vs documentation takes roughly about the s",
-      "guid": "https://news.ycombinator.com/item?id=51063238"
-    },
-    {
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "pubDate": "Sat, 26 Dec 2026 15:33:02 +0000",
-      "date": "Sat, 26 Dec 2026 15:33:02 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 405\n# Comments: 190",
-      "guid": "https://news.ycombinator.com/item?id=51062162"
     },
     {
       "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
@@ -123,39 +112,6 @@
       "icon": "🗞️",
       "contentSnippet": "支持以文搜图、以图搜图及局部区域搜索。",
       "guid": "https://www.qbitai.com/?p=519626"
-    },
-    {
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "link": "https://www.qbitai.com/2026/12/519593.html",
-      "pubDate": "Sat, 26 Dec 2026 01:57:19 +0000",
-      "date": "Sat, 26 Dec 2026 01:57:19 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "Claude此前就被质疑故意搞砸AI研究",
-      "guid": "https://www.qbitai.com/?p=519593"
-    },
-    {
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "link": "https://www.qbitai.com/2026/12/519541.html",
-      "pubDate": "Sat, 26 Dec 2026 01:53:26 +0000",
-      "date": "Sat, 26 Dec 2026 01:53:26 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "6.3 Astra薅羊毛，薅了个寂寞",
-      "guid": "https://www.qbitai.com/?p=519541"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "date": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "guid": "https://techcrunch.com/?p=3203654"
     }
   ]
 }
