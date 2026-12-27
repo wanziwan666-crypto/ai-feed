@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T03:35:49.561Z",
+  "generatedAt": "2026-12-27T03:21:02.205Z",
   "lookbackHours": 24,
-  "totalItems": 10,
+  "totalItems": 9,
   "items": [
     {
       "title": "BerriAI/litellm",
       "link": "https://github.com/BerriAI/litellm",
-      "pubDate": "2026-12-27T03:35:48.998Z",
-      "date": "2026-12-27T03:35:48.998Z",
+      "pubDate": "2026-12-27T03:20:29.352Z",
+      "date": "2026-12-27T03:20:29.352Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -59,28 +59,6 @@
       "guid": "https://news.ycombinator.com/item?id=51067065"
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "pubDate": "Sat, 26 Dec 2026 21:30:32 +0000",
-      "date": "Sat, 26 Dec 2026 21:30:32 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "guid": "https://techcrunch.com/?p=3203707"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "pubDate": "Sat, 26 Dec 2026 18:25:12 +0000",
-      "date": "Sat, 26 Dec 2026 18:25:12 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "guid": "https://techcrunch.com/?p=3203703"
-    },
-    {
       "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
       "link": "https://www.qbitai.com/2026/12/519664.html",
       "pubDate": "Sat, 26 Dec 2026 06:31:51 +0000",
@@ -101,6 +79,17 @@
       "icon": "🗞️",
       "contentSnippet": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
       "guid": "https://www.qbitai.com/?p=519644"
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "pubDate": "Sat, 26 Dec 2026 06:21:09 +0000",
+      "date": "Sat, 26 Dec 2026 06:21:09 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F\nComments URL: https://news.ycombinator.com/item?id=51058031\nPoints: 193\n# Comments: 202",
+      "guid": "https://news.ycombinator.com/item?id=51058031"
     },
     {
       "title": "千次才5元！DeepSeek开放图片搜索API",
