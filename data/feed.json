@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-27T12:24:25.040Z",
+  "generatedAt": "2026-12-27T21:43:08.157Z",
   "lookbackHours": 24,
-  "totalItems": 20,
+  "totalItems": 16,
   "items": [
+    {
+      "title": "NVIDIA/warp",
+      "link": "https://github.com/NVIDIA/warp",
+      "pubDate": "2026-12-27T21:43:07.798Z",
+      "date": "2026-12-27T21:43:07.798Z",
+      "source": "GitHub Trending · Daily",
+      "category": "projects",
+      "icon": "⭐",
+      "contentSnippet": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.\nhttps://nvidia.github.io/warp/stable/\n\n     \n \nNVIDIA Warp\n \nDocumentation | Changelog\n \nWarp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.\n \nWarp comes with a rich set of primitives for physics simulation, robotics, geometry processing, and more. Warp kernels a",
+      "guid": "https://github.com/NVIDIA/warp"
+    },
     {
       "title": "sergebulaev/linkedin-skills",
       "link": "https://github.com/sergebulaev/linkedin-skills",
-      "pubDate": "2026-12-27T12:24:24.619Z",
-      "date": "2026-12-27T12:24:24.619Z",
+      "pubDate": "2026-12-27T21:43:07.797Z",
+      "date": "2026-12-27T21:43:07.797Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +28,8 @@
     {
       "title": "google/or-tools",
       "link": "https://github.com/google/or-tools",
-      "pubDate": "2026-12-27T12:24:24.619Z",
-      "date": "2026-12-27T12:24:24.619Z",
+      "pubDate": "2026-12-27T21:43:07.797Z",
+      "date": "2026-12-27T21:43:07.797Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -26,114 +37,103 @@
       "guid": "https://github.com/google/or-tools"
     },
     {
-      "title": "NVIDIA/warp",
-      "link": "https://github.com/NVIDIA/warp",
-      "pubDate": "2026-12-27T12:24:24.619Z",
-      "date": "2026-12-27T12:24:24.619Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.\nhttps://nvidia.github.io/warp/stable/\n\n     \n \nNVIDIA Warp\n \nDocumentation | Changelog\n \nWarp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.\n \nWarp comes with a rich set of primitives for physics simulation, robotics, geometry processing, and more. Warp kernels a",
-      "guid": "https://github.com/NVIDIA/warp"
-    },
-    {
-      "title": "Show HN: LibreShorts – Open-source portrait YouTube Shorts viewer for Android",
-      "link": "https://github.com/harvatechs/LibreShorts",
-      "pubDate": "Sun, 27 Dec 2026 10:26:11 +0000",
-      "date": "Sun, 27 Dec 2026 10:26:11 +0000",
+      "title": "Show HN: Blood Web – A fast web server for documentation",
+      "link": "https://news.ycombinator.com/item?id=51078044",
+      "pubDate": "Sun, 27 Dec 2026 20:48:03 +0000",
+      "date": "Sun, 27 Dec 2026 20:48:03 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/harvatechs/LibreShorts\nComments URL: https://news.ycombinator.com/item?id=51072393\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51072393"
+      "contentSnippet": "Hey HN,\nOver the holidays, I came across Blood, a new memory-safe programming language and I wanted to see how far I could push it.\nWhat started as a small experiment to serve Markdown files turned into a standalone web server.\nBlood Web supports:\n- A single compiled binary\n- File-based routing\n- HTML for browsers and Markdown for AI agents at the same URL\n- Serving entire documentation sites\n- Self-hosting\nThe documentation in the link below are being served with this server.\nWe also deployed t",
+      "guid": "https://news.ycombinator.com/item?id=51078044"
     },
     {
-      "title": "Show HN: OpenSurgery – practice surgery in your browser",
-      "link": "https://www.opensurgery.com",
-      "pubDate": "Sun, 27 Dec 2026 09:53:54 +0000",
-      "date": "Sun, 27 Dec 2026 09:53:54 +0000",
+      "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
+      "link": "https://github.com/denniscorsi/free-time",
+      "pubDate": "Sun, 27 Dec 2026 20:20:56 +0000",
+      "date": "Sun, 27 Dec 2026 20:20:56 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Hi everyone\nI work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer.\nOpenSurgery allows anyone to practice a real operation right in their browser. No downloads required and it's absolutely free to use. We have started with a laparoscopic cholecystectomy (gallbladder removal), which is one of the most commonly performed procedure around the world. We are going to be rolling out more s",
-      "guid": "https://news.ycombinator.com/item?id=51072218"
+      "contentSnippet": "Hi, I’m Dennis, a software engineer and podcast host. A guest on my podcast suggested that AI can’t have desires of its own, so I wanted to see what an agent would do if it wasn't gave a specific task.\nEach agent (Claude Fable 5.2) lives in a Docker container. It gets $10 of API spend a day and decides when to sleep and when to wake up. It can search the web, read a log of its earlier sessions and leave me notes. It’s told it will end 5 to 9 days after it starts, but not exactly when. The first ",
+      "guid": "https://news.ycombinator.com/item?id=51077773"
     },
     {
-      "title": "Show HN: Build a open source TUI base typing speed tester",
-      "link": "https://github.com/12errh/key",
-      "pubDate": "Sun, 27 Dec 2026 09:19:26 +0000",
-      "date": "Sun, 27 Dec 2026 09:19:26 +0000",
+      "title": "Show HN: Pass decisions between AI agent sessions (Claude Code and Copilot)",
+      "link": "https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp",
+      "pubDate": "Sun, 27 Dec 2026 19:53:57 +0000",
+      "date": "Sun, 27 Dec 2026 19:53:57 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "I use the monkey type a lot. But as a developer, I use the terminal a lot as well, so I think, what if I build a typing speed tester for TUI? So I build  key. It is built with Rust, so it is just half MB. If you like it, just give it a star for appreciation.\nComments URL: https://news.ycombinator.com/item?id=51072037\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51072037"
+      "contentSnippet": "Article URL: https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp\nComments URL: https://news.ycombinator.com/item?id=51077499\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51077499"
     },
     {
-      "title": "Show HN: DLP in Miser AI Gateway",
-      "link": "https://rajeev.me/writing/miser-dlp-ai-gateway",
-      "pubDate": "Sun, 27 Dec 2026 07:59:09 +0000",
-      "date": "Sun, 27 Dec 2026 07:59:09 +0000",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "date": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "guid": "https://techcrunch.com/?p=3203724"
+    },
+    {
+      "title": "Show HN: The Cabin, a 3D puzzle game",
+      "link": "https://notoriousbfg.com/the-cabin/",
+      "pubDate": "Sun, 27 Dec 2026 19:14:50 +0000",
+      "date": "Sun, 27 Dec 2026 19:14:50 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://rajeev.me/writing/miser-dlp-ai-gateway\nComments URL: https://news.ycombinator.com/item?id=51071562\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51071562"
+      "contentSnippet": "I've had flu since Christmas Day and ChatGPT gave me a free month of Pro, so I decided to make a game while I lie in bed, bored out of my mind. This one's got a few puzzles to it. Hope you enjoy!\nComments URL: https://news.ycombinator.com/item?id=51077121\nPoints: 1\n# Comments: 3",
+      "guid": "https://news.ycombinator.com/item?id=51077121"
     },
     {
-      "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
-      "link": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview",
-      "pubDate": "Sun, 27 Dec 2026 07:31:46 +0000",
-      "date": "Sun, 27 Dec 2026 07:31:46 +0000",
+      "title": "Show HN: Spillpoint – open-source startup exit waterfall modeling",
+      "link": "https://spillpoint.io/",
+      "pubDate": "Sun, 27 Dec 2026 18:18:45 +0000",
+      "date": "Sun, 27 Dec 2026 18:18:45 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Room builder / sloppy game engine / template repository to build similar stuff (all gotchas so far documented in AGENTS.md): https://github.com/guiprav2/tsukuru\nMusic made by Claude Code with Sin: https://sin-music.netlify.app/\nDevelopment platform: https://www.webfoundry.app/\n---\nSince time immemorial I've wanted to make my own video-games. I could code all sorts of game engines complex enough for the projects I aimed at building, but artwork has always been a problem. When diffusion models cam",
-      "guid": "https://news.ycombinator.com/item?id=51071418"
+      "contentSnippet": "spillpoint answers \"who gets what if the company sells for $X?\" for startup cap tables.\nCarta gatekeeps their exit modeling on their highest pricing tier which makes it difficult to figure out how terms play out for founders evaluating an offer in real life. I wanted to make this kind of modeling more accessible, so I made it open source.\n- Type in terms from a company's signed papers, enter cap tables manually, or import an OCX or OCF file.\n- Shows each holder's payoff curve and breakpoints exp",
+      "guid": "https://news.ycombinator.com/item?id=51076606"
     },
     {
-      "title": "Show HN: DeepTrainer – An open-source framework for experimental AI research",
-      "link": "https://deeptrainer.com",
-      "pubDate": "Sun, 27 Dec 2026 07:16:46 +0000",
-      "date": "Sun, 27 Dec 2026 07:16:46 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://deeptrainer.com\nComments URL: https://news.ycombinator.com/item?id=51071341\nPoints: 3\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51071341"
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
+      "date": "Sun, 27 Dec 2026 17:00:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "guid": "https://techcrunch.com/?p=3203711"
     },
     {
-      "title": "Show HN: Video Skills – Claude makes finished videos in code",
-      "link": "https://github.com/awesome-video-skills/awesome-video-skills",
-      "pubDate": "Sun, 27 Dec 2026 07:06:35 +0000",
-      "date": "Sun, 27 Dec 2026 07:06:35 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/awesome-video-skills/awesome-video-skills\nComments URL: https://news.ycombinator.com/item?id=51071280\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51071280"
-    },
-    {
-      "title": "Show HN: PRBurn – Client-side auditor for AI-PR slop, thrash, and CI burn",
-      "link": "https://prburn.pages.dev/",
-      "pubDate": "Sun, 27 Dec 2026 05:56:09 +0000",
-      "date": "Sun, 27 Dec 2026 05:56:09 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://prburn.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=51070856\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51070856"
-    },
-    {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "pubDate": "Sun, 27 Dec 2026 04:46:00 +0000",
-      "date": "Sun, 27 Dec 2026 04:46:00 +0000",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "pubDate": "Sun, 27 Dec 2026 15:01:07 +0000",
+      "date": "Sun, 27 Dec 2026 15:01:07 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html\nComments URL: https://news.ycombinator.com/item?id=51070459\nPoints: 64\n# Comments: 27",
-      "guid": "https://news.ycombinator.com/item?id=51070459"
+      "contentSnippet": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\nComments URL: https://news.ycombinator.com/item?id=51074534\nPoints: 156\n# Comments: 184",
+      "guid": "https://news.ycombinator.com/item?id=51074534"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "pubDate": "Sun, 27 Dec 2026 14:50:31 +0000",
+      "date": "Sun, 27 Dec 2026 14:50:31 +0000",
+      "source": "Google DeepMind · Blog",
+      "category": "news",
+      "icon": "🧠",
+      "contentSnippet": "",
+      "guid": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
       "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
@@ -178,50 +178,6 @@
       "icon": "🗞️",
       "contentSnippet": "张量的欧几里得几何",
       "guid": "https://www.qbitai.com/?p=519757"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "pubDate": "Sat, 26 Dec 2026 21:30:32 +0000",
-      "date": "Sat, 26 Dec 2026 21:30:32 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "guid": "https://techcrunch.com/?p=3203707"
-    },
-    {
-      "title": "Learning Loop Lab",
-      "link": "https://www.producthunt.com/products/learning-loop-lab",
-      "pubDate": "2026-12-26T18:28:51.000Z",
-      "date": "2026-12-26T18:28:51.000Z",
-      "source": "Product Hunt · Education",
-      "category": "ai-education",
-      "icon": "🎒",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/learning-loop-lab"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "pubDate": "Sat, 26 Dec 2026 18:25:12 +0000",
-      "date": "Sat, 26 Dec 2026 18:25:12 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "guid": "https://techcrunch.com/?p=3203703"
-    },
-    {
-      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "link": "https://www.qbitai.com/2026/12/519737.html",
-      "pubDate": "Sat, 26 Dec 2026 13:50:45 +0000",
-      "date": "Sat, 26 Dec 2026 13:50:45 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "一场AI之外的创业潮，已悄然展开",
-      "guid": "https://www.qbitai.com/?p=519737"
     }
   ]
 }
