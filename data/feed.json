@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T03:58:56.057Z",
+  "generatedAt": "2026-12-28T05:17:14.399Z",
   "lookbackHours": 24,
-  "totalItems": 14,
+  "totalItems": 11,
   "items": [
     {
       "title": "sergebulaev/linkedin-skills",
       "link": "https://github.com/sergebulaev/linkedin-skills",
-      "pubDate": "2026-12-28T03:58:55.727Z",
-      "date": "2026-12-28T03:58:55.727Z",
+      "pubDate": "2026-12-28T05:07:28.827Z",
+      "date": "2026-12-28T05:07:28.827Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "google/or-tools",
       "link": "https://github.com/google/or-tools",
-      "pubDate": "2026-12-28T03:58:55.727Z",
-      "date": "2026-12-28T03:58:55.727Z",
+      "pubDate": "2026-12-28T05:07:28.827Z",
+      "date": "2026-12-28T05:07:28.827Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "NVIDIA/warp",
       "link": "https://github.com/NVIDIA/warp",
-      "pubDate": "2026-12-28T03:58:55.727Z",
-      "date": "2026-12-28T03:58:55.727Z",
+      "pubDate": "2026-12-28T05:07:28.827Z",
+      "date": "2026-12-28T05:07:28.827Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -88,41 +88,8 @@
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://goalkicker.app/\nComments URL: https://news.ycombinator.com/item?id=51079573\nPoints: 2\n# Comments: 0",
+      "contentSnippet": "Article URL: https://goalkicker.app/\nComments URL: https://news.ycombinator.com/item?id=51079573\nPoints: 3\n# Comments: 0",
       "guid": "https://news.ycombinator.com/item?id=51079573"
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "pubDate": "Sun, 27 Dec 2026 22:15:00 +0000",
-      "date": "Sun, 27 Dec 2026 22:15:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "guid": "https://techcrunch.com/?p=3203733"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "date": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "guid": "https://techcrunch.com/?p=3203724"
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "date": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "guid": "https://techcrunch.com/?p=3203711"
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
