@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T15:11:24.169Z",
+  "generatedAt": "2026-12-29T01:23:04.826Z",
   "lookbackHours": 24,
-  "totalItems": 22,
+  "totalItems": 23,
   "items": [
     {
       "title": "sergebulaev/linkedin-skills",
       "link": "https://github.com/sergebulaev/linkedin-skills",
-      "pubDate": "2026-12-28T15:11:23.899Z",
-      "date": "2026-12-28T15:11:23.899Z",
+      "pubDate": "2026-12-29T01:23:04.095Z",
+      "date": "2026-12-29T01:23:04.095Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "google/or-tools",
       "link": "https://github.com/google/or-tools",
-      "pubDate": "2026-12-28T15:11:23.899Z",
-      "date": "2026-12-28T15:11:23.899Z",
+      "pubDate": "2026-12-29T01:23:04.095Z",
+      "date": "2026-12-29T01:23:04.095Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "yushui2022/Moltskin-Browser",
       "link": "https://github.com/yushui2022/Moltskin-Browser",
-      "pubDate": "2026-12-28T15:11:23.899Z",
-      "date": "2026-12-28T15:11:23.899Z",
+      "pubDate": "2026-12-29T01:23:04.095Z",
+      "date": "2026-12-29T01:23:04.095Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "NVIDIA/warp",
       "link": "https://github.com/NVIDIA/warp",
-      "pubDate": "2026-12-28T15:11:23.899Z",
-      "date": "2026-12-28T15:11:23.899Z",
+      "pubDate": "2026-12-29T01:23:04.095Z",
+      "date": "2026-12-29T01:23:04.095Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -48,92 +48,158 @@
       "guid": "https://github.com/NVIDIA/warp"
     },
     {
-      "title": "Show HN: I Built an AI Editor That Finds the Hook Inside Your Own Reel",
-      "link": "https://www.adwait.me/writings/ai-editor-that-finds-your-reel-hook",
-      "pubDate": "Mon, 28 Dec 2026 14:22:37 +0000",
-      "date": "Mon, 28 Dec 2026 14:22:37 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://www.adwait.me/writings/ai-editor-that-finds-your-reel-hook\nComments URL: https://news.ycombinator.com/item?id=51087994\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51087994"
-    },
-    {
-      "title": "Show HN: Typo – Free, open-source Mac app that fixes typos as you type",
-      "link": "https://github.com/killian-dunne/typo",
-      "pubDate": "Mon, 28 Dec 2026 13:50:53 +0000",
-      "date": "Mon, 28 Dec 2026 13:50:53 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/killian-dunne/typo\nComments URL: https://news.ycombinator.com/item?id=51087569\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51087569"
-    },
-    {
-      "title": "Show HN: A free, open-source, Markdown-first editor for engineering work",
-      "link": "https://www.hexlecode.com/",
-      "pubDate": "Mon, 28 Dec 2026 13:38:36 +0000",
-      "date": "Mon, 28 Dec 2026 13:38:36 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://www.hexlecode.com/\nComments URL: https://news.ycombinator.com/item?id=51087384\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=51087384"
-    },
-    {
-      "title": "AI will go down as the worst invention by humankind",
-      "link": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
-      "pubDate": "Mon, 28 Dec 2026 13:25:04 +0000",
-      "date": "Mon, 28 Dec 2026 13:25:04 +0000",
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "link": "https://omalled.com/projects/apps/uncraq/",
+      "pubDate": "Tue, 29 Dec 2026 00:28:19 +0000",
+      "date": "Tue, 29 Dec 2026 00:28:19 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/\nComments URL: https://news.ycombinator.com/item?id=51087197\nPoints: 33\n# Comments: 20",
-      "guid": "https://news.ycombinator.com/item?id=51087197"
+      "contentSnippet": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.\nYou can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and th",
+      "guid": "https://news.ycombinator.com/item?id=51096951"
     },
     {
-      "title": "Show HN: RexAmp – old school music players and as Rex terminal blocks",
-      "link": "https://github.com/DEADBA5E/rexamp",
-      "pubDate": "Mon, 28 Dec 2026 13:12:15 +0000",
-      "date": "Mon, 28 Dec 2026 13:12:15 +0000",
+      "title": "Show HN:Projects First Agent Skills–Cryptographic HITL Gates for AI Agents",
+      "link": "https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4",
+      "pubDate": "Tue, 29 Dec 2026 00:22:40 +0000",
+      "date": "Tue, 29 Dec 2026 00:22:40 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "When Rex (the terminal multiplexer for everything) launched blocks the first thing we did is rebuild WinAmp and its player / EQ / playlist blocks.\nNext was spikes of Foobar2000 and a mod tracker.\nAn agent could spike these as 2d text components in a matter of minutes.\nAfter that I built the DJ manager of my dreams, a deconstructed Rekordbox purpose built for “digging”.\nPoint it at a folder, sort by BPM, star and archive tracks just like Gmail, move to playlists.\nThis feels like something big, po",
-      "guid": "https://news.ycombinator.com/item?id=51087051"
+      "contentSnippet": "Article URL: https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4\nComments URL: https://news.ycombinator.com/item?id=51096889\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51096889"
     },
     {
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "pubDate": "Mon, 28 Dec 2026 12:43:26 +0000",
-      "date": "Mon, 28 Dec 2026 12:43:26 +0000",
+      "title": "Show HN: Vortex / Go (faster than rust)",
+      "link": "https://fclairamb.github.io/vortex-go/rust.html",
+      "pubDate": "Mon, 28 Dec 2026 23:58:03 +0000",
+      "date": "Mon, 28 Dec 2026 23:58:03 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I (more like claude) made this vortex format implementation in Go and in my benchmark it's faster than the rust one. Would anyone be interested ?\nIt's obviously a lot faster than the parquet-go implementation.\nMost of the optimization work was initially done by Fable 5.2. Opus 5.6 made a much better job in my book.\nComments URL: https://news.ycombinator.com/item?id=51096636\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51096636"
+    },
+    {
+      "title": "Show HN: Kernelvania – A Linux Kernel 2D Platformer",
+      "link": "https://kernelvania.alt-qq.com/",
+      "pubDate": "Mon, 28 Dec 2026 22:44:38 +0000",
+      "date": "Mon, 28 Dec 2026 22:44:38 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "In Kernelvania you will play as INIT, CACHE and ROOT. Today the game has 101 visible levels. That's probably not enough, but it will surely take you a while to finish. You'll start the game at /proc/1/ and continue until /proc/101. There's also four secret levels that you could find, by accident, or with intent.\nI can enjoy it, can you?\nIs it just a game, or is it more? These days gamifying learning isn't all bad, takes a bit of work still, but the tools are clearly evolving in breakneck speeds.",
+      "guid": "https://news.ycombinator.com/item?id=51095728"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "pubDate": "Mon, 28 Dec 2026 22:30:28 +0000",
+      "date": "Mon, 28 Dec 2026 22:30:28 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "guid": "https://techcrunch.com/?p=3203814"
+    },
+    {
+      "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+      "link": "https://noricli.dev",
+      "pubDate": "Mon, 28 Dec 2026 22:26:21 +0000",
+      "date": "Mon, 28 Dec 2026 22:26:21 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "nori CLI is an open source Rust project, with easily decomposed crates, able to orchestrate any agent, running Claude, Codex, Antigravity, Grok, Pi, etc.\nAny agent that supports ACP works well with this tool. But beyond just a text viewport into your agents’ activity, most of the features everyone uses on the daily aren’t part of the multi-provider protocols: goal loops, session transcripts, forking, btw commands, remote control, handing work from one provider’s agent to another. And those detai",
+      "guid": "https://news.ycombinator.com/item?id=51095488"
+    },
+    {
+      "title": "Show HN: Callgeist – move your Artifacts out of Claude",
+      "link": "https://www.callgeist.com/",
+      "pubDate": "Mon, 28 Dec 2026 22:23:53 +0000",
+      "date": "Mon, 28 Dec 2026 22:23:53 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://www.callgeist.com/\nComments URL: https://news.ycombinator.com/item?id=51095463\nPoints: 3\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=51095463"
+    },
+    {
+      "title": "Show HN: Wagyard iOS Game",
+      "link": "https://testflight.apple.com/join/AcPyvJ69",
+      "pubDate": "Mon, 28 Dec 2026 21:58:08 +0000",
+      "date": "Mon, 28 Dec 2026 21:58:08 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Wagyard is a relaxing 3D matching game: tap three dogs of the same breed to clear the pile and add them to your pack. Then use your dogs to build a city in your yard, from the Stone Age to the Galaxy Age.\nNo sign-in is needed. The game works offline, and has no ads or in-app purchases.\nI made this game because I have a couple visiting us in my place, and I really like their dog. I don't have a dog now, but I really want to have one now after making this game :)\ndisclaimer: code is generated by c",
+      "guid": "https://news.ycombinator.com/item?id=51095080"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "pubDate": "Mon, 28 Dec 2026 21:27:00 +0000",
+      "date": "Mon, 28 Dec 2026 21:27:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "guid": "https://techcrunch.com/?p=3201834"
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "link": "https://edison-land.github.io/fraude/?lang=en",
+      "pubDate": "Mon, 28 Dec 2026 20:39:57 +0000",
+      "date": "Mon, 28 Dec 2026 20:39:57 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/\nComments URL: https://news.ycombinator.com/item?id=51086720\nPoints: 48\n# Comments: 15",
-      "guid": "https://news.ycombinator.com/item?id=51086720"
+      "contentSnippet": "Article URL: https://edison-land.github.io/fraude/?lang=en\nComments URL: https://news.ycombinator.com/item?id=51093899\nPoints: 370\n# Comments: 77",
+      "guid": "https://news.ycombinator.com/item?id=51093899"
     },
     {
-      "title": "SomebodyGPT – Humans Replace AI",
-      "link": "https://somebodygpt.com/",
-      "pubDate": "Mon, 28 Dec 2026 12:39:41 +0000",
-      "date": "Mon, 28 Dec 2026 12:39:41 +0000",
+      "title": "Check if Claude's trojan ran on your device",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "pubDate": "Mon, 28 Dec 2026 20:36:56 +0000",
+      "date": "Mon, 28 Dec 2026 20:36:56 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://somebodygpt.com/\nComments URL: https://news.ycombinator.com/item?id=51086663\nPoints: 145\n# Comments: 74",
-      "guid": "https://news.ycombinator.com/item?id=51086663"
+      "contentSnippet": "Article URL: https://github.com/LayoutXML/Umber-Finch-check\nComments URL: https://news.ycombinator.com/item?id=51093851\nPoints: 634\n# Comments: 203",
+      "guid": "https://news.ycombinator.com/item?id=51093851"
     },
     {
-      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "pubDate": "Mon, 28 Dec 2026 12:36:17 +0000",
-      "date": "Mon, 28 Dec 2026 12:36:17 +0000",
+      "title": "Time to DeClaude",
+      "link": "https://de-claude.net/",
+      "pubDate": "Mon, 28 Dec 2026 20:36:07 +0000",
+      "date": "Mon, 28 Dec 2026 20:36:07 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211\nComments URL: https://news.ycombinator.com/item?id=51086611\nPoints: 199\n# Comments: 52",
-      "guid": "https://news.ycombinator.com/item?id=51086611"
+      "contentSnippet": "Article URL: https://de-claude.net/\nComments URL: https://news.ycombinator.com/item?id=51093837\nPoints: 1111\n# Comments: 233",
+      "guid": "https://news.ycombinator.com/item?id=51093837"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "pubDate": "Mon, 28 Dec 2026 20:33:01 +0000",
+      "date": "Mon, 28 Dec 2026 20:33:01 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "guid": "https://techcrunch.com/?p=3202321"
+    },
+    {
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "link": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "pubDate": "Mon, 28 Dec 2026 20:15:36 +0000",
+      "date": "Mon, 28 Dec 2026 20:15:36 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist\nComments URL: https://news.ycombinator.com/item?id=51093486\nPoints: 26\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=51093486"
     },
     {
       "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
@@ -189,61 +255,6 @@
       "icon": "🗞️",
       "contentSnippet": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
       "guid": "https://www.qbitai.com/?p=519889"
-    },
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "pubDate": "Mon, 28 Dec 2026 02:32:15 +0000",
-      "date": "Mon, 28 Dec 2026 02:32:15 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657\nComments URL: https://news.ycombinator.com/item?id=51080837\nPoints: 2003\n# Comments: 568",
-      "guid": "https://news.ycombinator.com/item?id=51080837"
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "pubDate": "Sun, 27 Dec 2026 22:15:00 +0000",
-      "date": "Sun, 27 Dec 2026 22:15:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "guid": "https://techcrunch.com/?p=3203733"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "date": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "guid": "https://techcrunch.com/?p=3203724"
-    },
-    {
-      "title": "Claude Cross-Project Messaging",
-      "link": "https://www.producthunt.com/products/claude",
-      "pubDate": "2026-12-27T18:41:48.000Z",
-      "date": "2026-12-27T18:41:48.000Z",
-      "source": "Product Hunt · AI",
-      "category": "new-tools",
-      "icon": "🆕",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/claude"
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "date": "Sun, 27 Dec 2026 17:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "guid": "https://techcrunch.com/?p=3203711"
     }
   ]
 }
