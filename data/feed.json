@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T14:16:35.592Z",
+  "generatedAt": "2026-12-29T22:57:13.831Z",
   "lookbackHours": 24,
-  "totalItems": 22,
+  "totalItems": 17,
   "items": [
     {
       "title": "NVIDIA/warp",
       "link": "https://github.com/NVIDIA/warp",
-      "pubDate": "2026-12-29T14:16:35.034Z",
-      "date": "2026-12-29T14:16:35.034Z",
+      "pubDate": "2026-12-29T22:57:13.543Z",
+      "date": "2026-12-29T22:57:13.543Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "google/or-tools",
       "link": "https://github.com/google/or-tools",
-      "pubDate": "2026-12-29T14:16:35.034Z",
-      "date": "2026-12-29T14:16:35.034Z",
+      "pubDate": "2026-12-29T22:57:13.543Z",
+      "date": "2026-12-29T22:57:13.543Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "yushui2022/Moltskin-Browser",
       "link": "https://github.com/yushui2022/Moltskin-Browser",
-      "pubDate": "2026-12-29T14:16:35.034Z",
-      "date": "2026-12-29T14:16:35.034Z",
+      "pubDate": "2026-12-29T22:57:13.543Z",
+      "date": "2026-12-29T22:57:13.543Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "sergebulaev/linkedin-skills",
       "link": "https://github.com/sergebulaev/linkedin-skills",
-      "pubDate": "2026-12-29T14:16:35.034Z",
-      "date": "2026-12-29T14:16:35.034Z",
+      "pubDate": "2026-12-29T22:57:13.543Z",
+      "date": "2026-12-29T22:57:13.543Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -48,48 +48,92 @@
       "guid": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
-      "title": "Show HN: Apricus – A new open-source browser engine",
-      "link": "https://github.com/hey-arofia/apricus-engine",
-      "pubDate": "Tue, 29 Dec 2026 13:26:16 +0000",
-      "date": "Tue, 29 Dec 2026 13:26:16 +0000",
+      "title": "Show HN: Give Me Back My Data (remove your info from AI training across sites)",
+      "link": "https://givemebackmydata.com/",
+      "pubDate": "Tue, 29 Dec 2026 21:49:35 +0000",
+      "date": "Tue, 29 Dec 2026 21:49:35 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "The world seems to revolve around three browser engines in 2026, Chromium, Gecko, and WebKit. I decided to make Apricus Engine. It is mainly written in Rust with some aspects of C++. We are actively looking for contributors.\nComments URL: https://news.ycombinator.com/item?id=51103377\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51103377"
+      "contentSnippet": "Howdy HN! I got tired of chasing down how to remove my and my customers' information from various AI tools so I wrote it down and decided to make it public. I'll try to keep it updated as best I can. If it's easier, I can surely open-source the little bit of markdown etc. that runs the site.\nThe transition of everything to opt-out, rather than opt-in, has driven me mad over the years. Until we figure out how to regulate all this we'll have to keep taking baby steps, but, we shall keep taking the",
+      "guid": "https://news.ycombinator.com/item?id=51110645"
     },
     {
-      "title": "Show HN: Soltraya, governed execution for AI agents that cannot exceed intent",
-      "link": "https://soltraya.com",
-      "pubDate": "Tue, 29 Dec 2026 13:22:28 +0000",
-      "date": "Tue, 29 Dec 2026 13:22:28 +0000",
+      "title": "Show HN: CueBump – One Set of Agent Rules for Claude Code, Codex, and Cursor",
+      "link": "https://cuebump.com/get-started.html",
+      "pubDate": "Tue, 29 Dec 2026 21:42:45 +0000",
+      "date": "Tue, 29 Dec 2026 21:42:45 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://soltraya.com\nComments URL: https://news.ycombinator.com/item?id=51103315\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51103315"
+      "contentSnippet": "Article URL: https://cuebump.com/get-started.html\nComments URL: https://news.ycombinator.com/item?id=51110556\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51110556"
     },
     {
-      "title": "Show HN: A Mac terminal recreating CRT cabinets like the VT100 and Mac 128K",
-      "link": "https://github.com/jokkebk/afterlight",
-      "pubDate": "Tue, 29 Dec 2026 13:15:43 +0000",
-      "date": "Tue, 29 Dec 2026 13:15:43 +0000",
+      "title": "Show HN: AegisAgent – Open-source firewall for AI agents (<5ms loop breaker)",
+      "link": "https://agent-trust-gateway.onrender.com/",
+      "pubDate": "Tue, 29 Dec 2026 20:54:42 +0000",
+      "date": "Tue, 29 Dec 2026 20:54:42 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Long time fan of CoolRetroTerm, I took the idea to Claude & Codex and built Mac terminal app with fully modelled retro cabinets, CRT emulation (incl. composite video and other artifacts painstakingly simulated :), and to top it off, keyboards with custom sounds modeled as well.\nYou can try it in your browser at https://joonaspihlajamaa.com/share/afterlight/.\nPlanning to spend my sessions on a virtual VT100, Macintosh 128K or C64 in future instead of iTerm2. The project is on github, MIT licensed",
-      "guid": "https://news.ycombinator.com/item?id=51103203"
+      "contentSnippet": "Article URL: https://agent-trust-gateway.onrender.com/\nComments URL: https://news.ycombinator.com/item?id=51109812\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51109812"
     },
     {
-      "title": "Show HN: Ouro Linux – A Linux distro with a mind of its own",
-      "link": "https://github.com/haelan-ai/ouro-linux",
-      "pubDate": "Tue, 29 Dec 2026 13:04:04 +0000",
-      "date": "Tue, 29 Dec 2026 13:04:04 +0000",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "pubDate": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "date": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "guid": "https://techcrunch.com/?p=3202350"
+    },
+    {
+      "title": "Show HN: Proofsheet – open-source agentic video editing",
+      "link": "https://proofsheet.cc/",
+      "pubDate": "Tue, 29 Dec 2026 20:03:03 +0000",
+      "date": "Tue, 29 Dec 2026 20:03:03 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Ouro Linux is the culmination of over a decade of pushing the boundaries of Linux. You might know me from my previous work on Talos Linux. The vision has always been to have an OS that can think for itself and free engineers up to focus on creativity and solving problems at a larger scale.\nOuro Linux is my new Linux distribution, built from the ground up to run inference workloads securely and reliably. No Bash, no SSH. Only declarative configuration and an API. The user space is about twenty Ru",
-      "guid": "https://news.ycombinator.com/item?id=51103057"
+      "contentSnippet": "Article URL: https://proofsheet.cc/\nComments URL: https://news.ycombinator.com/item?id=51109091\nPoints: 4\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51109091"
+    },
+    {
+      "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
+      "link": "https://github.com/ameesme/fiche",
+      "pubDate": "Tue, 29 Dec 2026 19:53:18 +0000",
+      "date": "Tue, 29 Dec 2026 19:53:18 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them easily searchable.\nIt supports all major formats of data exports, including Anthropic (both Claude Code and Desktop), OpenAI (+Codex), and many more.\nYou can easily self host it as a docker container, or use the pre-built home-assistant app to instantly deploy it on a trusted server.\nHope you get some fun out of it.\nComment",
+      "guid": "https://news.ycombinator.com/item?id=51108949"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "pubDate": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "date": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "guid": "https://techcrunch.com/?p=2942343"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "pubDate": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "date": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "guid": "https://techcrunch.com/?p=3202869"
     },
     {
       "title": "The most common English color words and how to use them",
@@ -101,28 +145,6 @@
       "icon": "🦉",
       "contentSnippet": "Make your English more colorful with these color words!",
       "guid": "68b9bc99656007000132b658"
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "pubDate": "Tue, 29 Dec 2026 11:37:46 +0000",
-      "date": "Tue, 29 Dec 2026 11:37:46 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\nComments URL: https://news.ycombinator.com/item?id=51102198\nPoints: 283\n# Comments: 163",
-      "guid": "https://news.ycombinator.com/item?id=51102198"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "pubDate": "Tue, 29 Dec 2026 11:12:53 +0000",
-      "date": "Tue, 29 Dec 2026 11:12:53 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\nComments URL: https://news.ycombinator.com/item?id=51101985\nPoints: 224\n# Comments: 84",
-      "guid": "https://news.ycombinator.com/item?id=51101985"
     },
     {
       "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -167,83 +189,6 @@
       "icon": "🗞️",
       "contentSnippet": "“Agent一天，地上一年”",
       "guid": "https://www.qbitai.com/?p=519988"
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "pubDate": "Tue, 29 Dec 2026 01:18:53 +0000",
-      "date": "Tue, 29 Dec 2026 01:18:53 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nComments URL: https://news.ycombinator.com/item?id=51097445\nPoints: 883\n# Comments: 629",
-      "guid": "https://news.ycombinator.com/item?id=51097445"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "pubDate": "Mon, 28 Dec 2026 22:30:28 +0000",
-      "date": "Mon, 28 Dec 2026 22:30:28 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "guid": "https://techcrunch.com/?p=3203814"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "pubDate": "Mon, 28 Dec 2026 21:27:00 +0000",
-      "date": "Mon, 28 Dec 2026 21:27:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "guid": "https://techcrunch.com/?p=3201834"
-    },
-    {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check",
-      "pubDate": "Mon, 28 Dec 2026 20:36:56 +0000",
-      "date": "Mon, 28 Dec 2026 20:36:56 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://github.com/LayoutXML/Umber-Finch-check\nComments URL: https://news.ycombinator.com/item?id=51093851\nPoints: 1039\n# Comments: 348",
-      "guid": "https://news.ycombinator.com/item?id=51093851"
-    },
-    {
-      "title": "Time to DeClaude",
-      "link": "https://de-claude.net/",
-      "pubDate": "Mon, 28 Dec 2026 20:36:07 +0000",
-      "date": "Mon, 28 Dec 2026 20:36:07 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://de-claude.net/\nComments URL: https://news.ycombinator.com/item?id=51093837\nPoints: 1879\n# Comments: 462",
-      "guid": "https://news.ycombinator.com/item?id=51093837"
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "pubDate": "Mon, 28 Dec 2026 20:33:01 +0000",
-      "date": "Mon, 28 Dec 2026 20:33:01 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "guid": "https://techcrunch.com/?p=3202321"
-    },
-    {
-      "title": "Ask by AllthingsPM",
-      "link": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
-      "pubDate": "2026-12-28T14:32:47.000Z",
-      "date": "2026-12-28T14:32:47.000Z",
-      "source": "Product Hunt · Education",
-      "category": "ai-education",
-      "icon": "🎒",
-      "contentSnippet": "Discussion\n            |\n            Link",
-      "guid": "https://www.producthunt.com/products/all-things-pm-ai-pm-course"
     }
   ]
 }
