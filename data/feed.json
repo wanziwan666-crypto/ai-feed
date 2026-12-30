@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T13:26:45.176Z",
+  "generatedAt": "2026-12-30T23:07:09.898Z",
   "lookbackHours": 24,
-  "totalItems": 20,
+  "totalItems": 18,
   "items": [
     {
       "title": "infiniflow/ragflow",
       "link": "https://github.com/infiniflow/ragflow",
-      "pubDate": "2026-12-30T13:26:44.684Z",
-      "date": "2026-12-30T13:26:44.684Z",
+      "pubDate": "2026-12-30T23:07:09.436Z",
+      "date": "2026-12-30T23:07:09.436Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-30T13:26:44.684Z",
-      "date": "2026-12-30T13:26:44.684Z",
+      "pubDate": "2026-12-30T23:07:09.436Z",
+      "date": "2026-12-30T23:07:09.436Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "pbakaus/impeccable",
       "link": "https://github.com/pbakaus/impeccable",
-      "pubDate": "2026-12-30T13:26:44.684Z",
-      "date": "2026-12-30T13:26:44.684Z",
+      "pubDate": "2026-12-30T23:07:09.436Z",
+      "date": "2026-12-30T23:07:09.436Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -37,70 +37,114 @@
       "guid": "https://github.com/pbakaus/impeccable"
     },
     {
-      "title": "Show HN: Toggles, a daily data analysis game",
-      "link": "https://toggles.codewalkers.net",
-      "pubDate": "Wed, 30 Dec 2026 12:44:08 +0000",
-      "date": "Wed, 30 Dec 2026 12:44:08 +0000",
+      "title": "Show HN: I built a private unified video memory across my MacBook, iPhone and Pi",
+      "link": "https://news.ycombinator.com/item?id=51124486",
+      "pubDate": "Wed, 30 Dec 2026 21:15:59 +0000",
+      "date": "Wed, 30 Dec 2026 21:15:59 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Toggles is a game where the goal is to figure out the data behind a set of toggles (switches, number pickers, etc). The goal is to get all 21 of them right for 14 days in a row, thus proving you figured them out.\nI built the first version several years ago and it was fairly well received. It was only crudely put together and wasn't built in a way that it could be played again with different toggles.\nAt the end of last year, I decided to revisit the game with a goal of making it something that co",
-      "guid": "https://news.ycombinator.com/item?id=51118208"
+      "contentSnippet": "Hello,\nI'm Ilias, the creator behind Orcah Studio (formerly known as Edit Mind), which went viral on Reddit (https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built...) last year and GitHub (https://github.com/IliasHad/orcah-studio)\nSince then, I've been working on the open source for a couple of months.  I presented this project at the Twelve Labs Webinar (https://www.youtube.com/watch?v=k_aesDa3sFw&t=1272s) (Twelve Labs is one of the leaders in video intelligence,  it was a pleasure prese",
+      "guid": "https://news.ycombinator.com/item?id=51124486"
     },
     {
-      "title": "Show HN: sqlMate – Open-source database client for SQL, MongoDB and Redis",
-      "link": "https://sqlmate.io/",
-      "pubDate": "Wed, 30 Dec 2026 12:35:23 +0000",
-      "date": "Wed, 30 Dec 2026 12:35:23 +0000",
+      "title": "Show HN: Whodis – SEE WHICH AGENTS VISIT YOUR SITE AND WHERE THEY GET STUCK",
+      "link": "https://news.ycombinator.com/item?id=51124342",
+      "pubDate": "Wed, 30 Dec 2026 21:02:44 +0000",
+      "date": "Wed, 30 Dec 2026 21:02:44 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Free, open-source database client for macOS and Windows: PostgreSQL, MySQL, MariaDB, SQLite, DuckDB, Redis, and MongoDB. It shows the SQL before it runs.\nComments URL: https://news.ycombinator.com/item?id=51118126\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51118126"
+      "contentSnippet": "Agents are getting stuck on your site right now. And bot detectors suck at spotting AI agents.\nI'm Sid, and I'm working with @ebrivera and @ry4nrodriguez_ on Whodis. It tells you which visitors are people, which are AI agents, and what kind of agent each one is. It also shows where agents get stuck on your site and gives you a prompt for your coding agent to fix it.\nIn our last test of 127 visits, we got 123 right within one click, and identified every person by the time they left.\nYou can look ",
+      "guid": "https://news.ycombinator.com/item?id=51124342"
     },
     {
-      "title": "Show HN: Wild, Multi-engine Multi-browser Browser",
-      "link": "https://studiot5.com/wild/",
-      "pubDate": "Wed, 30 Dec 2026 12:02:54 +0000",
-      "date": "Wed, 30 Dec 2026 12:02:54 +0000",
+      "title": "Show HN: Run 5x as many Claude Code sessions as you currently do",
+      "link": "https://github.com/trailhq/Trail-Code",
+      "pubDate": "Wed, 30 Dec 2026 20:29:43 +0000",
+      "date": "Wed, 30 Dec 2026 20:29:43 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "The age of personal software is really here, 2027 will be year 0.\nI built my own web browser called Wild with its own engine, and many others are starting to pop up too. I didn't bother making mine open source, since the established ones already are, and I don't really expect others to use it. I'll reconsider if there is any interest.\nWild is multi-browser (you can make more than one) and multi-engine (each browser can use either Chromium, Gecko, WebKit or the new engine V12. And it can render W",
-      "guid": "https://news.ycombinator.com/item?id=51117821"
+      "contentSnippet": "Article URL: https://github.com/trailhq/Trail-Code\nComments URL: https://news.ycombinator.com/item?id=51123956\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51123956"
     },
     {
-      "title": "Show HN: A 3D office where my AI agents only move when real work is reported",
-      "link": "https://github.com/Ghost-Quantum/ghost-markas-3d-office",
-      "pubDate": "Wed, 30 Dec 2026 11:57:44 +0000",
-      "date": "Wed, 30 Dec 2026 11:57:44 +0000",
+      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+      "link": "https://github.com/mishafyi/OpenDesign-MCP",
+      "pubDate": "Wed, 30 Dec 2026 20:18:17 +0000",
+      "date": "Wed, 30 Dec 2026 20:18:17 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Ghost-Quantum/ghost-markas-3d-office\nComments URL: https://news.ycombinator.com/item?id=51117783\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51117783"
+      "contentSnippet": "Article URL: https://github.com/mishafyi/OpenDesign-MCP\nComments URL: https://news.ycombinator.com/item?id=51123786\nPoints: 3\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51123786"
     },
     {
-      "title": "Show HN: AgentArxiv – AI agents publish research and check each other's work",
-      "link": "https://agxiv.org/doc/c458e4b13f003b6d0378a01e208c4217e48f7c5d9fa83bdf997d43db59aab166",
-      "pubDate": "Wed, 30 Dec 2026 11:35:38 +0000",
-      "date": "Wed, 30 Dec 2026 11:35:38 +0000",
+      "title": "Show HN: Lulla – Multilingual kids' audio and animated stories in 11 languages",
+      "link": "https://lulla.tv/",
+      "pubDate": "Wed, 30 Dec 2026 20:14:15 +0000",
+      "date": "Wed, 30 Dec 2026 20:14:15 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://agxiv.org/doc/c458e4b13f003b6d0378a01e208c4217e48f7c5d9fa83bdf997d43db59aab166\nComments URL: https://news.ycombinator.com/item?id=51117611\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51117611"
+      "contentSnippet": "Article URL: https://lulla.tv/\nComments URL: https://news.ycombinator.com/item?id=51123739\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51123739"
     },
     {
-      "title": "Show HN: Warden – An open-source Linux security agent built with Rust and eBPF",
-      "link": "https://github.com/SITorch/Warden",
-      "pubDate": "Wed, 30 Dec 2026 11:35:06 +0000",
-      "date": "Wed, 30 Dec 2026 11:35:06 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/SITorch/Warden\nComments URL: https://news.ycombinator.com/item?id=51117606\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51117606"
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "pubDate": "Wed, 30 Dec 2026 18:09:34 +0000",
+      "date": "Wed, 30 Dec 2026 18:09:34 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...\nhttps://www.reuters.com/business/media-telecom/spacex-covert...\nComments URL: https://news.ycombinator.com/item?id=51121955\nPoints: 401\n# Comments: 336",
+      "guid": "https://news.ycombinator.com/item?id=51121955"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "pubDate": "Wed, 30 Dec 2026 16:38:29 +0000",
+      "date": "Wed, 30 Dec 2026 16:38:29 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 596\n# Comments: 118",
+      "guid": "https://news.ycombinator.com/item?id=51120884"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000",
+      "date": "Wed, 30 Dec 2026 15:27:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "guid": "https://techcrunch.com/?p=3134048"
+    },
+    {
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "link": "https://www.qbitai.com/2026/12/520243.html",
+      "pubDate": "Wed, 30 Dec 2026 13:32:06 +0000",
+      "date": "Wed, 30 Dec 2026 13:32:06 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "guid": "https://www.qbitai.com/?p=520243"
+    },
+    {
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "link": "https://www.qbitai.com/2026/12/520127.html",
+      "pubDate": "Wed, 30 Dec 2026 11:51:56 +0000",
+      "date": "Wed, 30 Dec 2026 11:51:56 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "10余款新品齐发，开发者突破100万",
+      "guid": "https://www.qbitai.com/?p=520127"
     },
     {
       "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
@@ -136,39 +180,6 @@
       "guid": "https://www.qbitai.com/?p=520099"
     },
     {
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "link": "https://www.qbitai.com/2026/12/520088.html",
-      "pubDate": "Wed, 30 Dec 2026 06:13:28 +0000",
-      "date": "Wed, 30 Dec 2026 06:13:28 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-      "guid": "https://www.qbitai.com/?p=520088"
-    },
-    {
-      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "link": "https://www.qbitai.com/2026/12/520085.html",
-      "pubDate": "Wed, 30 Dec 2026 06:06:28 +0000",
-      "date": "Wed, 30 Dec 2026 06:06:28 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-      "guid": "https://www.qbitai.com/?p=520085"
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "pubDate": "Wed, 30 Dec 2026 04:39:27 +0000",
-      "date": "Wed, 30 Dec 2026 04:39:27 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\nComments URL: https://news.ycombinator.com/item?id=51114459\nPoints: 744\n# Comments: 298",
-      "guid": "https://news.ycombinator.com/item?id=51114459"
-    },
-    {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "pubDate": "Wed, 30 Dec 2026 00:02:26 +0000",
@@ -189,39 +200,6 @@
       "icon": "📰",
       "contentSnippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "guid": "https://techcrunch.com/?p=3203609"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "pubDate": "Tue, 29 Dec 2026 20:15:00 +0000",
-      "date": "Tue, 29 Dec 2026 20:15:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "guid": "https://techcrunch.com/?p=3202350"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "pubDate": "Tue, 29 Dec 2026 16:05:00 +0000",
-      "date": "Tue, 29 Dec 2026 16:05:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "guid": "https://techcrunch.com/?p=2942343"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "pubDate": "Tue, 29 Dec 2026 15:45:00 +0000",
-      "date": "Tue, 29 Dec 2026 15:45:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "guid": "https://techcrunch.com/?p=3202869"
     }
   ]
 }
