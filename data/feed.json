@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T22:57:13.831Z",
+  "generatedAt": "2026-12-30T03:02:17.394Z",
   "lookbackHours": 24,
-  "totalItems": 17,
+  "totalItems": 15,
   "items": [
     {
       "title": "NVIDIA/warp",
       "link": "https://github.com/NVIDIA/warp",
-      "pubDate": "2026-12-29T22:57:13.543Z",
-      "date": "2026-12-29T22:57:13.543Z",
+      "pubDate": "2026-12-30T03:01:28.184Z",
+      "date": "2026-12-30T03:01:28.184Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "google/or-tools",
       "link": "https://github.com/google/or-tools",
-      "pubDate": "2026-12-29T22:57:13.543Z",
-      "date": "2026-12-29T22:57:13.543Z",
+      "pubDate": "2026-12-30T03:01:28.184Z",
+      "date": "2026-12-30T03:01:28.184Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "yushui2022/Moltskin-Browser",
       "link": "https://github.com/yushui2022/Moltskin-Browser",
-      "pubDate": "2026-12-29T22:57:13.543Z",
-      "date": "2026-12-29T22:57:13.543Z",
+      "pubDate": "2026-12-30T03:01:28.184Z",
+      "date": "2026-12-30T03:01:28.184Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "sergebulaev/linkedin-skills",
       "link": "https://github.com/sergebulaev/linkedin-skills",
-      "pubDate": "2026-12-29T22:57:13.543Z",
-      "date": "2026-12-29T22:57:13.543Z",
+      "pubDate": "2026-12-30T03:01:28.184Z",
+      "date": "2026-12-30T03:01:28.184Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -48,92 +48,81 @@
       "guid": "https://github.com/sergebulaev/linkedin-skills"
     },
     {
-      "title": "Show HN: Give Me Back My Data (remove your info from AI training across sites)",
-      "link": "https://givemebackmydata.com/",
-      "pubDate": "Tue, 29 Dec 2026 21:49:35 +0000",
-      "date": "Tue, 29 Dec 2026 21:49:35 +0000",
+      "title": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
+      "link": "https://github.com/uniteonline/ru-open-skydive",
+      "pubDate": "Wed, 30 Dec 2026 02:05:40 +0000",
+      "date": "Wed, 30 Dec 2026 02:05:40 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Howdy HN! I got tired of chasing down how to remove my and my customers' information from various AI tools so I wrote it down and decided to make it public. I'll try to keep it updated as best I can. If it's easier, I can surely open-source the little bit of markdown etc. that runs the site.\nThe transition of everything to opt-out, rather than opt-in, has driven me mad over the years. Until we figure out how to regulate all this we'll have to keep taking baby steps, but, we shall keep taking the",
-      "guid": "https://news.ycombinator.com/item?id=51110645"
+      "contentSnippet": "Article URL: https://github.com/uniteonline/ru-open-skydive\nComments URL: https://news.ycombinator.com/item?id=51113290\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51113290"
     },
     {
-      "title": "Show HN: CueBump – One Set of Agent Rules for Claude Code, Codex, and Cursor",
-      "link": "https://cuebump.com/get-started.html",
-      "pubDate": "Tue, 29 Dec 2026 21:42:45 +0000",
-      "date": "Tue, 29 Dec 2026 21:42:45 +0000",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "link": "https://github.com/Kaiyao-Ge/vg-api",
+      "pubDate": "Wed, 30 Dec 2026 02:00:08 +0000",
+      "date": "Wed, 30 Dec 2026 02:00:08 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://cuebump.com/get-started.html\nComments URL: https://news.ycombinator.com/item?id=51110556\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51110556"
+      "contentSnippet": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.\nAt very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don't need. VG is tring to make programmer ju",
+      "guid": "https://news.ycombinator.com/item?id=51113247"
     },
     {
-      "title": "Show HN: AegisAgent – Open-source firewall for AI agents (<5ms loop breaker)",
-      "link": "https://agent-trust-gateway.onrender.com/",
-      "pubDate": "Tue, 29 Dec 2026 20:54:42 +0000",
-      "date": "Tue, 29 Dec 2026 20:54:42 +0000",
+      "title": "Show HN: Didakt – Search papers and read PDFs in your terminal",
+      "link": "https://github.com/hexaquarks/didakt",
+      "pubDate": "Wed, 30 Dec 2026 01:26:26 +0000",
+      "date": "Wed, 30 Dec 2026 01:26:26 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://agent-trust-gateway.onrender.com/\nComments URL: https://news.ycombinator.com/item?id=51109812\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51109812"
+      "contentSnippet": "I like keeping up with AI research and occasionally read papers on astrophysics and philosophy. I wanted a nice terminal interface to discover, read and organize research papers across these fields and more, so I built Didakt.\n- Search 250M+ research records across 10+ providers, including arXiv and OpenAlex.\n- Read, highlight and annotate PDFs directly in your terminal.\n- Get AI-assisted explanations and summaries (optional).\n- Follow subjects across 26 fields and 250 subfields.\n- Take Markdown",
+      "guid": "https://news.ycombinator.com/item?id=51112966"
     },
     {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "pubDate": "Tue, 29 Dec 2026 20:15:00 +0000",
-      "date": "Tue, 29 Dec 2026 20:15:00 +0000",
-      "source": "TechCrunch · AI",
+      "title": "ChatGPT is not your friend",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "pubDate": "Wed, 30 Dec 2026 01:09:28 +0000",
+      "date": "Wed, 30 Dec 2026 01:09:28 +0000",
+      "source": "Hacker News · Front Page",
       "category": "news",
-      "icon": "📰",
-      "contentSnippet": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "guid": "https://techcrunch.com/?p=3202350"
+      "icon": "🧵",
+      "contentSnippet": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 85\n# Comments: 73",
+      "guid": "https://news.ycombinator.com/item?id=51112813"
     },
     {
-      "title": "Show HN: Proofsheet – open-source agentic video editing",
-      "link": "https://proofsheet.cc/",
-      "pubDate": "Tue, 29 Dec 2026 20:03:03 +0000",
-      "date": "Tue, 29 Dec 2026 20:03:03 +0000",
+      "title": "Show HN: Training a neural network to beat me at Star Realms",
+      "link": "https://jessefredrickson.medium.com/star-realms-ai-2ea33e2fb5e9",
+      "pubDate": "Wed, 30 Dec 2026 00:40:39 +0000",
+      "date": "Wed, 30 Dec 2026 00:40:39 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://proofsheet.cc/\nComments URL: https://news.ycombinator.com/item?id=51109091\nPoints: 4\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51109091"
+      "contentSnippet": "Article URL: https://jessefredrickson.medium.com/star-realms-ai-2ea33e2fb5e9\nComments URL: https://news.ycombinator.com/item?id=51112584\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51112584"
     },
     {
-      "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
-      "link": "https://github.com/ameesme/fiche",
-      "pubDate": "Tue, 29 Dec 2026 19:53:18 +0000",
-      "date": "Tue, 29 Dec 2026 19:53:18 +0000",
+      "title": "Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs",
+      "link": "https://github.com/mishafyi/OpenFigma-MCP",
+      "pubDate": "Wed, 30 Dec 2026 00:04:17 +0000",
+      "date": "Wed, 30 Dec 2026 00:04:17 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them easily searchable.\nIt supports all major formats of data exports, including Anthropic (both Claude Code and Desktop), OpenAI (+Codex), and many more.\nYou can easily self host it as a docker container, or use the pre-built home-assistant app to instantly deploy it on a trusted server.\nHope you get some fun out of it.\nComment",
-      "guid": "https://news.ycombinator.com/item?id=51108949"
+      "contentSnippet": "Article URL: https://github.com/mishafyi/OpenFigma-MCP\nComments URL: https://news.ycombinator.com/item?id=51112264\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51112264"
     },
     {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "pubDate": "Tue, 29 Dec 2026 16:05:00 +0000",
-      "date": "Tue, 29 Dec 2026 16:05:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "guid": "https://techcrunch.com/?p=2942343"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "pubDate": "Tue, 29 Dec 2026 15:45:00 +0000",
-      "date": "Tue, 29 Dec 2026 15:45:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "guid": "https://techcrunch.com/?p=3202869"
+      "title": "Show HN: Navii – An open-source avatar API for users without profile photos",
+      "link": "https://navii.dev/",
+      "pubDate": "Tue, 29 Dec 2026 23:52:21 +0000",
+      "date": "Tue, 29 Dec 2026 23:52:21 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://navii.dev/\nComments URL: https://news.ycombinator.com/item?id=51112121\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51112121"
     },
     {
       "title": "The most common English color words and how to use them",
@@ -178,17 +167,6 @@
       "icon": "🗞️",
       "contentSnippet": "教机器人新本领，只需三步",
       "guid": "https://www.qbitai.com/?p=519999"
-    },
-    {
-      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-      "link": "https://www.qbitai.com/2026/12/519988.html",
-      "pubDate": "Tue, 29 Dec 2026 02:51:21 +0000",
-      "date": "Tue, 29 Dec 2026 02:51:21 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "“Agent一天，地上一年”",
-      "guid": "https://www.qbitai.com/?p=519988"
     }
   ]
 }
