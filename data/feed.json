@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T03:02:17.394Z",
+  "generatedAt": "2026-12-30T04:17:28.645Z",
   "lookbackHours": 24,
-  "totalItems": 15,
+  "totalItems": 19,
   "items": [
     {
       "title": "NVIDIA/warp",
       "link": "https://github.com/NVIDIA/warp",
-      "pubDate": "2026-12-30T03:01:28.184Z",
-      "date": "2026-12-30T03:01:28.184Z",
+      "pubDate": "2026-12-30T04:17:28.361Z",
+      "date": "2026-12-30T04:17:28.361Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "google/or-tools",
       "link": "https://github.com/google/or-tools",
-      "pubDate": "2026-12-30T03:01:28.184Z",
-      "date": "2026-12-30T03:01:28.184Z",
+      "pubDate": "2026-12-30T04:17:28.361Z",
+      "date": "2026-12-30T04:17:28.361Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "yushui2022/Moltskin-Browser",
       "link": "https://github.com/yushui2022/Moltskin-Browser",
-      "pubDate": "2026-12-30T03:01:28.184Z",
-      "date": "2026-12-30T03:01:28.184Z",
+      "pubDate": "2026-12-30T04:17:28.361Z",
+      "date": "2026-12-30T04:17:28.361Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,13 +39,35 @@
     {
       "title": "sergebulaev/linkedin-skills",
       "link": "https://github.com/sergebulaev/linkedin-skills",
-      "pubDate": "2026-12-30T03:01:28.184Z",
-      "date": "2026-12-30T03:01:28.184Z",
+      "pubDate": "2026-12-30T04:17:28.361Z",
+      "date": "2026-12-30T04:17:28.361Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.\nhttps://cccrafts.ai\n\n  \n \nLinkedIn Marketing Skills for Claude Code and Codex\n \n         \n \nClaude skills for LinkedIn. 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, s",
       "guid": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    {
+      "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
+      "link": "https://pulseagent.io/leaderboard",
+      "pubDate": "Wed, 30 Dec 2026 02:49:59 +0000",
+      "date": "Wed, 30 Dec 2026 02:49:59 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://pulseagent.io/leaderboard\nComments URL: https://news.ycombinator.com/item?id=51113653\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51113653"
+    },
+    {
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "pubDate": "Wed, 30 Dec 2026 02:47:06 +0000",
+      "date": "Wed, 30 Dec 2026 02:47:06 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\nComments URL: https://news.ycombinator.com/item?id=51113632\nPoints: 37\n# Comments: 32",
+      "guid": "https://news.ycombinator.com/item?id=51113632"
     },
     {
       "title": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
@@ -88,7 +110,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 85\n# Comments: 73",
+      "contentSnippet": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 123\n# Comments: 134",
       "guid": "https://news.ycombinator.com/item?id=51112813"
     },
     {
@@ -114,6 +136,17 @@
       "guid": "https://news.ycombinator.com/item?id=51112264"
     },
     {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "pubDate": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "date": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "guid": "https://techcrunch.com/?p=3203884"
+    },
+    {
       "title": "Show HN: Navii – An open-source avatar API for users without profile photos",
       "link": "https://navii.dev/",
       "pubDate": "Tue, 29 Dec 2026 23:52:21 +0000",
@@ -125,6 +158,50 @@
       "guid": "https://news.ycombinator.com/item?id=51112121"
     },
     {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "pubDate": "Tue, 29 Dec 2026 23:23:56 +0000",
+      "date": "Tue, 29 Dec 2026 23:23:56 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "guid": "https://techcrunch.com/?p=3203609"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "pubDate": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "date": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "guid": "https://techcrunch.com/?p=3202350"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "pubDate": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "date": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "guid": "https://techcrunch.com/?p=2942343"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "pubDate": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "date": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "guid": "https://techcrunch.com/?p=3202869"
+    },
+    {
       "title": "The most common English color words and how to use them",
       "link": "https://blog.duolingo.com/words-for-colors/",
       "pubDate": "Tue, 29 Dec 2026 13:00:00 GMT",
@@ -134,39 +211,6 @@
       "icon": "🦉",
       "contentSnippet": "Make your English more colorful with these color words!",
       "guid": "68b9bc99656007000132b658"
-    },
-    {
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "link": "https://www.qbitai.com/2026/12/520025.html",
-      "pubDate": "Tue, 29 Dec 2026 06:47:36 +0000",
-      "date": "Tue, 29 Dec 2026 06:47:36 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "国产算力快速适配",
-      "guid": "https://www.qbitai.com/?p=520025"
-    },
-    {
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-      "link": "https://www.qbitai.com/2026/12/520014.html",
-      "pubDate": "Tue, 29 Dec 2026 04:56:02 +0000",
-      "date": "Tue, 29 Dec 2026 04:56:02 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "OpenAI又把编程门槛打下来了！",
-      "guid": "https://www.qbitai.com/?p=520014"
-    },
-    {
-      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-      "link": "https://www.qbitai.com/2026/12/519999.html",
-      "pubDate": "Tue, 29 Dec 2026 03:17:30 +0000",
-      "date": "Tue, 29 Dec 2026 03:17:30 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "教机器人新本领，只需三步",
-      "guid": "https://www.qbitai.com/?p=519999"
     }
   ]
 }
