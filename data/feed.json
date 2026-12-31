@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T23:07:09.898Z",
+  "generatedAt": "2026-12-31T03:01:44.591Z",
   "lookbackHours": 24,
-  "totalItems": 18,
+  "totalItems": 15,
   "items": [
     {
       "title": "infiniflow/ragflow",
       "link": "https://github.com/infiniflow/ragflow",
-      "pubDate": "2026-12-30T23:07:09.436Z",
-      "date": "2026-12-30T23:07:09.436Z",
+      "pubDate": "2026-12-31T03:01:19.108Z",
+      "date": "2026-12-31T03:01:19.108Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-30T23:07:09.436Z",
-      "date": "2026-12-30T23:07:09.436Z",
+      "pubDate": "2026-12-31T03:01:19.108Z",
+      "date": "2026-12-31T03:01:19.108Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "pbakaus/impeccable",
       "link": "https://github.com/pbakaus/impeccable",
-      "pubDate": "2026-12-30T23:07:09.436Z",
-      "date": "2026-12-30T23:07:09.436Z",
+      "pubDate": "2026-12-31T03:01:19.108Z",
+      "date": "2026-12-31T03:01:19.108Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -37,70 +37,70 @@
       "guid": "https://github.com/pbakaus/impeccable"
     },
     {
-      "title": "Show HN: I built a private unified video memory across my MacBook, iPhone and Pi",
-      "link": "https://news.ycombinator.com/item?id=51124486",
-      "pubDate": "Wed, 30 Dec 2026 21:15:59 +0000",
-      "date": "Wed, 30 Dec 2026 21:15:59 +0000",
+      "title": "Show HN: Code with Dory 2 (looped) on Mac 92 tps",
+      "link": "https://github.com/maralski/dory2-metal",
+      "pubDate": "Thu, 31 Dec 2026 02:06:38 +0000",
+      "date": "Thu, 31 Dec 2026 02:06:38 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Hello,\nI'm Ilias, the creator behind Orcah Studio (formerly known as Edit Mind), which went viral on Reddit (https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built...) last year and GitHub (https://github.com/IliasHad/orcah-studio)\nSince then, I've been working on the open source for a couple of months.  I presented this project at the Twelve Labs Webinar (https://www.youtube.com/watch?v=k_aesDa3sFw&t=1272s) (Twelve Labs is one of the leaders in video intelligence,  it was a pleasure prese",
-      "guid": "https://news.ycombinator.com/item?id=51124486"
+      "contentSnippet": "brew install maralski/tap/dory2-metal\ndory pull\ndory launch [opencode|pi|claude|codex|goose|qwen|aider|claw|mini-swe-agent]\nComments URL: https://news.ycombinator.com/item?id=51127603\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51127603"
     },
     {
-      "title": "Show HN: Whodis – SEE WHICH AGENTS VISIT YOUR SITE AND WHERE THEY GET STUCK",
-      "link": "https://news.ycombinator.com/item?id=51124342",
-      "pubDate": "Wed, 30 Dec 2026 21:02:44 +0000",
-      "date": "Wed, 30 Dec 2026 21:02:44 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Agents are getting stuck on your site right now. And bot detectors suck at spotting AI agents.\nI'm Sid, and I'm working with @ebrivera and @ry4nrodriguez_ on Whodis. It tells you which visitors are people, which are AI agents, and what kind of agent each one is. It also shows where agents get stuck on your site and gives you a prompt for your coding agent to fix it.\nIn our last test of 127 visits, we got 123 right within one click, and identified every person by the time they left.\nYou can look ",
-      "guid": "https://news.ycombinator.com/item?id=51124342"
-    },
-    {
-      "title": "Show HN: Run 5x as many Claude Code sessions as you currently do",
-      "link": "https://github.com/trailhq/Trail-Code",
-      "pubDate": "Wed, 30 Dec 2026 20:29:43 +0000",
-      "date": "Wed, 30 Dec 2026 20:29:43 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/trailhq/Trail-Code\nComments URL: https://news.ycombinator.com/item?id=51123956\nPoints: 3\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51123956"
-    },
-    {
-      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-      "link": "https://github.com/mishafyi/OpenDesign-MCP",
-      "pubDate": "Wed, 30 Dec 2026 20:18:17 +0000",
-      "date": "Wed, 30 Dec 2026 20:18:17 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/mishafyi/OpenDesign-MCP\nComments URL: https://news.ycombinator.com/item?id=51123786\nPoints: 3\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51123786"
-    },
-    {
-      "title": "Show HN: Lulla – Multilingual kids' audio and animated stories in 11 languages",
-      "link": "https://lulla.tv/",
-      "pubDate": "Wed, 30 Dec 2026 20:14:15 +0000",
-      "date": "Wed, 30 Dec 2026 20:14:15 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://lulla.tv/\nComments URL: https://news.ycombinator.com/item?id=51123739\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51123739"
-    },
-    {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "pubDate": "Wed, 30 Dec 2026 18:09:34 +0000",
-      "date": "Wed, 30 Dec 2026 18:09:34 +0000",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "pubDate": "Thu, 31 Dec 2026 01:14:32 +0000",
+      "date": "Thu, 31 Dec 2026 01:14:32 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...\nhttps://www.reuters.com/business/media-telecom/spacex-covert...\nComments URL: https://news.ycombinator.com/item?id=51121955\nPoints: 401\n# Comments: 336",
-      "guid": "https://news.ycombinator.com/item?id=51121955"
+      "contentSnippet": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 68\n# Comments: 12",
+      "guid": "https://news.ycombinator.com/item?id=51127182"
+    },
+    {
+      "title": "Show HN: LLM Inference on a VAX",
+      "link": "https://github.com/dboreham/vaxllm",
+      "pubDate": "Wed, 30 Dec 2026 23:51:19 +0000",
+      "date": "Wed, 30 Dec 2026 23:51:19 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I'd been wondering how far back in computer history it would have been plausible for someone to invent the LLM concept, given available hardware. Over the Thanksgiving holiday I resurrected my VAX (a little one: Vaxstation 4000) and gave Claude a VMS login. It was able to port inference code for simple models to DEC C and run some simple models. Not exactly ChatGPT though -- these models only understand children's' stories.\nComments URL: https://news.ycombinator.com/item?id=51126372\nPoints: 2\n# ",
+      "guid": "https://news.ycombinator.com/item?id=51126372"
+    },
+    {
+      "title": "Show HN: Benchmarking Frontier LLMs over Time Using Logic Games",
+      "link": "https://wordspies.com/research.html",
+      "pubDate": "Wed, 30 Dec 2026 23:31:09 +0000",
+      "date": "Wed, 30 Dec 2026 23:31:09 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://wordspies.com/research.html\nComments URL: https://news.ycombinator.com/item?id=51126161\nPoints: 1\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=51126161"
+    },
+    {
+      "title": "Show HN: Nudge is a design panel for your (web) codebase",
+      "link": "https://nudgeui.com/",
+      "pubDate": "Wed, 30 Dec 2026 23:06:43 +0000",
+      "date": "Wed, 30 Dec 2026 23:06:43 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Nudge adds the usual tools you expect from a design tool but right on top of your real code.\nI’ve found this year that I start almost every design in code, getting a feel for the usefulness of a feature and the overall flow. But carving this down to a refined experience still takes a lot of iteration that’s almost impossible to write in a spec, but needs to be felt, tweaked and adjusted live.\nPrompting opus 5.6 “add 4px left padding” is madness.\nNudge is my attempt to speed this loop up.\nNpm or ",
+      "guid": "https://news.ycombinator.com/item?id=51125915"
+    },
+    {
+      "title": "Show HN: I built my ideal keyboard",
+      "link": "https://hackaday.io/project/208016-nianzu-keyboard",
+      "pubDate": "Wed, 30 Dec 2026 22:52:36 +0000",
+      "date": "Wed, 30 Dec 2026 22:52:36 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "2 years ago I got a corne split keyboard for Christmas, and I loved it! But then I started having connection issues between the halves (probably unplugged the connection while the boards were powered, silly problem) and I've spend the last 2 years designing and building my ideal keyboard from scratch. Fully open source hardware and firmware, please let me know if you build one! I'm also selling a few from the PCBs I have left over.\nIt's a 42-key Corne style layout, wireless Bluetooth and USB-C. ",
+      "guid": "https://news.ycombinator.com/item?id=51125780"
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
@@ -110,19 +110,8 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 596\n# Comments: 118",
+      "contentSnippet": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 770\n# Comments: 167",
       "guid": "https://news.ycombinator.com/item?id=51120884"
-    },
-    {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000",
-      "date": "Wed, 30 Dec 2026 15:27:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "guid": "https://techcrunch.com/?p=3134048"
     },
     {
       "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
@@ -178,28 +167,6 @@
       "icon": "🗞️",
       "contentSnippet": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
       "guid": "https://www.qbitai.com/?p=520099"
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "pubDate": "Wed, 30 Dec 2026 00:02:26 +0000",
-      "date": "Wed, 30 Dec 2026 00:02:26 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "guid": "https://techcrunch.com/?p=3203884"
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "pubDate": "Tue, 29 Dec 2026 23:23:56 +0000",
-      "date": "Tue, 29 Dec 2026 23:23:56 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "guid": "https://techcrunch.com/?p=3203609"
     }
   ]
 }
