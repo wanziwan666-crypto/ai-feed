@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-31T04:28:05.239Z",
+  "generatedAt": "2026-12-31T13:42:05.911Z",
   "lookbackHours": 24,
-  "totalItems": 18,
+  "totalItems": 19,
   "items": [
     {
-      "title": "infiniflow/ragflow",
-      "link": "https://github.com/infiniflow/ragflow",
-      "pubDate": "2026-12-31T04:28:05.020Z",
-      "date": "2026-12-31T04:28:05.020Z",
+      "title": "cursor/plugins",
+      "link": "https://github.com/cursor/plugins",
+      "pubDate": "2026-12-31T13:42:05.552Z",
+      "date": "2026-12-31T13:42:05.552Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
-      "contentSnippet": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\nhttps://ragflow.io\n\n \n    \n \n            \n \n                \n \n Cloud | Documentation | Roadmap | Discord \n \n \n  \n \n \n  \n \n \n 📕 Table of Contents \n \n \n  \n💡 What is RAGFlow?\n \n  \n🎮 Get Started\n \n  \n🔥 Latest Updates\n \n  \n🌟 Key Features\n \n  \n🔎 System Architecture\n \n  \n🏠 Local Deployment\n \n  \n📚 Documentation\n \n  \n📜 Roadmap\n \n  \n🏄 Community\n \n  \n🙌 Contributing\n \n \n \n \n\ud83d",
-      "guid": "https://github.com/infiniflow/ragflow"
+      "contentSnippet": "Cursor plugin specification and official plugins\n\nCursor plugins\n \nOfficial Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.\n \nPlugins\n \n \n  \n  \n \n   name \n   Plugin \n   Author \n   Category \n   description (from marketplace) \n  \n \n  \n  \n  \n \n   teaching \n   Teaching \n   Cursor \n   Utilities \n   Skill mapping, practice plans, and learning retrospectives. \n  \n \n ",
+      "guid": "https://github.com/cursor/plugins"
     },
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2026-12-31T04:28:05.020Z",
-      "date": "2026-12-31T04:28:05.020Z",
+      "pubDate": "2026-12-31T13:42:05.552Z",
+      "date": "2026-12-31T13:42:05.552Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "pbakaus/impeccable",
       "link": "https://github.com/pbakaus/impeccable",
-      "pubDate": "2026-12-31T04:28:05.020Z",
-      "date": "2026-12-31T04:28:05.020Z",
+      "pubDate": "2026-12-31T13:42:05.552Z",
+      "date": "2026-12-31T13:42:05.552Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -37,15 +37,136 @@
       "guid": "https://github.com/pbakaus/impeccable"
     },
     {
-      "title": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
-      "link": "https://github.com/eliyastein/prometheus.md",
-      "pubDate": "Thu, 31 Dec 2026 03:46:33 +0000",
-      "date": "Thu, 31 Dec 2026 03:46:33 +0000",
+      "title": "infiniflow/ragflow",
+      "link": "https://github.com/infiniflow/ragflow",
+      "pubDate": "2026-12-31T13:42:05.552Z",
+      "date": "2026-12-31T13:42:05.552Z",
+      "source": "GitHub Trending · Daily",
+      "category": "projects",
+      "icon": "⭐",
+      "contentSnippet": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\nhttps://ragflow.io\n\n \n    \n \n            \n \n                \n \n Cloud | Documentation | Roadmap | Discord \n \n \n  \n \n \n  \n \n \n 📕 Table of Contents \n \n \n  \n💡 What is RAGFlow?\n \n  \n🎮 Get Started\n \n  \n🔥 Latest Updates\n \n  \n🌟 Key Features\n \n  \n🔎 System Architecture\n \n  \n🏠 Local Deployment\n \n  \n📚 Documentation\n \n  \n📜 Roadmap\n \n  \n🏄 Community\n \n  \n🙌 Contributing\n \n \n \n \n\ud83d",
+      "guid": "https://github.com/infiniflow/ragflow"
+    },
+    {
+      "title": "yushui2022/Moltskin-Browser",
+      "link": "https://github.com/yushui2022/Moltskin-Browser",
+      "pubDate": "2026-12-31T13:42:05.552Z",
+      "date": "2026-12-31T13:42:05.552Z",
+      "source": "GitHub Trending · Daily",
+      "category": "projects",
+      "icon": "⭐",
+      "contentSnippet": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\nhttps://moltskin.org/zh/\n\n \n \n \n   \n \n \n \nOpen-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents\n \n \n  \n   \n \n     \n     \n   \n  \n \n \n      \n \n \n English · 简体中文 · Français \n \n \n Website · Tutorials · Features · Downloads · AI & MCP · Docs · Discord · Community \n \n \n \nMoltskin is a local-first, MIT open-source an",
+      "guid": "https://github.com/yushui2022/Moltskin-Browser"
+    },
+    {
+      "title": "Your guide to forks in chess",
+      "link": "https://blog.duolingo.com/chess-forks/",
+      "pubDate": "Thu, 31 Dec 2026 13:00:00 GMT",
+      "date": "Thu, 31 Dec 2026 13:00:00 GMT",
+      "source": "Duolingo · Blog",
+      "category": "ai-education",
+      "icon": "🦉",
+      "contentSnippet": "Learn how to double (or triple) your piece’s power!",
+      "guid": "6b2ceff832388f0001275142"
+    },
+    {
+      "title": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
+      "link": "https://github.com/artisanstreet/editor",
+      "pubDate": "Thu, 31 Dec 2026 12:05:25 +0000",
+      "date": "Thu, 31 Dec 2026 12:05:25 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "This was inspired by the shrooms.md thread.\nComments URL: https://news.ycombinator.com/item?id=51128367\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51128367"
+      "contentSnippet": "Hi all,\nI'm introducing Artisan Editor, a project I've been working on for half a year on now. It's a desktop application for Linux, Mac and Windows written in Aqua, a GUI framework I've also made. It's best described as similar to T3 Code with a way more calm interface. It's also pretty performant, using roughly around 30-50 MB in committed memory for the window.\nIt's licensed under BSD-3, and you don't need to sign up to use it. But you can make an account, and should if you want to use remote",
+      "guid": "https://news.ycombinator.com/item?id=51131703"
+    },
+    {
+      "title": "Show HN: Build a website in Blood or C++ in one file (with an AI agent)",
+      "link": "https://github.com/skprasad-korture/blood-cpp-website-kit",
+      "pubDate": "Thu, 31 Dec 2026 12:02:21 +0000",
+      "date": "Thu, 31 Dec 2026 12:02:21 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/skprasad-korture/blood-cpp-website-kit\nComments URL: https://news.ycombinator.com/item?id=51131673\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51131673"
+    },
+    {
+      "title": "Show HN: Jump-Kick – VS Code-style command palette for Firefox tabs",
+      "link": "https://github.com/gsluthra/jump-kick",
+      "pubDate": "Thu, 31 Dec 2026 10:54:00 +0000",
+      "date": "Thu, 31 Dec 2026 10:54:00 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hello all. I realized that often when I am sharing my screen, the tabs I want to show are usually harder to find, and I end up clicking on a few tabs before I find the ones I want, especially during a demo or remote-standup meetings. It slows me down, and interrupts the flow of the conversation.\nSo, with help of Cursor, and then Claude Code, I was able to build a Firefox extension that works really well for my needs. I just press the shortcut keys: \"Cmd+Shift+Space\", and a VsCode-like command pa",
+      "guid": "https://news.ycombinator.com/item?id=51131105"
+    },
+    {
+      "title": "Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
+      "link": "https://github.com/tensegral/rebut",
+      "pubDate": "Thu, 31 Dec 2026 10:43:51 +0000",
+      "date": "Thu, 31 Dec 2026 10:43:51 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/tensegral/rebut\nComments URL: https://news.ycombinator.com/item?id=51131030\nPoints: 1\n# Comments: 1",
+      "guid": "https://news.ycombinator.com/item?id=51131030"
+    },
+    {
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "link": "https://news.ycombinator.com/item?id=51130664",
+      "pubDate": "Thu, 31 Dec 2026 09:58:59 +0000",
+      "date": "Thu, 31 Dec 2026 09:58:59 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.\nYes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same tre",
+      "guid": "https://news.ycombinator.com/item?id=51130664"
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "pubDate": "Thu, 31 Dec 2026 09:16:33 +0000",
+      "date": "Thu, 31 Dec 2026 09:16:33 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite\nComments URL: https://news.ycombinator.com/item?id=51130327\nPoints: 278\n# Comments: 264",
+      "guid": "https://news.ycombinator.com/item?id=51130327"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "pubDate": "Thu, 31 Dec 2026 08:50:46 +0000",
+      "date": "Thu, 31 Dec 2026 08:50:46 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence\nComments URL: https://news.ycombinator.com/item?id=51130170\nPoints: 620\n# Comments: 224",
+      "guid": "https://news.ycombinator.com/item?id=51130170"
+    },
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "pubDate": "Thu, 31 Dec 2026 08:00:01 +0000",
+      "date": "Thu, 31 Dec 2026 08:00:01 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\nComments URL: https://news.ycombinator.com/item?id=51129875\nPoints: 135\n# Comments: 41",
+      "guid": "https://news.ycombinator.com/item?id=51129875"
+    },
+    {
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "pubDate": "Thu, 31 Dec 2026 07:49:12 +0000",
+      "date": "Thu, 31 Dec 2026 07:49:12 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/\nComments URL: https://news.ycombinator.com/item?id=51129807\nPoints: 114\n# Comments: 31",
+      "guid": "https://news.ycombinator.com/item?id=51129807"
     },
     {
       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
@@ -59,17 +180,6 @@
       "guid": "https://www.qbitai.com/?p=520277"
     },
     {
-      "title": "Show HN: Sgyal – Local Metal GPU AI Agent with Air-Gap Lock and DeClaude Audit",
-      "link": "https://sgyal.ai/",
-      "pubDate": "Thu, 31 Dec 2026 03:31:53 +0000",
-      "date": "Thu, 31 Dec 2026 03:31:53 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://sgyal.ai/\nComments URL: https://news.ycombinator.com/item?id=51128256\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=51128256"
-    },
-    {
       "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
       "link": "https://www.qbitai.com/2026/12/520260.html",
       "pubDate": "Thu, 31 Dec 2026 03:16:53 +0000",
@@ -81,72 +191,6 @@
       "guid": "https://www.qbitai.com/?p=520260"
     },
     {
-      "title": "Show HN: Code with Dory 2 (looped) on Mac 92 tps",
-      "link": "https://github.com/maralski/dory2-metal",
-      "pubDate": "Thu, 31 Dec 2026 02:06:38 +0000",
-      "date": "Thu, 31 Dec 2026 02:06:38 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "brew install maralski/tap/dory2-metal\ndory pull\ndory launch [opencode|pi|claude|codex|goose|qwen|aider|claw|mini-swe-agent]\nComments URL: https://news.ycombinator.com/item?id=51127603\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51127603"
-    },
-    {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "pubDate": "Thu, 31 Dec 2026 01:14:32 +0000",
-      "date": "Thu, 31 Dec 2026 01:14:32 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 219\n# Comments: 58",
-      "guid": "https://news.ycombinator.com/item?id=51127182"
-    },
-    {
-      "title": "Show HN: LLM Inference on a VAX",
-      "link": "https://github.com/dboreham/vaxllm",
-      "pubDate": "Wed, 30 Dec 2026 23:51:19 +0000",
-      "date": "Wed, 30 Dec 2026 23:51:19 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I'd been wondering how far back in computer history it would have been plausible for someone to invent the LLM concept, given available hardware. Over the Thanksgiving holiday I resurrected my VAX (a little one: Vaxstation 4000) and gave Claude a VMS login. It was able to port inference code for simple models to DEC C and run some simple models. Not exactly ChatGPT though -- these models only understand children's' stories.\nComments URL: https://news.ycombinator.com/item?id=51126372\nPoints: 2\n# ",
-      "guid": "https://news.ycombinator.com/item?id=51126372"
-    },
-    {
-      "title": "Show HN: Benchmarking Frontier LLMs over Time Using Logic Games",
-      "link": "https://wordspies.com/research.html",
-      "pubDate": "Wed, 30 Dec 2026 23:31:09 +0000",
-      "date": "Wed, 30 Dec 2026 23:31:09 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://wordspies.com/research.html\nComments URL: https://news.ycombinator.com/item?id=51126161\nPoints: 1\n# Comments: 1",
-      "guid": "https://news.ycombinator.com/item?id=51126161"
-    },
-    {
-      "title": "Show HN: Nudge is a design panel for your (web) codebase",
-      "link": "https://nudgeui.com/",
-      "pubDate": "Wed, 30 Dec 2026 23:06:43 +0000",
-      "date": "Wed, 30 Dec 2026 23:06:43 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Nudge adds the usual tools you expect from a design tool but right on top of your real code.\nI’ve found this year that I start almost every design in code, getting a feel for the usefulness of a feature and the overall flow. But carving this down to a refined experience still takes a lot of iteration that’s almost impossible to write in a spec, but needs to be felt, tweaked and adjusted live.\nPrompting opus 5.6 “add 4px left padding” is madness.\nNudge is my attempt to speed this loop up.\nNpm or ",
-      "guid": "https://news.ycombinator.com/item?id=51125915"
-    },
-    {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "pubDate": "Wed, 30 Dec 2026 18:09:34 +0000",
-      "date": "Wed, 30 Dec 2026 18:09:34 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...\nhttps://www.reuters.com/business/media-telecom/spacex-covert...\nComments URL: https://news.ycombinator.com/item?id=51121955\nPoints: 478\n# Comments: 392",
-      "guid": "https://news.ycombinator.com/item?id=51121955"
-    },
-    {
       "title": "How LLMs work, an intuitive and visual guide",
       "link": "https://www.jonathanlhuang.com/llms/",
       "pubDate": "Wed, 30 Dec 2026 16:38:29 +0000",
@@ -154,7 +198,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 844\n# Comments: 182",
+      "contentSnippet": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 1075\n# Comments: 229",
       "guid": "https://news.ycombinator.com/item?id=51120884"
     },
     {
@@ -167,39 +211,6 @@
       "icon": "📰",
       "contentSnippet": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "guid": "https://techcrunch.com/?p=3134048"
-    },
-    {
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "link": "https://www.qbitai.com/2026/12/520243.html",
-      "pubDate": "Wed, 30 Dec 2026 13:32:06 +0000",
-      "date": "Wed, 30 Dec 2026 13:32:06 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "鸡蛋大小，5毫米精度，30米测距不衰减",
-      "guid": "https://www.qbitai.com/?p=520243"
-    },
-    {
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "link": "https://www.qbitai.com/2026/12/520127.html",
-      "pubDate": "Wed, 30 Dec 2026 11:51:56 +0000",
-      "date": "Wed, 30 Dec 2026 11:51:56 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "10余款新品齐发，开发者突破100万",
-      "guid": "https://www.qbitai.com/?p=520127"
-    },
-    {
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "link": "https://www.qbitai.com/2026/12/520116.html",
-      "pubDate": "Wed, 30 Dec 2026 10:13:28 +0000",
-      "date": "Wed, 30 Dec 2026 10:13:28 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "guid": "https://www.qbitai.com/?p=520116"
     }
   ]
 }
