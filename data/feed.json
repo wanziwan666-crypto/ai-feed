@@ -1,24 +1,13 @@
 {
-  "generatedAt": "2027-01-01T04:44:37.221Z",
+  "generatedAt": "2027-01-01T14:13:51.882Z",
   "lookbackHours": 24,
-  "totalItems": 21,
+  "totalItems": 13,
   "items": [
-    {
-      "title": "cursor/plugins",
-      "link": "https://github.com/cursor/plugins",
-      "pubDate": "2027-01-01T04:44:36.821Z",
-      "date": "2027-01-01T04:44:36.821Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "Cursor plugin specification and official plugins\n\nCursor plugins\n \nOfficial Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.\n \nPlugins\n \n \n  \n  \n \n   name \n   Plugin \n   Author \n   Category \n   description (from marketplace) \n  \n \n  \n  \n  \n \n   teaching \n   Teaching \n   Cursor \n   Utilities \n   Skill mapping, practice plans, and learning retrospectives. \n  \n \n ",
-      "guid": "https://github.com/cursor/plugins"
-    },
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2027-01-01T04:44:36.821Z",
-      "date": "2027-01-01T04:44:36.821Z",
+      "pubDate": "2027-01-01T14:13:51.441Z",
+      "date": "2027-01-01T14:13:51.441Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -26,70 +15,92 @@
       "guid": "https://github.com/mattpocock/skills"
     },
     {
-      "title": "pbakaus/impeccable",
-      "link": "https://github.com/pbakaus/impeccable",
-      "pubDate": "2027-01-01T04:44:36.821Z",
-      "date": "2027-01-01T04:44:36.821Z",
+      "title": "soxoj/maigret",
+      "link": "https://github.com/soxoj/maigret",
+      "pubDate": "2027-01-01T14:13:51.441Z",
+      "date": "2027-01-01T14:13:51.441Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
-      "contentSnippet": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\nhttps://impeccable.style\n\nImpeccable\n \nThe bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit.\n \nFrom your project root:\n \nnpx impeccable install\n\n \nIt installs the skills for your coding tools. No account needed.\n \nReload your",
-      "guid": "https://github.com/pbakaus/impeccable"
+      "contentSnippet": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\nhttps://maigret.app/gh\n\nMaigret\n \n \n \n \n     \n      \n \n \n \n \n     \n     \n     \n     \n \n \n \n \n     \n \n \n \n \n \n \n   \n \n \n \n \n \n \n     \n     \n \n \n \n \n \n \n  English · \n  简体中文 · \n  Français \n \n \n \n \n \nDocumentation \n \n \n \n \n \nMaigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. AI profiling (demo).\n \nSp",
+      "guid": "https://github.com/soxoj/maigret"
     },
     {
-      "title": "infiniflow/ragflow",
-      "link": "https://github.com/infiniflow/ragflow",
-      "pubDate": "2027-01-01T04:44:36.821Z",
-      "date": "2027-01-01T04:44:36.821Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\nhttps://ragflow.io\n\n \n    \n \n            \n \n                \n \n Cloud | Documentation | Roadmap | Discord \n \n \n  \n \n \n  \n \n \n 📕 Table of Contents \n \n \n  \n💡 What is RAGFlow?\n \n  \n🎮 Get Started\n \n  \n🔥 Latest Updates\n \n  \n🌟 Key Features\n \n  \n🔎 System Architecture\n \n  \n🏠 Local Deployment\n \n  \n📚 Documentation\n \n  \n📜 Roadmap\n \n  \n🏄 Community\n \n  \n🙌 Contributing\n \n \n \n \n\ud83d",
-      "guid": "https://github.com/infiniflow/ragflow"
-    },
-    {
-      "title": "yushui2022/Moltskin-Browser",
-      "link": "https://github.com/yushui2022/Moltskin-Browser",
-      "pubDate": "2027-01-01T04:44:36.821Z",
-      "date": "2027-01-01T04:44:36.821Z",
-      "source": "GitHub Trending · Daily",
-      "category": "projects",
-      "icon": "⭐",
-      "contentSnippet": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\nhttps://moltskin.org/zh/\n\n \n \n \n   \n \n \n \nOpen-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents\n \n \n  \n   \n \n     \n     \n   \n  \n \n \n      \n \n \n English · 简体中文 · Français \n \n \n Website · Tutorials · Features · Downloads · AI & MCP · Docs · Discord · Community \n \n \n \nMoltskin is a local-first, MIT open-source an",
-      "guid": "https://github.com/yushui2022/Moltskin-Browser"
-    },
-    {
-      "title": "Show HN: A CLI Program to Memorize Words and Sheet Music",
-      "link": "https://github.com/Bozar/vocabulary-builder",
-      "pubDate": "Fri, 01 Jan 2027 02:53:26 +0000",
-      "date": "Fri, 01 Jan 2027 02:53:26 +0000",
+      "title": "Show HN: Cogore – Free, open source platform to learn LLM pretraining",
+      "link": "https://cogore.com/",
+      "pubDate": "Fri, 01 Jan 2027 14:10:54 +0000",
+      "date": "Fri, 01 Jan 2027 14:10:54 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/Bozar/vocabulary-builder\nComments URL: https://news.ycombinator.com/item?id=51142198\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51142198"
+      "contentSnippet": "Cogore started a few months ago as a side project for practicing backend and ML system design interviews. When Anthropic announced that its next Opus model would block pretraining research, I shifted the focus to learning pretraining engineering from scratch, alongside a few other career paths.\nThe course is based on papers and other public materials as well as my experience in ml and applied ai. The project is completely free and is licensed under MIT. My goal is to create a platform to learn a",
+      "guid": "https://news.ycombinator.com/item?id=51147000"
     },
     {
-      "title": "Tell HN: Today I have some hope about programming",
-      "link": "https://news.ycombinator.com/item?id=51142125",
-      "pubDate": "Fri, 01 Jan 2027 02:45:08 +0000",
-      "date": "Fri, 01 Jan 2027 02:45:08 +0000",
+      "title": "Show HN: Jolt – Porting the IntelliJ Platform to Rust",
+      "link": "https://github.com/jolteditor/jolt",
+      "pubDate": "Fri, 01 Jan 2027 13:37:06 +0000",
+      "date": "Fri, 01 Jan 2027 13:37:06 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I’ve been working on Jolt, a free and open-source code editor for macOS, Windows and Linux.\nI’ve used JetBrains IDEs for years and wanted something with the same layout, shortcuts and editing workflow, but with a smaller footprint and updated for agentic development workflows.\nJolt is a port of parts of the open-source IntelliJ Platform to Rust. It uses GPUI (from Zed) for rendering. I’ve left out IntelliJ’s language infrastructure (PSI, indexing, etc.) and opted for Tree-sitter and language ser",
+      "guid": "https://news.ycombinator.com/item?id=51146650"
+    },
+    {
+      "title": "Show HN: Porthog – See what's running on your localhost ports",
+      "link": "https://github.com/sutharjay1/porthog",
+      "pubDate": "Fri, 01 Jan 2027 12:16:18 +0000",
+      "date": "Fri, 01 Jan 2027 12:16:18 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I built this because I was working with multiple worktrees and on different projects, and I had an issue with my Mac's RAM.\nYou just have to install it once. You don't have to run anything yourself. You can tell your agent to use porthog and check the Claude sessions, agent sessions or ports that are running and make no sense, so you can clean up the useless ones.\nIf you want to see it visually, run `porthog ui`. It spins up a localhost port so you can preview the UI.\nIt's written in Rust, MIT l",
+      "guid": "https://news.ycombinator.com/item?id=51145950"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835",
+      "pubDate": "Fri, 01 Jan 2027 12:02:37 +0000",
+      "date": "Fri, 01 Jan 2027 12:02:37 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision.\ni went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous.\nand i started cleaning up a bit of it myself with",
-      "guid": "https://news.ycombinator.com/item?id=51142125"
+      "contentSnippet": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By design, it is not possible to change your email account on a personal subscription. Export your data, ca",
+      "guid": "https://news.ycombinator.com/item?id=51145835"
     },
     {
-      "title": "Show HN: Peace-keeping at speed (Vulkan procedural world, C++)",
-      "link": "https://axelhj.github.io/site/index.html",
-      "pubDate": "Thu, 31 Dec 2026 23:14:00 +0000",
-      "date": "Thu, 31 Dec 2026 23:14:00 +0000",
+      "title": "Show HN: I built a local-first typesetting studio, Manicule",
+      "link": "https://vnymay.github.io/Manicule/",
+      "pubDate": "Fri, 01 Jan 2027 11:50:41 +0000",
+      "date": "Fri, 01 Jan 2027 11:50:41 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Hello HN,\nFREE & OPEN-SOURCE DOCUMENT EDITOR\nI am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore computer science beyond school.\nIn October 2026, while I was using LaTeX, Google Docs, Word and other tools to write my two math research papers, I encountered repetitive and time-consuming formatting challenges, such as typesetting equations, creating graphs and organising tables. So I just started buil",
+      "guid": "https://news.ycombinator.com/item?id=51145721"
+    },
+    {
+      "title": "Show HN: Walk inside an image in real time with WASD and mouse",
+      "link": "https://thecreativestudio.live/ai-world-generator",
+      "pubDate": "Fri, 01 Jan 2027 11:46:37 +0000",
+      "date": "Fri, 01 Jan 2027 11:46:37 +0000",
       "source": "Hacker News · Show HN",
       "category": "projects",
       "icon": "🔨",
-      "contentSnippet": "It is a vibecoded project started with Claude (Opus 5.5) and finished with Codex (Astra 6.3), I had some fun wreaking havok on the world and doing some racing. Runs fine on Macbook M4 hardware.\nComments URL: https://news.ycombinator.com/item?id=51140038\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51140038"
+      "contentSnippet": "Article URL: https://thecreativestudio.live/ai-world-generator\nComments URL: https://news.ycombinator.com/item?id=51145685\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51145685"
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "pubDate": "Fri, 01 Jan 2027 07:21:10 +0000",
+      "date": "Fri, 01 Jan 2027 07:21:10 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://github.com/openai/codex/issues/71902\nComments URL: https://news.ycombinator.com/item?id=51143884\nPoints: 682\n# Comments: 153",
+      "guid": "https://news.ycombinator.com/item?id=51143884"
     },
     {
       "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
@@ -101,28 +112,6 @@
       "icon": "🧵",
       "contentSnippet": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.\nI removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.\nI didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT o",
       "guid": "https://news.ycombinator.com/item?id=51139671"
-    },
-    {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "pubDate": "Thu, 31 Dec 2026 22:05:10 +0000",
-      "date": "Thu, 31 Dec 2026 22:05:10 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\nComments URL: https://news.ycombinator.com/item?id=51139415\nPoints: 154\n# Comments: 116",
-      "guid": "https://news.ycombinator.com/item?id=51139415"
-    },
-    {
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "pubDate": "Thu, 31 Dec 2026 22:05:00 +0000",
-      "date": "Thu, 31 Dec 2026 22:05:00 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf\nComments URL: https://news.ycombinator.com/item?id=51139410\nPoints: 34\n# Comments: 10",
-      "guid": "https://news.ycombinator.com/item?id=51139410"
     },
     {
       "title": "Ask HN: Good alternatives to Claude?",
@@ -156,83 +145,6 @@
       "icon": "📰",
       "contentSnippet": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
       "guid": "https://techcrunch.com/?p=3162590"
-    },
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "pubDate": "Thu, 31 Dec 2026 16:22:24 +0000",
-      "date": "Thu, 31 Dec 2026 16:22:24 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "https://x.com/DavidRBellamy/status/2138458339247833340\nClaude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:\nhttps://www.tomshardware.com/tech-industry/cyber-security/cl...\nChat titles and location data erroneously shared with fraud prevention provider:\nhttps://support.claude.com/en/articles/19350237-chat-titles-...\nComments URL: https://news.ycombinator.com/item?id=51134890\nPoints: 749\n# Comments: 585",
-      "guid": "https://news.ycombinator.com/item?id=51134890"
-    },
-    {
-      "title": "Your guide to forks in chess",
-      "link": "https://blog.duolingo.com/chess-forks/",
-      "pubDate": "Thu, 31 Dec 2026 13:00:00 GMT",
-      "date": "Thu, 31 Dec 2026 13:00:00 GMT",
-      "source": "Duolingo · Blog",
-      "category": "ai-education",
-      "icon": "🦉",
-      "contentSnippet": "Learn how to double (or triple) your piece’s power!",
-      "guid": "6b2ceff832388f0001275142"
-    },
-    {
-      "title": "这年头具身大模型的就业面，属实有点广了啊…",
-      "link": "https://www.qbitai.com/2026/12/520408.html",
-      "pubDate": "Thu, 31 Dec 2026 08:16:03 +0000",
-      "date": "Thu, 31 Dec 2026 08:16:03 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "模型能力用于新的行业作业任务",
-      "guid": "https://www.qbitai.com/?p=520408"
-    },
-    {
-      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-      "link": "https://www.qbitai.com/2026/12/520409.html",
-      "pubDate": "Thu, 31 Dec 2026 08:08:17 +0000",
-      "date": "Thu, 31 Dec 2026 08:08:17 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "「我们真是一群弱智。」",
-      "guid": "https://www.qbitai.com/?p=520409"
-    },
-    {
-      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-      "link": "https://www.qbitai.com/2026/12/520392.html",
-      "pubDate": "Thu, 31 Dec 2026 07:51:19 +0000",
-      "date": "Thu, 31 Dec 2026 07:51:19 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "唐诗、宋词、元曲、明清小说、AI短剧。",
-      "guid": "https://www.qbitai.com/?p=520392"
-    },
-    {
-      "title": "清华三兄弟：Skydive还需要更本质的创新",
-      "link": "https://www.qbitai.com/2026/12/520348.html",
-      "pubDate": "Thu, 31 Dec 2026 07:40:32 +0000",
-      "date": "Thu, 31 Dec 2026 07:40:32 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "时空稀疏视觉大模型XeeAGI，面世了",
-      "guid": "https://www.qbitai.com/?p=520348"
-    },
-    {
-      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-      "link": "https://www.qbitai.com/2026/12/520322.html",
-      "pubDate": "Thu, 31 Dec 2026 06:30:02 +0000",
-      "date": "Thu, 31 Dec 2026 06:30:02 +0000",
-      "source": "量子位",
-      "category": "news",
-      "icon": "🗞️",
-      "contentSnippet": "连10后都进命题组了",
-      "guid": "https://www.qbitai.com/?p=520322"
     }
   ]
 }
