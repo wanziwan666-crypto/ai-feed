@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T03:01:52.892Z",
+  "generatedAt": "2027-01-01T04:44:37.221Z",
   "lookbackHours": 24,
-  "totalItems": 16,
+  "totalItems": 21,
   "items": [
     {
       "title": "cursor/plugins",
       "link": "https://github.com/cursor/plugins",
-      "pubDate": "2027-01-01T03:01:14.460Z",
-      "date": "2027-01-01T03:01:14.460Z",
+      "pubDate": "2027-01-01T04:44:36.821Z",
+      "date": "2027-01-01T04:44:36.821Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,8 +17,8 @@
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2027-01-01T03:01:14.460Z",
-      "date": "2027-01-01T03:01:14.460Z",
+      "pubDate": "2027-01-01T04:44:36.821Z",
+      "date": "2027-01-01T04:44:36.821Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -28,8 +28,8 @@
     {
       "title": "pbakaus/impeccable",
       "link": "https://github.com/pbakaus/impeccable",
-      "pubDate": "2027-01-01T03:01:14.460Z",
-      "date": "2027-01-01T03:01:14.460Z",
+      "pubDate": "2027-01-01T04:44:36.821Z",
+      "date": "2027-01-01T04:44:36.821Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -39,8 +39,8 @@
     {
       "title": "infiniflow/ragflow",
       "link": "https://github.com/infiniflow/ragflow",
-      "pubDate": "2027-01-01T03:01:14.460Z",
-      "date": "2027-01-01T03:01:14.460Z",
+      "pubDate": "2027-01-01T04:44:36.821Z",
+      "date": "2027-01-01T04:44:36.821Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -50,8 +50,8 @@
     {
       "title": "yushui2022/Moltskin-Browser",
       "link": "https://github.com/yushui2022/Moltskin-Browser",
-      "pubDate": "2027-01-01T03:01:14.460Z",
-      "date": "2027-01-01T03:01:14.460Z",
+      "pubDate": "2027-01-01T04:44:36.821Z",
+      "date": "2027-01-01T04:44:36.821Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -70,37 +70,15 @@
       "guid": "https://news.ycombinator.com/item?id=51142198"
     },
     {
-      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-      "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-      "pubDate": "Fri, 01 Jan 2027 01:24:45 +0000",
-      "date": "Fri, 01 Jan 2027 01:24:45 +0000",
+      "title": "Tell HN: Today I have some hope about programming",
+      "link": "https://news.ycombinator.com/item?id=51142125",
+      "pubDate": "Fri, 01 Jan 2027 02:45:08 +0000",
+      "date": "Fri, 01 Jan 2027 02:45:08 +0000",
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling\nComments URL: https://news.ycombinator.com/item?id=51141363\nPoints: 8\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51141363"
-    },
-    {
-      "title": "AI isn't out of control. Its CEOs are",
-      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "pubDate": "Fri, 01 Jan 2027 01:20:18 +0000",
-      "date": "Fri, 01 Jan 2027 01:20:18 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are\nComments URL: https://news.ycombinator.com/item?id=51141318\nPoints: 59\n# Comments: 11",
-      "guid": "https://news.ycombinator.com/item?id=51141318"
-    },
-    {
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "link": "https://news.ycombinator.com/item?id=51140488",
-      "pubDate": "Thu, 31 Dec 2026 23:58:38 +0000",
-      "date": "Thu, 31 Dec 2026 23:58:38 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "Over the past month, many Anthropic decisions have completely changed how I see the company:\n- An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" (https://x.com/mgrczyk/status/2136614860826067238). Anthropic's communications head said the first post was not OK (https://x.com/edwinarbus/status/2137292865768436062).\n- Anthropic ran an undisclosed test ",
-      "guid": "https://news.ycombinator.com/item?id=51140488"
+      "contentSnippet": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision.\ni went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous.\nand i started cleaning up a bit of it myself with",
+      "guid": "https://news.ycombinator.com/item?id=51142125"
     },
     {
       "title": "Show HN: Peace-keeping at speed (Vulkan procedural world, C++)",
@@ -114,7 +92,7 @@
       "guid": "https://news.ycombinator.com/item?id=51140038"
     },
     {
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "link": "https://news.ycombinator.com/item?id=51139671",
       "pubDate": "Thu, 31 Dec 2026 22:33:02 +0000",
       "date": "Thu, 31 Dec 2026 22:33:02 +0000",
@@ -132,11 +110,22 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\nComments URL: https://news.ycombinator.com/item?id=51139415\nPoints: 139\n# Comments: 100",
+      "contentSnippet": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\nComments URL: https://news.ycombinator.com/item?id=51139415\nPoints: 154\n# Comments: 116",
       "guid": "https://news.ycombinator.com/item?id=51139415"
     },
     {
-      "title": "Ask HN: Good Alternatives to Claude?",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "pubDate": "Thu, 31 Dec 2026 22:05:00 +0000",
+      "date": "Thu, 31 Dec 2026 22:05:00 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf\nComments URL: https://news.ycombinator.com/item?id=51139410\nPoints: 34\n# Comments: 10",
+      "guid": "https://news.ycombinator.com/item?id=51139410"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
       "link": "https://news.ycombinator.com/item?id=51139409",
       "pubDate": "Thu, 31 Dec 2026 22:05:00 +0000",
       "date": "Thu, 31 Dec 2026 22:05:00 +0000",
@@ -145,6 +134,39 @@
       "icon": "🧵",
       "contentSnippet": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.\nAstra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the ",
       "guid": "https://news.ycombinator.com/item?id=51139409"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "pubDate": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "date": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "guid": "https://techcrunch.com/?p=3203975"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "pubDate": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "date": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "guid": "https://techcrunch.com/?p=3162590"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "pubDate": "Thu, 31 Dec 2026 16:22:24 +0000",
+      "date": "Thu, 31 Dec 2026 16:22:24 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "https://x.com/DavidRBellamy/status/2138458339247833340\nClaude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:\nhttps://www.tomshardware.com/tech-industry/cyber-security/cl...\nChat titles and location data erroneously shared with fraud prevention provider:\nhttps://support.claude.com/en/articles/19350237-chat-titles-...\nComments URL: https://news.ycombinator.com/item?id=51134890\nPoints: 749\n# Comments: 585",
+      "guid": "https://news.ycombinator.com/item?id=51134890"
     },
     {
       "title": "Your guide to forks in chess",
@@ -158,26 +180,59 @@
       "guid": "6b2ceff832388f0001275142"
     },
     {
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "link": "https://www.qbitai.com/2026/12/520277.html",
-      "pubDate": "Thu, 31 Dec 2026 03:41:23 +0000",
-      "date": "Thu, 31 Dec 2026 03:41:23 +0000",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "link": "https://www.qbitai.com/2026/12/520408.html",
+      "pubDate": "Thu, 31 Dec 2026 08:16:03 +0000",
+      "date": "Thu, 31 Dec 2026 08:16:03 +0000",
       "source": "量子位",
       "category": "news",
       "icon": "🗞️",
-      "contentSnippet": "",
-      "guid": "https://www.qbitai.com/?p=520277"
+      "contentSnippet": "模型能力用于新的行业作业任务",
+      "guid": "https://www.qbitai.com/?p=520408"
     },
     {
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "link": "https://www.qbitai.com/2026/12/520260.html",
-      "pubDate": "Thu, 31 Dec 2026 03:16:53 +0000",
-      "date": "Thu, 31 Dec 2026 03:16:53 +0000",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "link": "https://www.qbitai.com/2026/12/520409.html",
+      "pubDate": "Thu, 31 Dec 2026 08:08:17 +0000",
+      "date": "Thu, 31 Dec 2026 08:08:17 +0000",
       "source": "量子位",
       "category": "news",
       "icon": "🗞️",
-      "contentSnippet": "让前沿模型真正服务于生产",
-      "guid": "https://www.qbitai.com/?p=520260"
+      "contentSnippet": "「我们真是一群弱智。」",
+      "guid": "https://www.qbitai.com/?p=520409"
+    },
+    {
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "link": "https://www.qbitai.com/2026/12/520392.html",
+      "pubDate": "Thu, 31 Dec 2026 07:51:19 +0000",
+      "date": "Thu, 31 Dec 2026 07:51:19 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "guid": "https://www.qbitai.com/?p=520392"
+    },
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "link": "https://www.qbitai.com/2026/12/520348.html",
+      "pubDate": "Thu, 31 Dec 2026 07:40:32 +0000",
+      "date": "Thu, 31 Dec 2026 07:40:32 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "时空稀疏视觉大模型XeeAGI，面世了",
+      "guid": "https://www.qbitai.com/?p=520348"
+    },
+    {
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "link": "https://www.qbitai.com/2026/12/520322.html",
+      "pubDate": "Thu, 31 Dec 2026 06:30:02 +0000",
+      "date": "Thu, 31 Dec 2026 06:30:02 +0000",
+      "source": "量子位",
+      "category": "news",
+      "icon": "🗞️",
+      "contentSnippet": "连10后都进命题组了",
+      "guid": "https://www.qbitai.com/?p=520322"
     }
   ]
 }
