@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T23:01:51.767Z",
+  "generatedAt": "2027-01-02T03:02:22.501Z",
   "lookbackHours": 24,
-  "totalItems": 10,
+  "totalItems": 12,
   "items": [
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2027-01-01T23:01:51.412Z",
-      "date": "2027-01-01T23:01:51.412Z",
+      "pubDate": "2027-01-02T03:01:42.289Z",
+      "date": "2027-01-02T03:01:42.289Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,13 +17,79 @@
     {
       "title": "soxoj/maigret",
       "link": "https://github.com/soxoj/maigret",
-      "pubDate": "2027-01-01T23:01:51.412Z",
-      "date": "2027-01-01T23:01:51.412Z",
+      "pubDate": "2027-01-02T03:01:42.289Z",
+      "date": "2027-01-02T03:01:42.289Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\nhttps://maigret.app/gh\n\nMaigret\n \n \n \n \n     \n      \n \n \n \n \n     \n     \n     \n     \n \n \n \n \n     \n \n \n \n \n \n \n   \n \n \n \n \n \n \n     \n     \n \n \n \n \n \n \n  English · \n  简体中文 · \n  Français \n \n \n \n \n \nDocumentation \n \n \n \n \n \nMaigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. AI profiling (demo).\n \nSp",
       "guid": "https://github.com/soxoj/maigret"
+    },
+    {
+      "title": "Show HN: Vision X",
+      "link": "https://github.com/mrdulasolutions/VisionX",
+      "pubDate": "Sat, 02 Jan 2027 02:14:25 +0000",
+      "date": "Sat, 02 Jan 2027 02:14:25 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more.\nComments URL: https://news.ycombinator.com/item?id=51155321\nPoints: 1\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51155321"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "pubDate": "Sat, 02 Jan 2027 01:14:47 +0000",
+      "date": "Sat, 02 Jan 2027 01:14:47 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/\nComments URL: https://news.ycombinator.com/item?id=51154827\nPoints: 24\n# Comments: 3",
+      "guid": "https://news.ycombinator.com/item?id=51154827"
+    },
+    {
+      "title": "Show HN: Pixel 6a running mainline Linux 7.3 with full hardware support",
+      "link": "https://github.com/lava/omamobile/tree/pixel6a",
+      "pubDate": "Sat, 02 Jan 2027 00:49:02 +0000",
+      "date": "Sat, 02 Jan 2027 00:49:02 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "After running into random Android restrictions time and again, and with the looming restrictions to personal apps, I finally took the plunge and purchased a second device with full control and root access.\nThe original plan was to install postmarketOS, but their AI stance is so strict that my agent wasn't even allowed to read their install guide. So instead i went with Omamobile, a mobile variant or Omarchy.\nThe initial state was pretty rough: UI was laggy, background and icons are flickering, a",
+      "guid": "https://news.ycombinator.com/item?id=51154591"
+    },
+    {
+      "title": "Show HN: ReasonBoard – open-source MCP server for software decision modeling",
+      "link": "https://github.com/karin210/reasonboard",
+      "pubDate": "Sat, 02 Jan 2027 00:16:19 +0000",
+      "date": "Sat, 02 Jan 2027 00:16:19 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Article URL: https://github.com/karin210/reasonboard\nComments URL: https://news.ycombinator.com/item?id=51154265\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51154265"
+    },
+    {
+      "title": "Show HN: Wianu, an open-source Mac app for streaming services",
+      "link": "https://github.com/timwehrle/wianu",
+      "pubDate": "Fri, 01 Jan 2027 22:52:42 +0000",
+      "date": "Fri, 01 Jan 2027 22:52:42 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "Hey HN, I've been building Wianu for the past few months.\nThe idea was to have something like Apple TV on my Mac but with all the streaming services I use.\nYou can pick up where you left off across different services and import your Letterboxd watchlist.\nIt's built with SwiftUI and WebKit.\nCurious what you think.\nComments URL: https://news.ycombinator.com/item?id=51153363\nPoints: 2\n# Comments: 0",
+      "guid": "https://news.ycombinator.com/item?id=51153363"
+    },
+    {
+      "title": "Show HN: I made an improved octave clone using OSS projects for TDD",
+      "link": "https://michaeltesch.com/blog/eigenkleid/",
+      "pubDate": "Fri, 01 Jan 2027 22:38:50 +0000",
+      "date": "Fri, 01 Jan 2027 22:38:50 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "A few weeks ago someone asked me about porting some scientific library from matlab to python.\nI ended up porting a matlab clone to the library instead.\nStarting with EigenLab, a header-only C++ octave-ish/matlab-ish expression parser for libeigen -\nhttps://libeigen.gitlab.io/, I just started by getting test cases to pass.\nIt went well, so to increase language coverage, I also added support for a few (eleven) more popular\nOSS libraries.\nIt now passes like ~99% of all tests in these libraries.\nThe",
+      "guid": "https://news.ycombinator.com/item?id=51153183"
     },
     {
       "title": "Show HN: Arithmon is a monster-catching Tuxemon clone for kids to learn math",
@@ -48,61 +114,6 @@
       "guid": "https://news.ycombinator.com/item?id=51152680"
     },
     {
-      "title": "Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust",
-      "link": "https://github.com/0xARYA/bet365-solver",
-      "pubDate": "Fri, 01 Jan 2027 21:12:40 +0000",
-      "date": "Fri, 01 Jan 2027 21:12:40 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN, first post here. I've been in the RE game for a while (came up through sneaker botting), and I am now incredibly grateful to have my paycheque depend on taking apart bot detection on a day to day basis. This has also led me to become a staunch skeptic of it. I don't want to be a doomer, but with AI and a little domain knowledge, a scalable bypass for many of these systems is now a day or two of work, and I don't think the defensive side of the industry has caught up with that. This is con",
-      "guid": "https://news.ycombinator.com/item?id=51152264"
-    },
-    {
-      "title": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
-      "link": "https://pivotthegame.com/bench/",
-      "pubDate": "Fri, 01 Jan 2027 21:04:46 +0000",
-      "date": "Fri, 01 Jan 2027 21:04:46 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://pivotthegame.com/bench/\nComments URL: https://news.ycombinator.com/item?id=51152171\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51152171"
-    },
-    {
-      "title": "Show HN: Margin, a Telegram Assistant",
-      "link": "https://hellomargin.app",
-      "pubDate": "Fri, 01 Jan 2027 20:53:00 +0000",
-      "date": "Fri, 01 Jan 2027 20:53:00 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN, I'm Nico. Margin is a personal assistant you write to on Telegram, the way you would write to a person. I have used it every day since early November, and ~10 friends and family use it too.\nYou send it text, voice notes, photos, files or links. It keeps notes about you, sets reminders, and watches for things you name (\"tell me when Sarah replies\"). It looks up routes, flight fares and hotel prices, and whatever you need, once or periodically, and uses websites in a real browser with login",
-      "guid": "https://news.ycombinator.com/item?id=51152026"
-    },
-    {
-      "title": "Show HN: A 90s 16-Bit Arcade Hockey Game",
-      "link": "https://crossbarlegends.com/",
-      "pubDate": "Fri, 01 Jan 2027 20:24:10 +0000",
-      "date": "Fri, 01 Jan 2027 20:24:10 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hi HN. Wanted to showcase a 90s style arcade hockey game called Crossbar Legends that my son and I made recently. He started playing hockey 2 years ago, and we've had a blast attending games and working on this as a way for us (mainly me) to learn about hockey. It's all online, and you can play single-player, or face-to-face multiplayer with the same computer / keyboard. We have practice mode, 1v1 and even a small tournament with bracket. Built using AGY and Gemini Neon + Carbon + Nano Banana 3 ",
-      "guid": "https://news.ycombinator.com/item?id=51151699"
-    },
-    {
-      "title": "How to regain control of your feed if you’re sticking with social media",
-      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-      "pubDate": "Fri, 01 Jan 2027 18:00:00 +0000",
-      "date": "Fri, 01 Jan 2027 18:00:00 +0000",
-      "source": "TechCrunch · AI",
-      "category": "news",
-      "icon": "📰",
-      "contentSnippet": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-      "guid": "https://techcrunch.com/?p=3133770"
-    },
-    {
       "title": "Newer Claude seems more willing to implement user tracking",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "pubDate": "Fri, 01 Jan 2027 16:38:30 +0000",
@@ -110,8 +121,19 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\nComments URL: https://news.ycombinator.com/item?id=51148557\nPoints: 218\n# Comments: 75",
+      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\nComments URL: https://news.ycombinator.com/item?id=51148557\nPoints: 266\n# Comments: 95",
       "guid": "https://news.ycombinator.com/item?id=51148557"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014",
+      "pubDate": "Fri, 01 Jan 2027 14:12:19 +0000",
+      "date": "Fri, 01 Jan 2027 14:12:19 +0000",
+      "source": "Hacker News · Front Page",
+      "category": "news",
+      "icon": "🧵",
+      "contentSnippet": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.\nFurthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of ",
+      "guid": "https://news.ycombinator.com/item?id=51147014"
     }
   ]
 }
