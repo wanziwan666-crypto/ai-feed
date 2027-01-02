@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-02T03:02:22.501Z",
+  "generatedAt": "2027-01-02T04:11:29.380Z",
   "lookbackHours": 24,
-  "totalItems": 12,
+  "totalItems": 9,
   "items": [
     {
       "title": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
-      "pubDate": "2027-01-02T03:01:42.289Z",
-      "date": "2027-01-02T03:01:42.289Z",
+      "pubDate": "2027-01-02T04:11:28.935Z",
+      "date": "2027-01-02T04:11:28.935Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
@@ -17,13 +17,24 @@
     {
       "title": "soxoj/maigret",
       "link": "https://github.com/soxoj/maigret",
-      "pubDate": "2027-01-02T03:01:42.289Z",
-      "date": "2027-01-02T03:01:42.289Z",
+      "pubDate": "2027-01-02T04:11:28.935Z",
+      "date": "2027-01-02T04:11:28.935Z",
       "source": "GitHub Trending · Daily",
       "category": "projects",
       "icon": "⭐",
       "contentSnippet": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\nhttps://maigret.app/gh\n\nMaigret\n \n \n \n \n     \n      \n \n \n \n \n     \n     \n     \n     \n \n \n \n \n     \n \n \n \n \n \n \n   \n \n \n \n \n \n \n     \n     \n \n \n \n \n \n \n  English · \n  简体中文 · \n  Français \n \n \n \n \n \nDocumentation \n \n \n \n \n \nMaigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. AI profiling (demo).\n \nSp",
       "guid": "https://github.com/soxoj/maigret"
+    },
+    {
+      "title": "Show HN: UncTube made in the way I want it for my iPhone",
+      "link": "https://github.com/Guuzzeji/UncTube",
+      "pubDate": "Sat, 02 Jan 2027 03:02:31 +0000",
+      "date": "Sat, 02 Jan 2027 03:02:31 +0000",
+      "source": "Hacker News · Show HN",
+      "category": "projects",
+      "icon": "🔨",
+      "contentSnippet": "I hate the YouTube app, it's the most buggy thing I've used, and none of the patchers (the good ones you have to pay for) fix the crap UX and weird state bugs in the official app.\nbecause I'm a weirdo that can't take dealing with this, I decided to make my own YouTube player for my iPhone and add the features I actually want in a YouTube app lol.\nlooking for people's thoughts and any ideas. I mostly used the 2011 iPhone YouTube app as the base for how to design things. I prefer simple design, an",
+      "guid": "https://news.ycombinator.com/item?id=51155700"
     },
     {
       "title": "Show HN: Vision X",
@@ -44,7 +55,7 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/\nComments URL: https://news.ycombinator.com/item?id=51154827\nPoints: 24\n# Comments: 3",
+      "contentSnippet": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/\nComments URL: https://news.ycombinator.com/item?id=51154827\nPoints: 87\n# Comments: 28",
       "guid": "https://news.ycombinator.com/item?id=51154827"
     },
     {
@@ -70,48 +81,15 @@
       "guid": "https://news.ycombinator.com/item?id=51154265"
     },
     {
-      "title": "Show HN: Wianu, an open-source Mac app for streaming services",
-      "link": "https://github.com/timwehrle/wianu",
-      "pubDate": "Fri, 01 Jan 2027 22:52:42 +0000",
-      "date": "Fri, 01 Jan 2027 22:52:42 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Hey HN, I've been building Wianu for the past few months.\nThe idea was to have something like Apple TV on my Mac but with all the streaming services I use.\nYou can pick up where you left off across different services and import your Letterboxd watchlist.\nIt's built with SwiftUI and WebKit.\nCurious what you think.\nComments URL: https://news.ycombinator.com/item?id=51153363\nPoints: 2\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51153363"
-    },
-    {
-      "title": "Show HN: I made an improved octave clone using OSS projects for TDD",
-      "link": "https://michaeltesch.com/blog/eigenkleid/",
-      "pubDate": "Fri, 01 Jan 2027 22:38:50 +0000",
-      "date": "Fri, 01 Jan 2027 22:38:50 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "A few weeks ago someone asked me about porting some scientific library from matlab to python.\nI ended up porting a matlab clone to the library instead.\nStarting with EigenLab, a header-only C++ octave-ish/matlab-ish expression parser for libeigen -\nhttps://libeigen.gitlab.io/, I just started by getting test cases to pass.\nIt went well, so to increase language coverage, I also added support for a few (eleven) more popular\nOSS libraries.\nIt now passes like ~99% of all tests in these libraries.\nThe",
-      "guid": "https://news.ycombinator.com/item?id=51153183"
-    },
-    {
-      "title": "Show HN: Arithmon is a monster-catching Tuxemon clone for kids to learn math",
-      "link": "https://github.com/jakewins/arithmon/tree/main",
-      "pubDate": "Fri, 01 Jan 2027 22:05:47 +0000",
-      "date": "Fri, 01 Jan 2027 22:05:47 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "Article URL: https://github.com/jakewins/arithmon/tree/main\nComments URL: https://news.ycombinator.com/item?id=51152824\nPoints: 1\n# Comments: 0",
-      "guid": "https://news.ycombinator.com/item?id=51152824"
-    },
-    {
-      "title": "Show HN: What if we vibe coded together?",
-      "link": "https://madesofar.com/",
-      "pubDate": "Fri, 01 Jan 2027 21:51:38 +0000",
-      "date": "Fri, 01 Jan 2027 21:51:38 +0000",
-      "source": "Hacker News · Show HN",
-      "category": "projects",
-      "icon": "🔨",
-      "contentSnippet": "I feel we are living in new age of software development where we all work with our agents to develop the next multi-million dollar app. However, many us are developing the same things and eventually abandoning them a couple days/weeks later when we move on to the next chase.\nThis got me thinking. What if instead of all of us doing the same thing in our basements, we would collaborate to make that one thing together? Github is great for classic software development but it is designed for humans, ",
-      "guid": "https://news.ycombinator.com/item?id=51152680"
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "pubDate": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "date": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "source": "TechCrunch · AI",
+      "category": "news",
+      "icon": "📰",
+      "contentSnippet": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "guid": "https://techcrunch.com/?p=3133770"
     },
     {
       "title": "Newer Claude seems more willing to implement user tracking",
@@ -121,19 +99,8 @@
       "source": "Hacker News · Front Page",
       "category": "news",
       "icon": "🧵",
-      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\nComments URL: https://news.ycombinator.com/item?id=51148557\nPoints: 266\n# Comments: 95",
+      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\nComments URL: https://news.ycombinator.com/item?id=51148557\nPoints: 277\n# Comments: 99",
       "guid": "https://news.ycombinator.com/item?id=51148557"
-    },
-    {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "link": "https://news.ycombinator.com/item?id=51147014",
-      "pubDate": "Fri, 01 Jan 2027 14:12:19 +0000",
-      "date": "Fri, 01 Jan 2027 14:12:19 +0000",
-      "source": "Hacker News · Front Page",
-      "category": "news",
-      "icon": "🧵",
-      "contentSnippet": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.\nFurthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of ",
-      "guid": "https://news.ycombinator.com/item?id=51147014"
     }
   ]
 }
